@@ -14,4 +14,4 @@ ROTT Rise of the Triad Engine
 RocksNDiamonds Boulder Dash clone
 LPairs Pairs game (with TENTE cards)
 pcMaziacs Remake PC from ZX Spectrum version
-Exit Exit this script
+Exit Return to Main Menu

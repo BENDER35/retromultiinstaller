@@ -4,4 +4,4 @@ ZXBasic ZX Spectrum Basic compiler
 P65Pas Pascal cross-compilet for 6502 CPU
 UCBLogo Berkeley Logo freeware interpreter
 KTurtle KDE Logo interpreter
-Exit Return to Main Menu
+Exit Return to RetroTools Menu

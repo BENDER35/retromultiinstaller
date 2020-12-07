@@ -1,0 +1,3 @@
+MSCoreFonts Microsoft Core font
+FiraOpen FiraOpenType (FirefoxOS font)
+Exit Return to Update Menu

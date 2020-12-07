@@ -1,2 +1,2 @@
 Hatari Atari ST emulator
-Exit Return to Main Menu
+Exit Return to Emulators Menu
