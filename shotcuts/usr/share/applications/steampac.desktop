@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Terminal=false
+Exec=/opt/linuxgames/steampac/steampac_1_0_1
+Path=/opt/linuxgames/steampac
+Name=Steampac
+Comment=A maze game
+Icon=steampac
+Categories=Game;

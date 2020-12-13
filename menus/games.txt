@@ -3,6 +3,8 @@ RVGL Remote control cars game
 AbbeyExt The Abbey of Crime Extensum
 UWOL Amazing platform game
 SMKClone Super Mario Kart clone
+SteamPac A Maze Game in 3D
+MarsCol Mars Colonial 3D Game
 Vorton A Highway Encounter Remake
 ZeldaSolarus The Legend of Zelda(Solarus)
 AbuSimbel Abu Simbel Profanation DeLuxe Remake

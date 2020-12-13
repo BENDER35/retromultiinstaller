@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Terminal=false
+Exec= /usr/lib/jvm/java-8-openjdk-amd64/bin/java -jar /opt/linuxgames/MarsColonial/MarsColonial.jar
+Path=/opt/linuxgames/MarsColonial
+Name=Mars Colonial
+Comment=Survive in Mars
+Comment[es]=Sobrevive en Marte
+Icon=marscol
+Categories=Game;
