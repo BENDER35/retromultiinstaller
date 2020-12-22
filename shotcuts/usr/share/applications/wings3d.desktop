@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Encoding=UTF-8
+Name=Wings 3D
+Comment=A../commonscripts/createshortcuts.sh profanation
+Icon=wings3d
+Exec=/opt/linuxutils/wings3d/wings
+Path=/opt/linuxutils/wings3d
+Terminal=false
+Categories=Graphics;

@@ -1,4 +1,4 @@
-Antimicro Virtual gamepad mapped to keyboard
+AntiMicroX Virtual gamepad mapped to keyboard
 RVGL Remote control cars game
 AbbeyExt The Abbey of Crime Extensum
 UWOL Amazing platform game

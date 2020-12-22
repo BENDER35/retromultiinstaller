@@ -81,7 +81,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [Abu Simbel Profanation DeLuxe](https://computeremuzone.com/ficha/598/) ![Pure binary](./resources/images/icons/binary.png)
 - [Horacio esquiador](https://computeremuzone.com/ficha/710/horacio-esquiador) ![Pure binary](./resources/images/icons/binary.png)
 - [LPairs 2](http://lgames.sourceforge.net/LPairs/) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Mars Colonial](http://nosinmipixel.blogspot.com/2014/09/mars-colonial.html)
+- [Mars Colonial](http://nosinmipixel.blogspot.com/2014/09/mars-colonial.html) ![Java binary](./resources/images/icons/java.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Minetest](https://www.minetest.net/) with [Mineclone 2](https://malagaoriginal.blogspot.com/2019/03/minetest-con-mineclone-2-en-gnulinux-y.html) included. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [pcManiacs](http://www.sromero.org/wiki/spectrum/proyectos/pcmaziacs) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Rocks'n'Diamonds](https://www.artsoft.org/rocksndiamonds/) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
@@ -114,10 +114,12 @@ You can see the menus on English or Spanish depending of your locale configurati
 
 
 ## Educational software
-### Celestia
 - [Celestia](https://celestia.es/) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [FreeCad](https://github.com/FreeCAD/FreeCAD/) ![From package](./resources/images/icons/package.png)
 - [Linux StopMotion](http://linuxstopmotion.org) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-
+- [OpenSCAD](https://www.openscad.org/) ![From package](./resources/images/icons/package.png)
+- [SimulIDE](https://www.simulide.com). Electronics circuit simulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Wings 3D](http://www.wings3d.com/)) ![Pure binary](./resources/images/icons/binary.png)
 
 ## Tools for retro
 ### Programming
