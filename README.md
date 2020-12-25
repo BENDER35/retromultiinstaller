@@ -118,6 +118,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [FreeCad](https://github.com/FreeCAD/FreeCAD/) ![From package](./resources/images/icons/package.png)
 - [Linux StopMotion](http://linuxstopmotion.org) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [OpenSCAD](https://www.openscad.org/) ![From package](./resources/images/icons/package.png)
+- [OpenToonz](https://github.com/opentoonz/opentoonz) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [SimulIDE](https://www.simulide.com). Electronics circuit simulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Wings 3D](http://www.wings3d.com/)) ![Pure binary](./resources/images/icons/binary.png)
 

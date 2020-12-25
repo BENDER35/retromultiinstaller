@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=OpenToonz
+Comment=2D animation
+Icon=/opt/opentoonz/share/icons/hicolor/256x256/apps/io.github.OpenToonz.png
+Exec=/opt/opentoonz/bin/opentoonz
+Path=/opt/opentoonz/bin/
+Categories=Graphics;
+Terminal=false
