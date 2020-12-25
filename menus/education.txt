@@ -1,7 +1,8 @@
 Celestia To travel between stars
+DrawIO 3D flow diagrams software
 FreeCAD 3D parametric modeler
 OpenToonZ 2D animation software
 SimulIDE Electronics circuits simulator
 StopMotion Linux Stop Motion util
-Wings3D Advabced Subdivision Modeler
+Wings3D Advanced Subdivision Modeler
 Exit Return to Main Menu

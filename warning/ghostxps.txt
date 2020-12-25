@@ -1,0 +1,6 @@
+GhostXPS installed
+==================
+
+To convert a OXPS file to PDF:
+
+gxps -sDEVICE=pdfwrite -sOutputFile='destination.pdf' -dNOPAUSE 'source.oxps'

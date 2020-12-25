@@ -16,4 +16,5 @@ ROTT Rise of the Triad Engine
 RocksNDiamonds Boulder Dash clone
 LPairs Pairs game (with TENTE cards)
 pcMaziacs Remake PC from ZX Spectrum version
+Amurak Amurak Cbomber remake for console
 Exit Return to Main Menu

@@ -76,9 +76,10 @@ You can see the menus on English or Spanish depending of your locale configurati
 
 ## Games
 ### Full natives
-- [Antimicro](https://github.com/AntiMicro/antimicro) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [AntiMicroX](https://github.com/AntiMicro/antimicro) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Abbey of crime extensum](http://www.abadiadelcrimenextensum.com/) ![Java binary](./resources/images/icons/java.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Abu Simbel Profanation DeLuxe](https://computeremuzone.com/ficha/598/) ![Pure binary](./resources/images/icons/binary.png)
+- [Amurak CBomber](https://github.com/Amunak/CBomber) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png). Bomberman clone for console.
 - [Horacio esquiador](https://computeremuzone.com/ficha/710/horacio-esquiador) ![Pure binary](./resources/images/icons/binary.png)
 - [LPairs 2](http://lgames.sourceforge.net/LPairs/) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Mars Colonial](http://nosinmipixel.blogspot.com/2014/09/mars-colonial.html) ![Java binary](./resources/images/icons/java.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
@@ -122,6 +123,21 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [SimulIDE](https://www.simulide.com). Electronics circuit simulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Wings 3D](http://www.wings3d.com/)) ![Pure binary](./resources/images/icons/binary.png)
 
+
+## Tools for general propouse
+- [Angry IP Scanner](https://angryip.org)
+- [AnyDesk](https://anydesk.com)
+- [Beeper support](https://malagaoriginal.blogspot.com/2019/06/volver-usar-tu-altavoz-interno-con-beep.html)
+- [Draw.io](https://app.diagrams.net/)
+- [Ghost XPS](https://www.ghostscript.com/download/gxpsdnld.html)
+- [K3B](https://apps.kde.org/es/k3b)
+- [Marble maps](https://marble.kde.org/)
+- [Team Viewer](https://www.teamviewer.com)
+- [Tesseract OCR](https://github.com/tesseract-ocr)
+- [Thonny python IDE for beginners](https://thonny.org/)
+- [VideoLAN with MIDI support](https://wiki.videolan.org/Midi/)
+
+
 ## Tools for retro
 ### Programming
 - [CPCTelera (by L.Ronaldo)](https://github.com/lronaldo/cpctelera). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
@@ -130,7 +146,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [SDCC - Small Device C Compiler](http://sdcc.sourceforge.net/). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Z88DK - The Development Kit for Z80 Computers](https://github.com/z88dk/z88dk). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
-### tools
+### Retro tools
 - [ConvImgCPC](https://cpcrulez.fr/emulateurs_UTIL-GRA-convimgcpc.htm) ![Runs with wine](./resources/images/icons/wine.png)
 - [CPCDiskXP](http://www.cpcmania.com/cpcdiskxp/cpcdiskxp.htm) ![Runs with wine](./resources/images/icons/wine.png)
 - [CPCTools (by Ralferoo)](https://github.com/ralferoo/cpctools). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)

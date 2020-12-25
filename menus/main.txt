@@ -3,6 +3,7 @@ Games Native games
 RetroTools Tools for retro computers
 Tente3D Software for Tente 3D
 Education Educational Software
+Tools Tools for generic propouses
 Misc Miscellaneous Software
 Update Update and Configuration
 Exit Exit this script

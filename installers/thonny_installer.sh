@@ -1,0 +1,9 @@
+#/bin/bash
+sudo apt -y install git python3 python3-pip
+pip3 install jedi setuptools pyserial pylint astroid docutils mypy asttokens send2trash
+git clone https://github.com/thonny/thonny
+cd thonny
+python3 ./setup.py build
+sudo python3 ./setup.py install
+sudo cp thonny/res/thonny.png /usr/share/pixmaps/
+sudo cp packaging/linux/org.thonny.Thonny.desktop /usr/share/applications/thonny.desktop

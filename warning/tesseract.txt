@@ -1,0 +1,12 @@
+Tesseract + ImageMagic installed
+================================
+
+To OCR a PDF;
+
+convert -density 300 mi_doc.pdf -depth 8 my_doc.tiff
+tesseract my_doc.tiff my_doc.txt.pdf spa
+rm my_doc.tiff
+
+More options:
+-------------
+tesseract --list-langs
