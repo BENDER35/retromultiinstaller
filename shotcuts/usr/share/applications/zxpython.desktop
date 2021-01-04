@@ -1,0 +1,8 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=ZX
+Comment=ZX Spectrum emulator (python)
+Exec=zx
+Icon=zxpython
+Keywords=emulator

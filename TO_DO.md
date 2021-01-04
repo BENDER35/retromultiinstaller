@@ -2,7 +2,7 @@
 
 Software I'd like to add to the script in future, if it's possible.
 - [PyDance](https://icculus.org/pyddr/).
-- [Cannonball](https://github.com/djyt/cannonball9
+- [Cannonball](https://github.com/djyt/cannonball)
 - [Horacio esquiador](https://computeremuzone.com/ficha.php?id=710)
 - [Prohibition](http://www.indieretronews.com/search/label/javacpc%20games)
 - [Maldita Castilla](https://locomalito.com/es/maldita_castilla.php)
@@ -28,5 +28,6 @@ Software I'd like to add to the script in future, if it's possible.
 - [libgdx](https://github.com/libgdx/libgdx): Framework java
 - [Pyxel](https://github.com/kitao/pyxel): Python engine to make retro games.
 - [Gfx2crtc](http://www.cpcwiki.eu/index.php/Gfx2crtc). GFX convert tools to amstrad cpc format.
+- [Retropie](https://retropie.org.uk/)
 
 I'll see this [list of remakes of old games](https://malagaoriginal.blogspot.com/2017/12/remakes-juegos-clasicos-para-linux.html).
