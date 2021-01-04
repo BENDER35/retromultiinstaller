@@ -1,5 +1,6 @@
 CPCEC CPCEC ZXCEC emulators
 PCEm Multiple PC emulator
+Retropie Multi Emulationstation Enviroment
 RetroVirtualMachine Retro Virtual Machine
 ZEsarUX ZEsarUX multi emulator
 Exit Return to Emulators Menu

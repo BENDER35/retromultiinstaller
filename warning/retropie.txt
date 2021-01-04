@@ -1,0 +1,9 @@
+Retropie script installed
+=========================
+
+To run retropie you must select 'Basic installation' and after you can run
+
+emulationstation
+
+You are at least a shortcut to access to Retropie setup, and another one
+to run emulationstation (only works if you install it).

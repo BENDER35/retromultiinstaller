@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Terminal=true
+Name=Retropie Setup
+Name[es]=Retropie (configuración)
+Exec=sudo /opt/linuxemus/RetroPie-Setup/retropie_setup.sh
+Path=/opt/linuxemus/RetroPie-Setup
+Icon=retropiesetup

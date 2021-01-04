@@ -64,6 +64,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [Mednafen](https://mednafen.github.io/) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [PCEM](https://pcem-emulator.co.uk). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Retro Virtual Machine (by Juan Carlos González Amestoy)](https://www.retrovirtualmachine.org/). ![From package](./resources/images/icons/package.png)
+- [Retropie](https://retropie.org.uk/) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Zesarux (by Ceśar Hernández Bañó)](https://github.com/chernandezba/zesarux). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 
