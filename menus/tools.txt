@@ -1,6 +1,7 @@
 AngryIPScanner Search IPs in a subnet
 AnyDesk Remote Viewer
 Beeper Activate internal speaker beep
+DepotMulti Multi boot in one pendrive
 GhostXPS Convert OXPS files to PDF
 K3B K3B DVD/CD burner
 Marble Open Source Maps Tool

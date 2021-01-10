@@ -130,6 +130,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [Angry IP Scanner](https://angryip.org)
 - [AnyDesk](https://anydesk.com)
 - [Beeper support](https://malagaoriginal.blogspot.com/2019/06/volver-usar-tu-altavoz-interno-con-beep.html)
+- [Depot MultiSystem](http://liveusb.info/): Live USB Multiboot.
 - [Draw.io](https://app.diagrams.net/)
 - [Ghost XPS](https://www.ghostscript.com/download/gxpsdnld.html)
 - [K3B](https://apps.kde.org/es/k3b)
