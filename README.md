@@ -14,6 +14,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [Arnold (by Rofl0r)](https://github.com/rofl0r/arnold). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Caprice 32 (by Colin Pitrat)](https://github.com/ColinPitrat/caprice32). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [CPCEC (by CNG Soft)](http://cngsoft.no-ip.org/cpcec.htm). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [CPCEmu 2.0](https://cpc-emu.org) ![Pure binary](./resources/images/icons/binary.png) ![Raspian 32 compatible](./resources/images/icons/raspbian.png)
 - [Java CPC emulator](http://cpc-live.com/data/). ![Pure java](./resources/images/icons/java.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Joyce PCW/Anne emulator (by John Elliott)](http://www.seasip.info/Unix/Joyce). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [WinAPE](http://www.winape.net/) ![Runs with wine](./resources/images/icons/wine.png)

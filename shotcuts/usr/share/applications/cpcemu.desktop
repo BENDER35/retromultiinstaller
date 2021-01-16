@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Encoding=UTF-8
+Name=CPCEmu (Amstrad CPC)
+Comment=Amstrad CPC Emulator
+Comment[es]=Emulador de Amstrad CPC
+Icon=cpcemu
+Path=/opt/linuxemus/cpcemu
+Exec=/opt/linuxemus/cpcemu/cpcemu
+Terminal=false
