@@ -6,9 +6,9 @@ source ../commonscripts/makeopenchangetodir.sh /opt/linuxemus
 sudo apt install -y build-essential libsdl1.2-dev gcc wget
 mkdir cpcec
 cd cpcec
-wget -c http://cngsoft.no-ip.org/cpcec-20201215.zip
-unzip -xuL cpcec-20201215.zip
-rm cpcec-20201215.zip
+wget -c http://cngsoft.no-ip.org/cpcec-20210114.zip -O cpcec.zip
+unzip -xuoL cpcec.zip
+rm cpcec.zip
 echo "** Compiling cpcec, please wait... **"
 gcc -DSDL2 -O2 -xc cpcec.c -lSDL2 -ocpcec.sh
 echo "** Compiling zxsec, please wait... ***"
