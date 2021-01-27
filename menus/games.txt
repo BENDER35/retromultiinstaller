@@ -4,6 +4,7 @@ AbbeyExt The Abbey of Crime Extensum
 UWOL Amazing platform game
 SMKClone Super Mario Kart clone
 SteamPac A Maze Game in 3D
+MIndustry Tower defense game
 MarsCol Mars Colonial 3D Game
 Vorton A Highway Encounter Remake
 ZeldaSolarus The Legend of Zelda(Solarus)

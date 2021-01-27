@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=MIndustry
+Comment=Tower defense game
+Comment[es]=Defiende la torre
+Exec=/opt/javagames/mindustry/gradlew desktop:run
+Path=/opt/javagames/mindustry
+Icon=/opt/javagames/mindustry/android/res/drawable/ic_launcher_background.png
+Categories=Game;
