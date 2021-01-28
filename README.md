@@ -81,7 +81,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 ### Full natives
 - [AntiMicroX](https://github.com/AntiMicro/antimicro) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Abbey of crime extensum](http://www.abadiadelcrimenextensum.com/) ![Java binary](./resources/images/icons/java.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Abu Simbel Profanation DeLuxe](https://computeremuzone.com/ficha/598/) ![Pure binary](./resources/images/icons/binary.png)
+- [Abu Simbel Profanation DeLuxe](https://computeremuzone.com/ficha/598/) ![Pure binary](./resources/images/icons/binary.png) ![From source](./resources/images/icons/source.png)
 - [Amurak CBomber](https://github.com/Amunak/CBomber) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png). Bomberman clone for console.
 - [Horacio esquiador](https://computeremuzone.com/ficha/710/horacio-esquiador) ![Pure binary](./resources/images/icons/binary.png)
 - [LPairs 2](http://lgames.sourceforge.net/LPairs/) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)

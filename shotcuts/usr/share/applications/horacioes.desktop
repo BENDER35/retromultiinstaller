@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Terminal=false
+Exec=/opt/linuxgames/horacioes/horacio_static
+Path=/opt/linuxgames/horacioes
+Name=Horacio el esquiador
+Icon=/opt/linuxgames/horacioes/horacio.ico
+Categories=Game;
