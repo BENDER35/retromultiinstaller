@@ -3,10 +3,8 @@ AnyDesk Remote Viewer
 Beeper Activate internal speaker beep
 DepotMulti Multi boot in one pendrive
 GhostXPS Convert OXPS files to PDF
-K3B K3B DVD/CD burner
 Marble Open Source Maps Tool
 TeamViewer Remote Viewer
 Teseract Teseract OCR + ImageMagik
 Thonny Python editor and IDE
-VLCMidi Videolan with MIDI support
 Exit Return to Main Menu

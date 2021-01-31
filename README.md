@@ -86,7 +86,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [Horacio esquiador](https://computeremuzone.com/ficha/710/horacio-esquiador) ![Pure binary](./resources/images/icons/binary.png)
 - [LPairs 2](http://lgames.sourceforge.net/LPairs/) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Mars Colonial](http://nosinmipixel.blogspot.com/2014/09/mars-colonial.html) ![Java 8 binary](./resources/images/icons/java.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [MIndustry](https://mindustrygame.github.io/) ![Java 14 binary](./resources/images/icons/java.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [MIndustry](https://mindustrygame.github.io/) ![Java 14 binary](./resources/images/icons/java.png) ![Raspian compatible](./resources/images/icons/raspbian.png): A sandbox tower defense game.
 - [Minetest](https://www.minetest.net/) with [Mineclone 2](https://malagaoriginal.blogspot.com/2019/03/minetest-con-mineclone-2-en-gnulinux-y.html) included. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [pcManiacs](http://www.sromero.org/wiki/spectrum/proyectos/pcmaziacs) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Rocks'n'Diamonds](https://www.artsoft.org/rocksndiamonds/) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
@@ -129,19 +129,21 @@ You can see the menus on English or Spanish depending of your locale configurati
 
 
 ## Tools for general propouse
-- [Angry IP Scanner](https://angryip.org)
-- [AnyDesk](https://anydesk.com)
-- [Beeper support](https://malagaoriginal.blogspot.com/2019/06/volver-usar-tu-altavoz-interno-con-beep.html)
-- [Depot MultiSystem](http://liveusb.info/): Live USB Multiboot.
-- [Draw.io](https://app.diagrams.net/)
-- [Ghost XPS](https://www.ghostscript.com/download/gxpsdnld.html)
-- [K3B](https://apps.kde.org/es/k3b)
-- [Marble maps](https://marble.kde.org/)
-- [Team Viewer](https://www.teamviewer.com)
-- [Tesseract OCR](https://github.com/tesseract-ocr)
-- [Thonny python IDE for beginners](https://thonny.org/)
-- [VideoLAN with MIDI support](https://wiki.videolan.org/Midi/)
+- [Angry IP Scanner](https://angryip.org) ![From package](./resources/images/icons/package.png)
+- [AnyDesk](https://anydesk.com) ![Pure binary](./resources/images/icons/binary.png)
+- [Beeper support](https://malagaoriginal.blogspot.com/2019/06/volver-usar-tu-altavoz-interno-con-beep.html) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Depot MultiSystem](http://liveusb.info/) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png): Live USB Multiboot.
+- [Draw.io](https://app.diagrams.net/) ![Pure binary](./resources/images/icons/binary.png)
+- [Ghost XPS](https://www.ghostscript.com/download/gxpsdnld.html) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [K3B](https://apps.kde.org/es/k3b) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Marble maps](https://marble.kde.org/) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Team Viewer](https://www.teamviewer.com) ![Pure binary](./resources/images/icons/binary.png)
+- [Tesseract OCR](https://github.com/tesseract-ocr) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Thonny python IDE for beginners](https://thonny.org/) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [VideoLAN with MIDI support](https://wiki.videolan.org/Midi/) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
+## AppImages
+- [VidCutter](https://github.com/ozmartian/vidcutter/blob/master/vidcutter)
 
 ## Tools for retro
 ### Programming

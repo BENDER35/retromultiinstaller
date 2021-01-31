@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Terminal=false
+Exec=/opt/appimages/VidCutter-6.0.0-x64.AppImage
+Path=/opt/appimages
+Name=VidCutter
+Icon=vidcutter
+Categories=AudioVideo;AudioVideoEditing;

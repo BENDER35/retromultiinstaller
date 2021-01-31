@@ -9,7 +9,6 @@ Software I'd like to add to the script in future, if it's possible.
 - [jslogo](https://calormen.com/jslogo)
 - [Scratch 3](https://scratch.mit.edu/)
 - [Miro Video Converter](http://www.mirovideoconverter.com/)
-- [Vidcutter](https://github.com/ozmartian/vidcutter)
 - [DAAD](https://github.com/daad-adventure-writer/DRC)
 - [GrafX2](http://grafx2.chez.com/)
 - [GB Studio](https://www.gbstudio.dev/)
@@ -27,7 +26,6 @@ Software I'd like to add to the script in future, if it's possible.
 - [libgdx](https://github.com/libgdx/libgdx): Framework java
 - [Pyxel](https://github.com/kitao/pyxel): Python engine to make retro games.
 - [Gfx2crtc](http://www.cpcwiki.eu/index.php/Gfx2crtc). GFX convert tools to amstrad cpc format.
-- [MIndustry](https://github.com/Anuken/Mindustry). A sandbox tower defense game.
 - [CPCEPower](https://www.cpcwiki.eu/forum/emulators/cpcepower-v2101/msg197261/?topicseen#msg197261). Amstrad CPC Emulator.
 - [DesktopCal.js](https://github.com/hvianna/desktopCal.js/).
 

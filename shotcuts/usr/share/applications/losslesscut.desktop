@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Terminal=false
+Exec=/opt/appimages/LosslessCut-linux.AppImage
+Path=/opt/appimages
+Name=LosslessCut
+Icon=losslesscut
+Categories=AudioVideo;AudioVideoEditing;
