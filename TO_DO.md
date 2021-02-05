@@ -2,7 +2,6 @@
 
 Software I'd like to add to the script in future, if it's possible.
 - [PyDance](https://icculus.org/pyddr/).
-- [Cannonball](https://github.com/djyt/cannonball)
 - [Prohibition](http://www.indieretronews.com/search/label/javacpc%20games)
 - [Maldita Castilla](https://locomalito.com/es/maldita_castilla.php)
 - [ZX Editor](https://zx-modules.de/?page_id=46)
@@ -28,6 +27,6 @@ Software I'd like to add to the script in future, if it's possible.
 - [Gfx2crtc](http://www.cpcwiki.eu/index.php/Gfx2crtc). GFX convert tools to amstrad cpc format.
 - [CPCEPower](https://www.cpcwiki.eu/forum/emulators/cpcepower-v2101/msg197261/?topicseen#msg197261). Amstrad CPC Emulator.
 - [DesktopCal.js](https://github.com/hvianna/desktopCal.js/).
-
+- [DCVG5K](http://dcvg5k.free.fr): Radiola VG5000 emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 I'll see this [list of remakes of old games](https://malagaoriginal.blogspot.com/2017/12/remakes-juegos-clasicos-para-linux.html).

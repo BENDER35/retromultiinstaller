@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Terminal=false
+Exec=/opt/linuxemus/sz81/sz81
+Path=/opt/linuxemus/sz81
+Name=SZ81 (ZX-81 emulator)
+Name[es]=SZ81 (Emulador de ZX-81)
+Icon=sz81

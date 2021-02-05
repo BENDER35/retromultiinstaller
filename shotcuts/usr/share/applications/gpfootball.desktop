@@ -1,0 +1,8 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Game Play Football
+Exec=/opt/linuxgames/gameplayfootball/build/gameplayfootball
+Path=/opt/linuxgames/gameplayfootball/build
+Icon=/opt/linuxgames/gameplayfootball/data/media/menu/league.png
+Keywords=Game

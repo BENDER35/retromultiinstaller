@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Terminal=false
+Exec=/opt/linuxemus/cannonball/build/cannonball
+Path=/opt/linuxemus/cannonball
+Name=Cannonball (Out Run emulator)
+Name[es]=Cannonball (Emulador de Out Run)
+Icon=cannonball
+Categories=Game;

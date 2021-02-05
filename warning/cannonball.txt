@@ -1,0 +1,7 @@
+CANNONBALL: Spectific Out Run emulator
+======================================
+
+You need put the Out Run roms in /opt/linuxemus/cannonball/roms
+
+To know the files you need type in console:
+/opt/linuxemus/cannonball/build/cannonball

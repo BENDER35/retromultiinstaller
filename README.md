@@ -45,9 +45,11 @@ You can see the menus on English or Spanish depending of your locale configurati
 
 
 ### Other 8-bits computers
+- [sz81](http://sz81.sourceforge.net). ZX 81 Emulador. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [XRoar](https://www.6809.org.uk/xroar/): Tandy CoCo & Dragon computers emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 ### Arcade
+- [Cannonball](https://github.com/djyt/cannonball): Out Run emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [MAME](https://mame.net) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 
@@ -83,6 +85,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [Abbey of crime extensum](http://www.abadiadelcrimenextensum.com/) ![Java binary](./resources/images/icons/java.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Abu Simbel Profanation DeLuxe](https://computeremuzone.com/ficha/598/) ![Pure binary](./resources/images/icons/binary.png) ![From source](./resources/images/icons/source.png)
 - [Amurak CBomber](https://github.com/Amunak/CBomber) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png). Bomberman clone for console.
+- [Game Play Football](https://github.com/vi3itor/GameplayFootball.git) ![From source](./resources/images/icons/source.png)
 - [Horacio esquiador](https://computeremuzone.com/ficha/710/horacio-esquiador) ![Pure binary](./resources/images/icons/binary.png)
 - [LPairs 2](http://lgames.sourceforge.net/LPairs/) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Mars Colonial](http://nosinmipixel.blogspot.com/2014/09/mars-colonial.html) ![Java 8 binary](./resources/images/icons/java.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
