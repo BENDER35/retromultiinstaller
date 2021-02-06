@@ -1,23 +1,8 @@
-AntiMicroX Virtual gamepad mapped to keyboard
-RVGL Remote control cars game
-AbbeyExt The Abbey of Crime Extensum
-UWOL Amazing platform game
-SMKClone Super Mario Kart clone
-SteamPac A Maze Game in 3D
-GPFootball Game Play Football
-MIndustry Tower defense game
-MarsCol Mars Colonial 3D Game
-HoracioES Horacio Esquiador
-Vorton A Highway Encounter Remake
-ZeldaSolarus The Legend of Zelda(Solarus)
-AbuSimbel Abu Simbel Profanation DeLuxe Remake
-Minetest Minetest with Mineclone
-StepMania Dance pads game
-Temptations Remake PC from MSX version
-OpenTyrian Native Tyrian Engine
-ROTT Rise of the Triad Engine
-RocksNDiamonds Boulder Dash clone
-LPairs Pairs game (with TENTE cards)
-pcMaziacs Remake PC from ZX Spectrum version
-Amurak Amurak Cbomber remake for console
+PowerGames Games with best graphics
+Remakes New version of Classic games
+Engines New engines for Classic games
+JavaGames Games written in Java
+SimpleGames Games with most simple graphics
+BashGames Games for Unix console
+ToolsGame Tools for gaming
 Exit Return to Main Menu

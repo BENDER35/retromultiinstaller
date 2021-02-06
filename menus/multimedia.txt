@@ -1,4 +1,3 @@
-VLCMidi Videolan with MIDI support
 K3B K3B DVD/CD burner
 LosslessCut Cut and join videos
 VidCutter Cut and join videos
