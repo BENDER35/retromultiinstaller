@@ -32,14 +32,14 @@ if [ ! -d "$LDRAWHOME/models" ]; then
     git clone https://github.com/cpcbegin/tentemodels $LDRAWHOME/models
 fi
 #TENTE
-#if [ ! -d "$LDRAWHOME/tente/parts" ]; then
-#    echo ">>> Installing TENTE 3D pieces"
-#    wget -c https://www.dropbox.com/s/9ylx1tparps72ta/LDrawTente_Ultima.zip?dl=1 -O $LDRAWTMP/LDrawTente_Ultima.zip
-#    unzip -xu $LDRAWTMP/LDrawTente_Ultima.zip -d $LDRAWHOME/tente
-#    rm $LDRAWTMP/LDrawTente_Ultima.zip
-#    echo "Renombramos LDCONFIG.LDR por LDConfig.ldr (compatibilidad con software nativo GNU/Linux)"
-#    mv $LDRAWHOME/tente/LDCONFIG.LDR $LDRAWHOME/tente/LDConfig.ldr
-#fi
+if [ ! -d "$LDRAWHOME/tente/parts" ]; then
+    echo ">>> Installing TENTE 3D pieces"
+    wget -c https://www.dropbox.com/s/9ylx1tparps72ta/LDrawTente_Ultima.zip?dl=1 -O $LDRAWTMP/LDrawTente_Ultima.zip
+    unzip -xu $LDRAWTMP/LDrawTente_Ultima.zip -d $LDRAWHOME/tente
+    rm $LDRAWTMP/LDrawTente_Ultima.zip
+    echo "Renombramos LDCONFIG.LDR por LDConfig.ldr (compatibilidad con software nativo GNU/Linux)"
+    mv $LDRAWHOME/tente/LDCONFIG.LDR $LDRAWHOME/tente/LDConfig.ldr
+fi
 #LEGO
 if [ ! -d "/usr/share/ldraw" ]; then
     echo ">>> Installing LEGO 3D pieces"
