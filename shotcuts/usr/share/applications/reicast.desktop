@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Encoding=UTF-8
+Name=Reicast (Dreamcast emulator)
+Name[es]=Reicast (Emulador Dreamcast)
+Icon=/opt/linuxemus/reicast/reicast/linux/reicast.png
+Exec=/opt/linuxemus/reicast/reicast/linux/reicast.elf
+Path=/opt/linuxemus/reicast/reicast/linux
+Terminal=false

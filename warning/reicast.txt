@@ -1,0 +1,16 @@
+Reicast (Dreamcast emulator) installed
+=======================================
+
+Copy ROM files to ~/.local/share/reicast/data/
+- dc_boot.bin
+- dc_flash.bin
+
+To open a ROM
+--------------
+./reicast.elf /path/to/rom.cdi
+
+Key bindings
+------------
+Arrow keys: arrow keys
+A: v
+Start: Enter
