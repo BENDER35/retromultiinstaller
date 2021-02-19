@@ -3,6 +3,6 @@ MIndustry Tower defense game
 Minetest Minetest with Mineclone
 RVGL Remote control cars game
 StepMania Dance pads game
-Temptations Remake PC from MSX version
+VDrift Great race cars game
 UWOL Amazing platform game
 Exit Return to Games Menu

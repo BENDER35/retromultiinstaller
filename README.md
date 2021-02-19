@@ -98,6 +98,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [SteamPac](https://sourceforge.net/projects/steampac/). A maze game in 3D. ![Pure binary](./resources/images/icons/binary.png)
 - [Step Mania](https://www.stepmania.com/) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Temptations](https://github.com/pipagerardo/temptations) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [VDrift](http://vdrift.net/) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [UWOL](https://www.mojontwins.com/juegos_mojonos/uwol-quest-for-money/) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Vorton, a Highway Encounter remake](https://github.com/zerojay/vorton) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
