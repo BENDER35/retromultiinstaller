@@ -1,14 +1,15 @@
-CPCDiskXP Amstrad CPC DSK Editor
-ConvImgCPC PC image converter to CPC
-CPCTools Amstrad CPC programming tools
-Martine Native PC image converter to CPC
-CPCXFS Amstrad CPC DSK file system tool
-Nocart Create CPC+ image cartridge
-TZXTools ZX Spectrum tap manager
-GimpCBM Commodore addons for GIMP
-PixelPol Pixel Polizei 2020
 CASTools MSX cas tape image manager
+ConvImgCPC PC image converter to CPC
+CPCDiskXP Amstrad CPC DSK Editor
+CPCXFS Amstrad CPC DSK file system tool
+CPCTools Amstrad CPC programming tools
+GimpCBM Commodore addons for GIMP
+Martine Native PC image converter to CPC
+Nocart Create CPC+ image cartridge
+PixelPol Pixel Polizei 2020
+SplitPather Path structure fixed to retro gadgets
 Tap2Wav Commodore tap to wav converter
 Tap2WavJP Sharp X1G tap to wav converter
+TZXTools ZX Spectrum tap manager
 UberCassette Several 8-bits tape converter
 Exit Return to RetroTools Menu

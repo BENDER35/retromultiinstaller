@@ -160,17 +160,18 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [Z88DK - The Development Kit for Z80 Computers](https://github.com/z88dk/z88dk). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 ### Retro tools
+- [CasTools](https://github.com/lunderhage/c64tapedecode). MSX cas tape images converter. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [c64tapedecode](https://github.com/lunderhage/c64tapedecode) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [ConvImgCPC](https://cpcrulez.fr/emulateurs_UTIL-GRA-convimgcpc.htm) ![Runs with wine](./resources/images/icons/wine.png)
 - [CPCDiskXP](http://www.cpcmania.com/cpcdiskxp/cpcdiskxp.htm) ![Runs with wine](./resources/images/icons/wine.png)
 - [CPCTools (by Ralferoo)](https://github.com/ralferoo/cpctools). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [CPCXFS](http://cpctech.cpc-live.com/download.html). Gestor de imagenes DSK de discos de Amstrad CPC. ![From source](./resources/images/icons/source.png)
 - [NOCart](http://www.cpcwiki.eu/index.php/Nocart): Convert Amstrad DSK images to CPR cartridge images. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Pixel Polizei 2020](https://csdb.dk/release/?id=198001) ![Pure java](./resources/images/icons/java.png)
-- [c64tapedecode](https://github.com/lunderhage/c64tapedecode) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [CasTools](https://github.com/lunderhage/c64tapedecode). MSX cas tape images converter. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Martine](https://github.com/jeromelesaux/martine) ![Pure binary](./resources/images/icons/binary.png) ![Source avalaible](./resources/images/icons/source.png)
-- [TZX Tools](https://github.com/shred/tzxtools). Gestor de imagenes de cintas de ZX Spectrum (TZX) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Pixel Polizei 2020](https://csdb.dk/release/?id=198001) ![Pure java](./resources/images/icons/java.png)
+- [SplitPather](https://malagaoriginal.blogspot.com/search?updated-max=2021-01-28). Copy files with an extension to a new path with a new structure for easy navigation. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Ubercassette](http://www.retroreview.com/iang/UberCassette/). Several 8 bit systems tape converter. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [TZX Tools](https://github.com/shred/tzxtools). Gestor de imagenes de cintas de ZX Spectrum (TZX) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [tap2wav mtfuji](https://github.com/mtfuji/tap2wav). Manage Sharp X1G tape images. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 ### Retro Languages

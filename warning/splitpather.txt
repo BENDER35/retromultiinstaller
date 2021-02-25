@@ -1,0 +1,10 @@
+SplitPather installed
+======================
+
+This tool copy files with an extension to a new path with a new structure for easy navigation
+
+Now you have the new comand 'splitpather' in your GNU/Linux. Use like this:
+
+splitpather START_PATH DESTINATION_PATH [EXT] [DEPTH]
+
+Example: splitpather "/home/myself/amstrad_cpc" "/media/my_gotek" dsk 3
