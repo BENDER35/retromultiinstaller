@@ -1,5 +1,6 @@
 AngryIPScanner Search IPs in a subnet
 AnyDesk Remote Viewer
+Asbru Connection Manager
 Beeper Activate internal speaker beep
 DepotMulti Multi boot in one pendrive
 GhostXPS Convert OXPS files to PDF
