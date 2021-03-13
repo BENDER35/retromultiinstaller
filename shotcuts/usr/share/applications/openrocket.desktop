@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Encoding=UTF-8
+Name=Open Rocket
+Comment=design, simulate and fly rockets
+Comment[es]=diseño, simulación y vuelo de cohetes
+Icon=openrocket
+Exec=/usr/lib/jvm/java-8-openjdk-amd64/bin/java -jar /opt/javagames/openrocket/openrocket.jar
+Path=/opt/javagames/openrocket
+Terminal=false
+Categories=Education;Science
