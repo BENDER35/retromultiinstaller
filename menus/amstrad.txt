@@ -1,6 +1,6 @@
 ArnoldRoflor Arnold Rofl0r
 Caprice32CP Caprice32 Collin Pitral
-CPCEmu New advanced CPCEmu 2.0
+CPCEmu New advanced CPCEmu 2.2
 JavaCPC Java CPC emulator
 JoycePCW Joyce PCW/Anne emulator
 WinAPE WinAPE CPC emulator
