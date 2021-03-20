@@ -6,4 +6,6 @@ LDDesignPad LDraw text editor
 LeoCAD Native LDraw editor
 LD4DStudio Native LDraw editor
 LDCad Native LDraw editor
+PovRayWiz2 PovRay Wizzard 2
+TuboGen Generates tube LDraw piece
 Exit Return to Main Menu

@@ -17,13 +17,10 @@ sudo apt install -y git wget
 
 echo ">>> Creating all folders we need"
 for f in $LDRAWHOME $LDRAWHOME/tente $LDRAWTMP $APPSMERGED $DESKTOPDIR; do
-    if [ -d $f ]; then
-        echo "$f ya existe."
-    else
-        mkdir -p $f
-        #sudo chown -R $FIRSTSUDOUSER f
-        echo "Creado $f"
-    fi
+    sudo mkdir -p $f
+    sudo chmod a+w $f
+    #sudo chown -R $FIRSTSUDOUSER f
+    echo "Creado $f"
 done
 
 #modelos

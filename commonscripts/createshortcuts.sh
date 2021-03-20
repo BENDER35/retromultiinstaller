@@ -11,10 +11,10 @@ if [ -n "$1" ]; then
     sudo mkdir -p /etc/xdg/menus/applications-merged
     sudo cp -f "../shotcuts/etc/xdg/menus/applications-merged/$1.menu" /etc/xdg/menus/applications-merged/
     sudo cp -f "../shotcuts/usr/share/pixmaps/$1.png" /usr/share/pixmaps/
-    for category in emulators tente3d; do
-        if [ -f "/usr/share/desktop-directories/$category.directory" ]; then
-            echo "WARNING: $category category exists!"
-        else
+    categories=$(ls -1 ../shotcuts/usr/share/desktop-directories/ | cut -d"." -f1)
+    for category in $categories; do
+        if [ ! -f "/usr/share/desktop-directories/$category.directory" ]; then
+            echo "SUCCESS: $category category NOW exists!"
             sudo cp -f ../shotcuts/usr/share/desktop-directories/$category.directory /usr/share/desktop-directories/$category.directory
             sudo cp -f ../shotcuts/usr/share/pixmaps/$category.png /usr/share/pixmaps/
         fi

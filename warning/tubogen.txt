@@ -1,0 +1,7 @@
+Generador de tubos de Jasolo
+============================
+
+Genera una pieza LDraw de tubo TENTE personalizada.
+
+Para detalles sobre su uso visitar TENTELAND (requiere autenticación):
+http://tenteros.land/foro/viewtopic.php?f=46&t=2547

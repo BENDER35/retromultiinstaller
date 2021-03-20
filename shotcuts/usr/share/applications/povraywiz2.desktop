@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Encoding=UTF-8
+Name=PovRay TENTE 3D wizard II
+Name[es]=Asistente TENTE 3D para PovRay II
+Comment=Optimize povray files to render TENTE 3D
+Comment[es]=Optimiza archivos povray para TENTE 3D
+Icon=povraywiz2
+Exec=sensible-browser /opt/ldraw/webapps/povraywiz2/pov.html
+Path=/opt/ldraw/webapps
+Terminal=false
+Categories=Game;

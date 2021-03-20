@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Encoding=UTF-8
+Name=TENTE tube generator
+Name[es]=Generador de tubos TENTE
+Comment=Generates custom TENTE tube piece
+Comment[es]=Genera ficha TENTE de tubo personalizada
+Icon=tubogen
+Exec=sensible-browser /opt/ldraw/webapps/tubogen/tubo.html
+Path=/opt/ldraw/webapps
+Terminal=false
+Categories=Game;
