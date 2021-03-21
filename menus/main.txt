@@ -5,6 +5,7 @@ Tente3D Software for Tente 3D
 Education Educational Software
 Multimedia Tools for audio, video, CD/DVD
 Tools Tools for generic propouses
+WebApps Apps to run in web browser
 Misc Miscellaneous Software
 Update Update and Configuration
 Exit Exit this script

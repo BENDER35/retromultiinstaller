@@ -48,6 +48,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [sz81](http://sz81.sourceforge.net). ZX 81 Emulador. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [XRoar](https://www.6809.org.uk/xroar/): Tandy CoCo & Dragon computers emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
+
 ### Arcade
 - [Cannonball](https://github.com/djyt/cannonball): Out Run emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [MAME](https://mame.net) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
@@ -138,22 +139,35 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [Wings 3D](http://www.wings3d.com/)) ![Pure binary](./resources/images/icons/binary.png)
 
 
+## Multimedia
+- [Beeper support](https://malagaoriginal.blogspot.com/2019/06/volver-usar-tu-altavoz-interno-con-beep.html) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [K3B](https://apps.kde.org/es/k3b) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [VideoLAN with MIDI support](https://wiki.videolan.org/Midi/) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+
+
 ## Tools for general propouse
 - [Angry IP Scanner](https://angryip.org) ![From package](./resources/images/icons/package.png)
 - [AnyDesk](https://anydesk.com) ![Pure binary](./resources/images/icons/binary.png)
-- [Beeper support](https://malagaoriginal.blogspot.com/2019/06/volver-usar-tu-altavoz-interno-con-beep.html) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Ásbrú Connection Manager](https://www.asbru-cm.net) ![From package](./resources/images/icons/package.png)
 - [Depot MultiSystem](http://liveusb.info/) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png): Live USB Multiboot.
 - [Draw.io](https://app.diagrams.net/) ![Pure binary](./resources/images/icons/binary.png)
 - [Ghost XPS](https://www.ghostscript.com/download/gxpsdnld.html) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [K3B](https://apps.kde.org/es/k3b) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Marble maps](https://marble.kde.org/) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Team Viewer](https://www.teamviewer.com) ![Pure binary](./resources/images/icons/binary.png)
 - [Tesseract OCR](https://github.com/tesseract-ocr) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Thonny python IDE for beginners](https://thonny.org/) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [VideoLAN with MIDI support](https://wiki.videolan.org/Midi/) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+
 
 ## AppImages
 - [VidCutter](https://github.com/ozmartian/vidcutter/blob/master/vidcutter)
+
+
+## Web Apps for general propouse
+- [jslogo](https://calormen.com/jslogo) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [DesktopCal.js](https://github.com/hvianna/desktopCal.js/). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Easi-Amsword to HTML converter](https://gitlab.com/cpcbegin/easiamsword2html) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+
+
 
 ## Tools for retro
 ### Programming

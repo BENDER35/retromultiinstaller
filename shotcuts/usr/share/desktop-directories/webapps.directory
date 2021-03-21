@@ -1,0 +1,8 @@
+[Desktop Entry]
+Version=1.1
+Name=Web apps
+Name[es]=Aplicaciones Web
+Comment=Apps running in a web browser
+Comment[es]=Aplicaciones que se ejecutan en un navegador web
+Icon=webapps
+Type=Directory

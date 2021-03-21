@@ -3,6 +3,7 @@ ConvImgCPC PC image converter to CPC
 CPCDiskXP Amstrad CPC DSK Editor
 CPCXFS Amstrad CPC DSK file system tool
 CPCTools Amstrad CPC programming tools
+EAmswordConv CPC's easi-amsword to HMTL converter
 GimpCBM Commodore addons for GIMP
 Martine Native PC image converter to CPC
 Nocart Create CPC+ image cartridge
