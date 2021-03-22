@@ -2,7 +2,7 @@
 Type=Application
 Encoding=UTF-8
 Name=TENTE tube generator
-Name[es]=Generador de tubos TENTE
+Name[es]=TENTE 3D: Generador de tubos
 Comment=Generates custom TENTE tube piece
 Comment[es]=Genera ficha TENTE de tubo personalizada
 Icon=tubogen

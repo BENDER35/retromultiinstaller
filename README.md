@@ -121,6 +121,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [LDCad](http://www.melkert.net/LDCad) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [LeoCad](https://github.com/leozide/leocad) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [PovRay Wizard](https://www.dropbox.com/s/bffd8t1mcwxosqu/pov.html?dl=1) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Proa text generator](https://www.dropbox.com/s/rgtxppi4wh6ivcq/proa.html?dl=1) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Tube generator](http://tente.webcindario.com/tubo.html) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 

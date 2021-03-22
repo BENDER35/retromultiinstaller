@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Encoding=UTF-8
+Name=TENTE proa text generator
+Name[es]=TENTE 3D: Generador de textos para proas
+Comment=Generates custom TENTE proa text piece
+Comment[es]=Genera ficha TENTE de texto para proas personalizada
+Icon=proasgen
+Exec=sensible-browser /opt/ldraw/webapps/proasgen/proa.html
+Path=/opt/ldraw/webapps
+Terminal=false
