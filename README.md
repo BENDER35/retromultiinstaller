@@ -136,6 +136,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [OpenRocket](https://openrocket.info/): Everything you need to design, simulate and fly better rockets ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [OpenSCAD](https://www.openscad.org/) ![From package](./resources/images/icons/package.png)
 - [OpenToonz](https://github.com/opentoonz/opentoonz) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Scratch 3](https://scratch.mit.edu/). Lastest Scratch 3 ![From package](./resources/images/icons/package.png)
 - [SimulIDE](https://www.simulide.com). Electronics circuit simulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Wings 3D](http://www.wings3d.com/)) ![Pure binary](./resources/images/icons/binary.png)
 
@@ -157,6 +158,9 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [Team Viewer](https://www.teamviewer.com) ![Pure binary](./resources/images/icons/binary.png)
 - [Tesseract OCR](https://github.com/tesseract-ocr) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Thonny python IDE for beginners](https://thonny.org/) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+
+## Programing games
+- [Godot Engine](https://godotengine.org/) ![Pure binary](./resources/images/icons/binary.png)
 
 
 ## AppImages

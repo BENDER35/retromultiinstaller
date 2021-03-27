@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Encoding=UTF-8
+Name=Godot Engine
+Comment=Games development
+Comment[es]=Entorno de desarrollo de juegos
+Icon=godotengine
+Exec=/opt/linuxutils/godotengine/godotengine
+Path=/opt/linuxutils/godotengine
+Terminal=false
+Categories=Development;

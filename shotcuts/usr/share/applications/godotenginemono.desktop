@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Encoding=UTF-8
+Name=Godot Engine (Mono/C# support)
+Name[es]=Godot Engine (con soporte Mono/C#)
+Comment=Games development
+Comment[es]=Entorno de desarrollo de juegos
+Icon=godotenginemono
+Exec=/opt/linuxutils/godotenginemono/godotenginemono
+Path=/opt/linuxutils/godotenginemono
+Terminal=false
+Categories=Development;

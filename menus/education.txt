@@ -3,6 +3,7 @@ DrawIO 3D flow diagrams software
 FreeCAD 3D parametric modeler
 OpenRocket Design simulate fly rockets
 OpenToonZ 2D animation software
+Scratch3 Install latest Scratch
 SimulIDE Electronics circuits simulator
 StopMotion Linux Stop Motion util
 Wings3D Advanced Subdivision Modeler
