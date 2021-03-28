@@ -1,0 +1,14 @@
+#/bin/bash
+sudo apt -y install wget
+wget -c https://sunflower-fm.org/pub/sunflower-0.4.62-3.all.deb -O sunflower.deb
+sudo dpkg -i sunflower.deb
+sudo apt install -fy
+rm sunflower.deb
+# from source
+#sudo apt -y install git python3-gi python3-chardet gir1.2-gtk-3* gir1.2-notify* gir1.2-gdkpixbuf* gir1.2-vte-2.* gir1.2-glib-2* gir1.2-pango-1*
+#git clone https://gitlab.com/MeanEYE/Sunflower sunflower
+#cd sunflower
+#python3 ./setup.py build
+#sudo python3 ./setup.py install
+##pip install pygobject chardet
+##rehash

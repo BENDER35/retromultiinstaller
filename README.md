@@ -123,10 +123,9 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [PovRay Wizard](https://www.dropbox.com/s/bffd8t1mcwxosqu/pov.html?dl=1) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Proa text generator](https://www.dropbox.com/s/rgtxppi4wh6ivcq/proa.html?dl=1) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Tube generator](http://tente.webcindario.com/tubo.html) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-
+- [StopMotion for Tente 3D](https://www.dropbox.com/s/7iq2ucjaha622xd/stopmotion.html?dl=1) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 [TENTE 3D](https://www.dropbox.com/s/irba95qphdxtiq7/LDrawTente_Ultima.zip?dl=0) y [LEGO 3D](http://www.ldraw.org) supported.
-
 
 
 ## Educational software
@@ -154,6 +153,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [Depot MultiSystem](http://liveusb.info/) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png): Live USB Multiboot.
 - [Draw.io](https://app.diagrams.net/) ![Pure binary](./resources/images/icons/binary.png)
 - [Ghost XPS](https://www.ghostscript.com/download/gxpsdnld.html) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Sunflower](https://sunflower-fm.org). Double panel file explorer ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Marble maps](https://marble.kde.org/) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Team Viewer](https://www.teamviewer.com) ![Pure binary](./resources/images/icons/binary.png)
 - [Tesseract OCR](https://github.com/tesseract-ocr) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)

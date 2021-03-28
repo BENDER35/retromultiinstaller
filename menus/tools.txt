@@ -5,6 +5,7 @@ Beeper Activate internal speaker beep
 DepotMulti Multi boot in one pendrive
 GhostXPS Convert OXPS files to PDF
 Marble Open Source Maps Tool
+SunFlower Double panel file explorer
 TeamViewer Remote Viewer
 Teseract Teseract OCR + ImageMagik
 Thonny Python editor and IDE
