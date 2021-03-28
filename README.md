@@ -161,6 +161,8 @@ You can see the menus on English or Spanish depending of your locale configurati
 
 ## Programing games
 - [Godot Engine](https://godotengine.org/) ![Pure binary](./resources/images/icons/binary.png)
+- [LÖVE](https://love2d.org/) ![From package](./resources/images/icons/package.png)
+- [LUA](https://ubunlog.com/lua-lenguaje-scripting-ubuntu/) ![From package](./resources/images/icons/package.png)
 
 
 ## AppImages

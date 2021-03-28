@@ -9,8 +9,6 @@ Software I'd like to add to the script in future, if it's possible.
 - [DAAD](https://github.com/daad-adventure-writer/DRC)
 - [GrafX2](http://grafx2.chez.com/)
 - [GB Studio](https://www.gbstudio.dev/)
-- [LÖVE](https://love2d.org/)
-- [LUA](https://ubunlog.com/lua-lenguaje-scripting-ubuntu/)
 - [Pilas Engine](http://pilas-engine.com.ar/)
 - [Ancurio/mkxp](https://github.com/Ancurio/mkxp): make games in Rubi.
 - [Easyrpg](https://easyrpg.org/)
