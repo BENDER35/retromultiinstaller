@@ -1,0 +1,12 @@
+[Desktop Entry]
+Encoding=UTF-8
+Version=1.0
+Type=Application
+Terminal=false
+Exec=/opt/linuxutils/goxel/goxel
+Path=/opt/linuxutils/goxel
+Name=Goxel
+Comment=GNU Voxel editor
+Comment[es]=Editor Voxel (GNU y gratuito)
+Icon=goxel
+Categories=Graphics;3DGraphics;RasterGraphics

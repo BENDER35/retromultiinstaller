@@ -128,16 +128,20 @@ You can see the menus on English or Spanish depending of your locale configurati
 [TENTE 3D](https://www.dropbox.com/s/irba95qphdxtiq7/LDrawTente_Ultima.zip?dl=0) y [LEGO 3D](http://www.ldraw.org) supported.
 
 
+## Render & 3D
+- [FreeCad](https://github.com/FreeCAD/FreeCAD/) ![From package](./resources/images/icons/package.png)
+- [Goxel](https://goxel.xyz). Voxel editor ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [OpenSCAD](https://www.openscad.org/) ![From package](./resources/images/icons/package.png)
+- [Wings 3D](http://www.wings3d.com/)) ![Pure binary](./resources/images/icons/binary.png)
+
+
 ## Educational software
 - [Celestia](https://celestia.es/) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [FreeCad](https://github.com/FreeCAD/FreeCAD/) ![From package](./resources/images/icons/package.png)
 - [Linux StopMotion](http://linuxstopmotion.org) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [OpenRocket](https://openrocket.info/): Everything you need to design, simulate and fly better rockets ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [OpenSCAD](https://www.openscad.org/) ![From package](./resources/images/icons/package.png)
 - [OpenToonz](https://github.com/opentoonz/opentoonz) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Scratch 3](https://scratch.mit.edu/). Lastest Scratch 3 ![From package](./resources/images/icons/package.png)
 - [SimulIDE](https://www.simulide.com). Electronics circuit simulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Wings 3D](http://www.wings3d.com/)) ![Pure binary](./resources/images/icons/binary.png)
 
 
 ## Multimedia

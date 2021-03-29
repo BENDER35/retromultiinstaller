@@ -1,2 +1,2 @@
 #/bin/bash
-sudo apt -y openscad-mcad
+sudo apt -y install openscad-mcad
