@@ -9,5 +9,6 @@ PCSXR Playstation emulator
 PCSX2 Playstation 2 emulator
 ReiCast Dreamcast emulator
 Stella Atari 2600 emulator
+VirtualJaguar Atari Jaguar emulator
 ZSNES SNES emulator
 Exit Return to Emulators Menu

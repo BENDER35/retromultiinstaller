@@ -1,0 +1,8 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Terminal=false
+Exec=/opt/linuxemus/virtualjaguar/virtualjaguar
+Path=/opt/linuxemus/virtualjaguar
+Name=Virtual Jaguar
+Icon=/opt/linuxemus/virtualjaguar/res/vj-icon.png
