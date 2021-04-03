@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Terminal=false
+Exec=/opt/linuxemus/rc700/rc700 -bootf rccpm22.imd
+Path=/opt/linuxemus/rc700
+Name=Regnecentralen RC700 Emulator
+Name[es]=RC700: emulador
+Icon=rc700

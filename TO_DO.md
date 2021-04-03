@@ -26,7 +26,8 @@ Software I'd like to add to the script in future, if it's possible.
 - [Yorg](https://www.ya2.it/pages/yorg.html): Yorg’s an Open Racing Game
 - [best-open-source-games](https://www.slant.co/topics/1933/~best-open-source-games)
 - [TI99Sim](https://github.com/billzajac/ti99sim). Texas Instruments TI99 emulator ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-
+- [Virtual-Jaguar-Rx](https://github.com/djipi/Virtual-Jaguar-Rx)
+- [Educational software](https://malagaoriginal.blogspot.com/2012/12/programas-educativos-para-gnulinux.html)
 
 I'll see this [list of remakes of old games](https://malagaoriginal.blogspot.com/2017/12/remakes-juegos-clasicos-para-linux.html).
 
