@@ -1,6 +1,0 @@
-ZX Dandanator ROM Generator
-===========================
-
-Only works in GNU/Linux distros than allows install Java 8
-
-¡USE AT YOUR OWN RISK!

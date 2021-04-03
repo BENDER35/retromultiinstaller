@@ -1,9 +1,0 @@
-[Desktop Entry]
-Version=1.0
-Type=Application
-Terminal=false
-Exec= /usr/lib/jvm/java-8-openjdk-amd64/bin/java -jar /opt/linuxemus/cpcdangen/cpcdangen.jar
-Path=/opt/linuxgames/MarsColonial
-Name=CPC Dandanator ROM generator
-Name[es]=CPC Dandanator: Generador de ROM
-Icon=cpcdangen

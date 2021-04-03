@@ -1,9 +1,0 @@
-[Desktop Entry]
-Version=1.0
-Type=Application
-Terminal=false
-Exec= /usr/lib/jvm/java-8-openjdk-amd64/bin/java -jar /opt/linuxemus/zxdangencpm/zxdangen.jar
-Path=/opt/linuxemus/zxdangencpm
-Name=ZX Dandanator ROM generator (CP/M 1.0)
-Name[es]=ZX Dandanator: Generador de ROM para CP/M 1.0
-Icon=cpcdangen

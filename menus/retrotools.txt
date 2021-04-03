@@ -1,6 +1,5 @@
 RetroDev Retro development tools
 RetroLang Retro programming languages
 RetroMedia Retro media managers
-RetroFW Retro firmware managers
 RetroAux Other auxiliary retro tools
 Exit Return to Main Menu
