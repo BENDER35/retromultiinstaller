@@ -1,0 +1,6 @@
+ZX Dandanator ROM Generator with CPM 1.0
+=========================================
+
+Only works in GNU/Linux distros than allows install Java 8
+
+¡USE AT YOUR OWN RISK!

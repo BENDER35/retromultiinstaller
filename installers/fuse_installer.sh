@@ -1,4 +1,5 @@
 #/bin/bash
 #FUSE ZX Spectrum
-sudo apt install -y fuse-emulator-gtk fuse-emulator-utils spectrum-roms
+sudo apt install -y fuse-emulator-gtk fuse-emulator-utils
+sudo apt install -y spectrum-roms
 ../commonscripts/createshortcuts.sh fuse-gtk

@@ -1,4 +1,4 @@
 #/bin/bash
-#FBZX Spectrum
-sudo apt install -y spectemu-x11 spectrum-roms
+sudo apt install -y spectemu-x11
+sudo apt install -y spectrum-roms
 ../commonscripts/createshortcuts.sh xspect

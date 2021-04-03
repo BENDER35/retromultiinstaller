@@ -1,16 +1,8 @@
-CASTools MSX cas tape image manager
 ConvImgCPC PC image converter to CPC
-CPCDiskXP Amstrad CPC DSK Editor
-CPCXFS Amstrad CPC DSK file system tool
 CPCTools Amstrad CPC programming tools
 EAmswordConv CPC's easi-amsword to HMTL converter
 GimpCBM Commodore addons for GIMP
 Martine Native PC image converter to CPC
-Nocart Create CPC+ image cartridge
 PixelPol Pixel Polizei 2020
 SplitPather Path structure fixed to retro gadgets
-Tap2Wav Commodore tap to wav converter
-Tap2WavJP Sharp X1G tap to wav converter
-TZXTools ZX Spectrum tap manager
-UberCassette Several 8-bits tape converter
 Exit Return to RetroTools Menu
