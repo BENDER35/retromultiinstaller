@@ -1,6 +1,6 @@
 Celestia To travel between stars
 DrawIO 3D flow diagrams software
-FreeCAD 3D parametric modeler
+FreeMind Conceptual map
 GanttProject Gantt diagrams & project scheduling
 OpenRocket Design simulate fly rockets
 OpenToonZ 2D animation software

@@ -62,6 +62,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [PCSX2](https://pcsx2.net/): Playstation II ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [ReiCast](https://github.com/reicast/reicast-emulator/blob/alpha/README.md): DreamCast emulator ![From package](./resources/images/icons/package.png)
 - [Stella](https://stella-emu.github.io/): Atari 2600 ![From package](./resources/images/icons/package.png)
+- [Virtual Jaguar](https://icculus.org/virtualjaguar/) ![From package](./resources/images/icons/package.png)
 - [ZSNES](http://www.zsnes.com/): SNES ![From package](./resources/images/icons/package.png)
 
 
@@ -137,6 +138,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 
 ## Educational software
 - [Celestia](https://celestia.es/) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Free Mind](http://freemind.sourceforge.net) ![Pure java](./resources/images/icons/java.png)
 - [Gantt Project](https://descargarganttproject.org/linux/) ![From package](./resources/images/icons/package.png)
 - [Linux StopMotion](http://linuxstopmotion.org) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [OpenRocket](https://openrocket.info/): Everything you need to design, simulate and fly better rockets ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
