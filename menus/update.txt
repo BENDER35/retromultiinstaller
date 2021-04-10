@@ -1,4 +1,5 @@
 compress compress/uncompress software
+dvd DVD support
 exfat Exfat format support
 synaptic Synaptic+gdebi installer
 fonts Install special fonts
