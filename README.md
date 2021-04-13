@@ -56,12 +56,13 @@ You can see the menus on English or Spanish depending of your locale configurati
 
 ### Consoles
 - [DesmuME](http://desmume.org/): Nintendo DS. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Dolphin](https://github.com/dolphin-emu/dolphin): WII & Game Cube emulator ![From package](./resources/images/icons/package.png)
+- [Dolphin](https://github.com/dolphin-emu/dolphin): WII & Game Cube emulator. ![From package](./resources/images/icons/package.png)
 - [Osmose](https://segaretro.org/Osmose) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [PCSXR](https://github.com/iCatButler/pcsxr): Playstation ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [PCSXR](https://github.com/iCatButler/pcsxr): Playstation. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [PCSX2](https://pcsx2.net/): Playstation II ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [ReiCast](https://github.com/reicast/reicast-emulator/blob/alpha/README.md): DreamCast emulator ![From package](./resources/images/icons/package.png)
-- [Stella](https://stella-emu.github.io/): Atari 2600 ![From package](./resources/images/icons/package.png)
+- [Redream](https://redream.io/): DreamCast emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [ReiCast](https://github.com/reicast/reicast-emulator/blob/alpha/README.md): DreamCast emulator. ![From package](./resources/images/icons/package.png)
+- [Stella](https://stella-emu.github.io/): Atari 2600. ![From package](./resources/images/icons/package.png)
 - [Virtual Jaguar](https://icculus.org/virtualjaguar/) ![From package](./resources/images/icons/package.png)
 - [ZSNES](http://www.zsnes.com/): SNES ![From package](./resources/images/icons/package.png)
 

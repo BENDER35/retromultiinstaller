@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Encoding=UTF-8
+Name=Redream (Dreamcast)
+Name[es]=Redream (Dreamcast)
+Comment=Dreamcast Emulator
+Comment[es]=Emulador de Dreamcast
+Icon=redream
+Exec=/opt/linuxemus/redream/redream
+Path=/opt/linuxemus/redream
+Terminal=false
