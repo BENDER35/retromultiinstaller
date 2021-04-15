@@ -68,6 +68,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 
 
 ### Several systems
+- [Clock Signal](https://github.com/TomHarte/CLK) Several 8 bits computers and consoles ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Higan](https://byuu.org/higan/) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Mednafen](https://mednafen.github.io/) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [PCEM](https://pcem-emulator.co.uk). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)

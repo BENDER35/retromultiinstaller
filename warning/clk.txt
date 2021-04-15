@@ -1,0 +1,15 @@
+Clock Signal emulator installer (CLK)
+=====================================
+
+Run this emulator from console:
+
+clksignal file
+
+Where file is an tape, disk, cartridge, etc... from one of these machines:
+
+Acorn Electron - Amstrad CPC - Apple II/II+ and IIe - Atari 2600
+Atari ST - ColecoVision - Commodore Vic-20 (and Commodore 1540/1)
+Macintosh 512ke and Plus - MSX 1 - Oric 1/Atmos
+Sega Master System - Sinclair ZX80/81 - Sinclair ZX Spectrum +2a/+3.
+
+All the neccesary ROMs must be on /usr/local/share/CLK
