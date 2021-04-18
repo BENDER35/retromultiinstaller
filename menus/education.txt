@@ -2,6 +2,7 @@ Celestia To travel between stars
 DrawIO 3D flow diagrams software
 FreeMind Conceptual map
 GanttProject Gantt diagrams & project scheduling
+Haroopad Markdown editor
 OpenRocket Design simulate fly rockets
 OpenToonZ 2D animation software
 Scratch3 Install latest Scratch

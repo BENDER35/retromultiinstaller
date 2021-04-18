@@ -142,6 +142,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [Celestia](https://celestia.es/) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Free Mind](http://freemind.sourceforge.net) ![Pure java](./resources/images/icons/java.png)
 - [Gantt Project](https://descargarganttproject.org/linux/) ![From package](./resources/images/icons/package.png)
+- [Haroopad](http://pad.haroopress.com/user.html) Markdown editor ![From package](./resources/images/icons/package.png)
 - [Linux StopMotion](http://linuxstopmotion.org) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [OpenRocket](https://openrocket.info/): Everything you need to design, simulate and fly better rockets ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [OpenToonz](https://github.com/opentoonz/opentoonz) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
