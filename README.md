@@ -142,8 +142,8 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [Celestia](https://celestia.es/) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Free Mind](http://freemind.sourceforge.net) ![Pure java](./resources/images/icons/java.png)
 - [Gantt Project](https://descargarganttproject.org/linux/) ![From package](./resources/images/icons/package.png)
-- [Haroopad](http://pad.haroopress.com/user.html) Markdown editor ![From package](./resources/images/icons/package.png)
 - [Linux StopMotion](http://linuxstopmotion.org) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [OpenBoard](https://openboard.ch): Interactive whiteboard for schools and universities. ![From package](./resources/images/icons/package.png)
 - [OpenRocket](https://openrocket.info/): Everything you need to design, simulate and fly better rockets ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [OpenToonz](https://github.com/opentoonz/opentoonz) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Scratch 3](https://scratch.mit.edu/). Lastest Scratch 3 ![From package](./resources/images/icons/package.png)
@@ -154,6 +154,9 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [Beeper support](https://malagaoriginal.blogspot.com/2019/06/volver-usar-tu-altavoz-interno-con-beep.html) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [K3B](https://apps.kde.org/es/k3b) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [VideoLAN with MIDI support](https://wiki.videolan.org/Midi/) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+
+## Office automation
+- [Haroopad](http://pad.haroopress.com/user.html) Markdown editor ![From package](./resources/images/icons/package.png)
 
 
 ## Tools for general propouse
@@ -176,12 +179,13 @@ You can see the menus on English or Spanish depending of your locale configurati
 
 
 ## AppImages
+- [LosslessCut](https://mifi.no/losslesscut/) The Swiss Army Knife of Lossless Video/Audio Editing
 - [VidCutter](https://github.com/ozmartian/vidcutter/blob/master/vidcutter)
 
 
 ## Web Apps for general propouse
-- [jslogo](https://calormen.com/jslogo) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [DesktopCal.js](https://github.com/hvianna/desktopCal.js/). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [jslogo](https://calormen.com/jslogo) Logo in javascript ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [DesktopCal.js](https://github.com/hvianna/desktopCal.js/) Calendar generator ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Easi-Amsword to HTML converter](https://gitlab.com/cpcbegin/easiamsword2html) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 
@@ -199,13 +203,10 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [c64tapedecode](https://github.com/lunderhage/c64tapedecode) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [CPCDiskXP](http://www.cpcmania.com/cpcdiskxp/cpcdiskxp.htm) ![Runs with wine](./resources/images/icons/wine.png)
 - [CPCXFS](http://cpctech.cpc-live.com/download.html). Gestor de imagenes DSK de discos de Amstrad CPC. ![From source](./resources/images/icons/source.png)
+- [mtfuji's tap2wav](https://github.com/mtfuji/tap2wav). Manage Sharp X1G tape images. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [NOCart](http://www.cpcwiki.eu/index.php/Nocart): Convert Amstrad DSK images to CPR cartridge images. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Ubercassette](http://www.retroreview.com/iang/UberCassette/). Several 8 bit systems tape converter. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [TZX Tools](https://github.com/shred/tzxtools). Gestor de imagenes de cintas de ZX Spectrum (TZX) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [tap2wav mtfuji](https://github.com/mtfuji/tap2wav). Manage Sharp X1G tape images. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-
-### Retro flashers
-- [Dandanators ROMs generators](http://www.dandare.es/Proyectos_Dandare/Downloads_EN.html) ![Pure java](./resources/images/icons/java.png) (only JDK 8)
 
 ### Other retro tools
 - [ConvImgCPC](https://cpcrulez.fr/emulateurs_UTIL-GRA-convimgcpc.htm) ![Runs with wine](./resources/images/icons/wine.png)
@@ -221,6 +222,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [P65Pas](https://github.com/t-edson/P65Pas) ![Pure binary](./resources/images/icons/binary.png) ![From source](./resources/images/icons/source.png)
 - [KTurtle Logo](https://edu.kde.org/kturtle/) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [UCB Berkeley Logo](https://people.eecs.berkeley.edu/~bh/logo.html) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+
 
 #### Legend
 ![From source](./resources/images/icons/source.png) Compiled from source code.
