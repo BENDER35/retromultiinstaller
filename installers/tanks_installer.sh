@@ -1,0 +1,11 @@
+#/bin/bash
+#https://www.linuxadictos.com/tanks-videojuego-clasico-linux.html
+toolname="tanks"
+toolurl="https://github.com/krystiankaluzny/Tanks"
+setuppath="/opt/linuxgames"
+../commonscripts/createshortcuts.sh $toolname
+source ../commonscripts/makeopenchangetodir.sh $setuppath
+sudo apt install -y git build-essential libsdl2-dev libsdl2-ttf-dev libsdl2-image-dev
+git clone $toolurl $toolname
+cd $toolname
+make clean all

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Terminal=false
+Exec=/opt/linuxemus/ibmulator/bin/ibmulator 
+Path=/opt/linuxemus/ibmulator/bin
+Name=IBMulator (IBM PS/1)
+Icon=ibmulator

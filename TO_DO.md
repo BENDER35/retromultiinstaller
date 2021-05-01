@@ -28,6 +28,7 @@ Software I'd like to add to the script in future, if it's possible.
 - [TI99Sim](https://github.com/billzajac/ti99sim). Texas Instruments TI99 emulator ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Virtual-Jaguar-Rx](https://github.com/djipi/Virtual-Jaguar-Rx)
 - [Educational software](https://malagaoriginal.blogspot.com/2012/12/programas-educativos-para-gnulinux.html)
+- [dMagnetic](https://www.dettus.net/dMagnetic/) Magnetic Scrolls emulator ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 I'll see this [list of remakes of old games](https://malagaoriginal.blogspot.com/2017/12/remakes-juegos-clasicos-para-linux.html).
 

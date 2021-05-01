@@ -18,6 +18,8 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [Java CPC emulator](http://cpc-live.com/data/). ![Pure java](./resources/images/icons/java.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Joyce PCW/Anne emulator (by John Elliott)](http://www.seasip.info/Unix/Joyce). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [WinAPE](http://www.winape.net/) ![Runs with wine](./resources/images/icons/wine.png)
+- [xCPC emulator](https://www.xcpc-emulator.net/): Amstrad CPC emulator for Linux, BSD, Unix. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+
 
 ### Atari ST
 - [Hatari](https://hatari.tuxfamily.org/) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
@@ -70,6 +72,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 ### Several systems
 - [Clock Signal](https://github.com/TomHarte/CLK) Several 8 bits computers and consoles ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Higan](https://byuu.org/higan/) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [IBMulator](https://github.com/barotto/IBMulator): IBM PC emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Mednafen](https://mednafen.github.io/) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [PCEM](https://pcem-emulator.co.uk). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Retro Virtual Machine (by Juan Carlos González Amestoy)](https://www.retrovirtualmachine.org/). ![From package](./resources/images/icons/package.png)
@@ -101,6 +104,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [Rocks'n'Diamonds](https://www.artsoft.org/rocksndiamonds/) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [SteamPac](https://sourceforge.net/projects/steampac/). A maze game in 3D. ![Pure binary](./resources/images/icons/binary.png)
 - [Step Mania](https://www.stepmania.com/) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Tanks](https://github.com/krystiankaluzny/Tanks) Tanks game remake. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Temptations](https://github.com/pipagerardo/temptations) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [VDrift](http://vdrift.net/) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [UWOL](https://www.mojontwins.com/juegos_mojonos/uwol-quest-for-money/) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Terminal=false
+Exec=/opt/linuxgames/tanks/build/bin/Tanks 
+Path=/opt/linuxgames/tanks/build/bin
+Name=Tanks (classic remake)
+Icon=/opt/linuxgames/tanks/resources/img/bonus_tank.png
+Categories=Game;

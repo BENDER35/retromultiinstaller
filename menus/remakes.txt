@@ -3,6 +3,7 @@ pcMaziacs Remake PC from ZX Spectrum version
 RocksNDiamonds Boulder Dash clone
 SMKClone Super Mario Kart clone
 HoracioES Horacio Esquiador
+Tanks Tanks classic remake
 Temptations Remake PC from MSX version
 Vorton A Highway Encounter Remake
 Exit Return to Games Menu

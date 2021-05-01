@@ -4,4 +4,5 @@ CPCEmu New advanced CPCEmu 2.2
 JavaCPC Java CPC emulator
 JoycePCW Joyce PCW/Anne emulator
 WinAPE WinAPE CPC emulator
+XCPC X-CPC emulator
 Exit Return to Emulators Menu
