@@ -1,5 +1,6 @@
 CLK Clock Signal (several 8-bit)
 CPCEC CPCEC ZXCEC emulators
+Higan Multisystem emulator
 IBMulator IBM PC emulator
 PCEm Multiple PC emulator
 Retropie Multi Emulationstation Enviroment

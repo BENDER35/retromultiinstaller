@@ -4,228 +4,248 @@ There will be a full operative shortcut in menu for each graphic software you in
 
 > ADVICE: THIS SCRIPT DOESN'T INCLUDE ANY ILLEGAL ROM, BIOS OR ANY QUESTIONABLE SOFTWARE.
 
-![Emulator category in GNU/Linux](./resources/images/menu.png)
 You can see the menus on English or Spanish depending of your locale configuration.
 
 
 
 ## Emulators included
 ### Amstrad
-- [Arnold (by Rofl0r)](https://github.com/rofl0r/arnold). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Caprice 32 (by Colin Pitrat)](https://github.com/ColinPitrat/caprice32). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [CPCEC (by CNG Soft)](http://cngsoft.no-ip.org/cpcec.htm). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [CPCEmu 2.0](https://cpc-emu.org) ![Pure binary](./resources/images/icons/binary.png) ![Raspian 32 compatible](./resources/images/icons/raspbian.png)
-- [Java CPC emulator](http://cpc-live.com/data/). ![Pure java](./resources/images/icons/java.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Joyce PCW/Anne emulator (by John Elliott)](http://www.seasip.info/Unix/Joyce). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [WinAPE](http://www.winape.net/) ![Runs with wine](./resources/images/icons/wine.png)
+- [Arnold (by Rofl0r)](https://github.com/rofl0r/arnold): Amstrad CPC emulator (Rofl0r's fork of Arnold). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Caprice 32 (by Colin Pitrat)](https://github.com/ColinPitrat/caprice32): Amstrad CPC emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [CPCEmu 2.0](https://cpc-emu.org): Amstrad CPC emulator, the classic for new systems. ![Pure binary](./resources/images/icons/binary.png) ![Raspian 32 compatible](./resources/images/icons/raspbian.png)
+- [Java CPC emulator](http://cpc-live.com/data/): Amstrad CPC emulator based in java. ![Pure java](./resources/images/icons/java.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Joyce PCW/Anne emulator (by John Elliott)](http://www.seasip.info/Unix/Joyce): Amstrad PCW emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [WinAPE](http://www.winape.net/): Amstrad CPC emulator for Windows (runs with wine). Very advanced for programming. ![Runs with wine](./resources/images/icons/wine.png)
 - [xCPC emulator](https://www.xcpc-emulator.net/): Amstrad CPC emulator for Linux, BSD, Unix. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 
-### Atari ST
-- [Hatari](https://hatari.tuxfamily.org/) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-
-
 ### Apple
-- [BasiliskII](https://basilisk.cebix.net/) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [LinApple](https://github.com/linappleii/linapple) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [BasiliskII](https://basilisk.cebix.net/): Macintosh emulator (focused on OSX 7 or 8) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [LinApple](https://github.com/linappleii/linapple): Apple II emulator ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+
+
+### Atari ST
+- [Hatari](https://hatari.tuxfamily.org/): Atari ST emulator ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 
 ### Commodore
-- [FS UAE](https://fs-uae.net) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [VICE](http://vice-emu.sourceforge.net/) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [FS UAE](https://fs-uae.net): Commodore Amiga emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [VICE](http://vice-emu.sourceforge.net/): Commodore computers emulator (not Amiga). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 
 ### MSX
-- [OpenMSX](https://openmsx.org/) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [OpenMSX](https://openmsx.org/): MSX emulator ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 
 ### ZX Spectrum
-- [FBZX](https://rastersoft.com/programas/fbzx.html) ![From package](./resources/images/icons/package.png)
-- [FUSE](http://fuse-emulator.sourceforge.net/) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Kosarev ZX Spectrum Emulator (python)](https://github.com/kosarev/zx) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [XSPECT](https://github.com/radekp/spectemu/blob/master/README) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [FBZX](https://rastersoft.com/programas/fbzx.html): ZX Spectrum emulator. ![From package](./resources/images/icons/package.png)
+- [FUSE](http://fuse-emulator.sourceforge.net/): ZX Spectrum emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Kosarev ZX Spectrum Emulator (python)](https://github.com/kosarev/zx): ZX Spectrum emulator (focused on soviet machines). ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [SpectEmu](https://github.com/radekp/spectemu): ZX Spectrum emulator for GNU/Linux & other unixes. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [ZXPoly](https://github.com/raydac/zxpoly): Rare ZX Spectrum emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 
 ### Other 8-bits computers
+- [Regnecentralen RC700 Emulator](http://www.jbox.dk/rc702/emulator.shtm): RC700  emulator ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [sz81](http://sz81.sourceforge.net). ZX 81 Emulador. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [XRoar](https://www.6809.org.uk/xroar/): Tandy CoCo & Dragon computers emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Regnecentralen RC700 Emulator](http://www.jbox.dk/rc702/emulator.shtm) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 ### Arcade
 - [Cannonball](https://github.com/djyt/cannonball): Out Run emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [MAME](https://mame.net) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [MAME](https://mame.net) ![From package](./resources/images/icons/package.png): Arcade machines emulator, legendary. ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 
 ### Consoles
 - [DesmuME](http://desmume.org/): Nintendo DS. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Dolphin](https://github.com/dolphin-emu/dolphin): WII & Game Cube emulator. ![From package](./resources/images/icons/package.png)
-- [Osmose](https://segaretro.org/Osmose) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Mednafen](https://mednafen.github.io/): Several consoles emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Osmose](https://segaretro.org/Osmose): Several consoles emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [PCSXR](https://github.com/iCatButler/pcsxr): Playstation. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [PCSX2](https://pcsx2.net/): Playstation II ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Redream](https://redream.io/): DreamCast emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [ReiCast](https://github.com/reicast/reicast-emulator/blob/alpha/README.md): DreamCast emulator. ![From package](./resources/images/icons/package.png)
 - [Stella](https://stella-emu.github.io/): Atari 2600. ![From package](./resources/images/icons/package.png)
-- [Virtual Jaguar](https://icculus.org/virtualjaguar/) ![From package](./resources/images/icons/package.png)
-- [ZSNES](http://www.zsnes.com/): SNES ![From package](./resources/images/icons/package.png)
+- [Virtual Jaguar](https://icculus.org/virtualjaguar/): Atari Jaguar emulator ![From package](./resources/images/icons/package.png)
+- [ZSNES](http://www.zsnes.com/): Supernintendo emulator ![From package](./resources/images/icons/package.png)
 
 
 ### Several systems
-- [Clock Signal](https://github.com/TomHarte/CLK) Several 8 bits computers and consoles ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Higan](https://byuu.org/higan/) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Clock Signal](https://github.com/TomHarte/CLK): Several 8 bits computers and consoles emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [CPCEC/ZXSEC](http://cngsoft.no-ip.org/cpcec.htm): Amstrad CPC & ZX Spectrum emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Higan](https://byuu.org/higan/): Several 8 bits computers and consoles emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [IBMulator](https://github.com/barotto/IBMulator): IBM PC emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Mednafen](https://mednafen.github.io/) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [PCEM](https://pcem-emulator.co.uk). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Retro Virtual Machine (by Juan Carlos González Amestoy)](https://www.retrovirtualmachine.org/). ![From package](./resources/images/icons/package.png)
-- [Retropie](https://retropie.org.uk/) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Zesarux (by Ceśar Hernández Bañó)](https://github.com/chernandezba/zesarux). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [PCEM](https://pcem-emulator.co.uk): Several classic PCs emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Retropie](https://retropie.org.uk/): Retrocomputing emulator system. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Retro Virtual Machine (by Juan Carlos González Amestoy)](https://www.retrovirtualmachine.org/): Amstrad CPC & ZX Spectrum emulator. ![From package](./resources/images/icons/package.png)
+- [Zesarux (by Ceśar Hernández Bañó)](https://github.com/chernandezba/zesarux): 8bit computers emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 
 ### Just OS emulators
-- [Dosbox](https://www.dosbox.com/) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [WINE](https://www.winehq.org/) ![From package](./resources/images/icons/package.png)
-- [ANSI CP/M](https://github.com/z88dk/cpm) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [IZ CP/M](https://github.com/ivanizag/iz-cpm) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Dosbox](https://www.dosbox.com/): DOS systems emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [WINE](https://www.winehq.org/): Windows instruction interpreter. ![From package](./resources/images/icons/package.png)
+- [ANSI CP/M](https://github.com/z88dk/cpm): CP/M systems emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [IZ CP/M](https://github.com/ivanizag/iz-cpm): CP/M systems emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 
 
 ## Games
-### Full natives
-- [AntiMicroX](https://github.com/AntiMicro/antimicro) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Abbey of crime extensum](http://www.abadiadelcrimenextensum.com/) ![Java binary](./resources/images/icons/java.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Abu Simbel Profanation DeLuxe](https://computeremuzone.com/ficha/598/) ![Pure binary](./resources/images/icons/binary.png) ![From source](./resources/images/icons/source.png)
-- [Amurak CBomber](https://github.com/Amunak/CBomber) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png). Bomberman clone for console.
-- [Game Play Football](https://github.com/vi3itor/GameplayFootball.git) ![From source](./resources/images/icons/source.png)
-- [Horacio esquiador](https://computeremuzone.com/ficha/710/horacio-esquiador) ![Pure binary](./resources/images/icons/binary.png)
-- [LPairs 2](http://lgames.sourceforge.net/LPairs/) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Mars Colonial](http://nosinmipixel.blogspot.com/2014/09/mars-colonial.html) ![Java 8 binary](./resources/images/icons/java.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [MIndustry](https://mindustrygame.github.io/) ![Java 14 binary](./resources/images/icons/java.png) ![Raspian compatible](./resources/images/icons/raspbian.png): A sandbox tower defense game.
-- [Minetest](https://www.minetest.net/) with [Mineclone 2](https://malagaoriginal.blogspot.com/2019/03/minetest-con-mineclone-2-en-gnulinux-y.html) included. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [pcManiacs](http://www.sromero.org/wiki/spectrum/proyectos/pcmaziacs) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Rocks'n'Diamonds](https://www.artsoft.org/rocksndiamonds/) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [SteamPac](https://sourceforge.net/projects/steampac/). A maze game in 3D. ![Pure binary](./resources/images/icons/binary.png)
-- [Step Mania](https://www.stepmania.com/) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Tanks](https://github.com/krystiankaluzny/Tanks) Tanks game remake. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Temptations](https://github.com/pipagerardo/temptations) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [VDrift](http://vdrift.net/) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [UWOL](https://www.mojontwins.com/juegos_mojonos/uwol-quest-for-money/) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Vorton, a Highway Encounter remake](https://github.com/zerojay/vorton) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+### Power games (you must play)
+- [Game Play Football](https://github.com/vi3itor/GameplayFootball.git): Advanced soccer game. ![From source](./resources/images/icons/source.png)
+- [MIndustry](https://mindustrygame.github.io/). Industry simulator. ![Java 14 binary](./resources/images/icons/java.png) ![Raspian compatible](./resources/images/icons/raspbian.png): A sandbox tower defense game.
+- [Minetest](https://www.minetest.net/) with [Mineclone 2](https://malagaoriginal.blogspot.com/2019/03/minetest-con-mineclone-2-en-gnulinux-y.html) included: Open source Minecraft clone. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [RVGL Re-Volt](https://rvgl.re-volt.io/): Re-volt engine. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Step Mania](https://www.stepmania.com/): Dance game. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [VDrift](http://vdrift.net/): Car race game. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [UWOL](https://www.mojontwins.com/juegos_mojonos/uwol-quest-for-money/): Platform game. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 
-## Engines with shareware/freeware/gnu data
-- [OpenTyrian](https://github.com/opentyrian/opentyrian) ![From package](./resources/images/icons/package.png)
-- [Rise of the Triad](https://icculus.org/rott) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [RVGL Re-Volt](https://rvgl.re-volt.io/) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [The Legend of Zelda: Mystery of Solarus DX](https://www.solarus-games.org/en/games/the-legend-of-zelda-mystery-of-solarus-dx) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+### Remakes
+- [Abu Simbel Profanation DeLuxe](https://computeremuzone.com/ficha/598/): Abu Simbel profanation remake. ![Pure binary](./resources/images/icons/binary.png) ![From source](./resources/images/icons/source.png)
+- [pcManiacs](http://www.sromero.org/wiki/spectrum/proyectos/pcmaziacs): Maniacs clone. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Rocks'n'Diamonds](https://www.artsoft.org/rocksndiamonds/): Boulder Dash clone. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [SMK clone](https://github.com/vmbatlle/super-mario-kart): Super Mario Kart clone. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Horacio esquiador](https://computeremuzone.com/ficha/710/horacio-esquiador): Horacio esquiador remake. ![Pure binary](./resources/images/icons/binary.png)
+- [Tanks](https://github.com/krystiankaluzny/Tanks): Tanks game remake. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Temptations](https://github.com/pipagerardo/temptations): Temptations remake. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Vorton, a Highway Encounter remake](https://github.com/zerojay/vorton): Highway encounter remake. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+
+
+### Java games
+- [Abbey of crime extensum](http://www.abadiadelcrimenextensum.com/). Improved Abadia del Crimen remake. ![Java binary](./resources/images/icons/java.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Mars Colonial](http://nosinmipixel.blogspot.com/2014/09/mars-colonial.html): Mars simulator. ![Java 8 binary](./resources/images/icons/java.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [SteamPac](https://sourceforge.net/projects/steampac/): A maze game in 3D. ![Pure binary](./resources/images/icons/binary.png)
+
+
+### Simplest games
+- [LPairs 2](http://lgames.sourceforge.net/LPairs/): Paired images game. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+
+
+### Games for bash console
+- [Amurak CBomber](https://github.com/Amunak/CBomber): Bomberman remake for console. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png). Bomberman clone for console.
+
+
+### Tools for gaming
+- [AntiMicroX](https://github.com/AntiMicro/antimicro): Joystick to keyboard mapper. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+
+
+### Engines with shareware/freeware/gnu data
+- [OpenTyrian](https://github.com/opentyrian/opentyrian): Open tyrian engine with game. ![From package](./resources/images/icons/package.png)
+- [Rise of the Triad](https://icculus.org/rott): Rise of the triad engine with shareware game. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [The Legend of Zelda: Mystery of Solarus DX](https://www.solarus-games.org/en/games/the-legend-of-zelda-mystery-of-solarus-dx): Zelda games engine, includes one opensource game. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+
+### Games development
+- [Godot Engine](https://godotengine.org/): Great engine to make your own games. ![Pure binary](./resources/images/icons/binary.png)
+- [LÖVE](https://love2d.org/): Make your own 2D games. ![From package](./resources/images/icons/package.png)
+- [LUA](https://ubunlog.com/lua-lenguaje-scripting-ubuntu/): Make your own 2D games. ![From package](./resources/images/icons/package.png)
+
 
 
 ## TENTE 3D
-- [MLCad](http://mlcad.lm-software.com/) ![Runs with wine](./resources/images/icons/wine.png)
-- [LDView](http://ldview.sourceforge.net/) ![From source](./resources/images/icons/source.png)
-- [Blender](http://www.blender.org) + [Ldraw import addon](https://github.com/TobyLobster/ImportLDraw/releases) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [BMP2LDraw](https://www.dropbox.com/s/a82giwfiof15ld5/bmp2ldraw.zip?dl=1) ![Runs with wine](./resources/images/icons/wine.png)
-- [LDDesignPad](https://sourceforge.net/projects/lddp) ![Runs with wine](./resources/images/icons/wine.png)
-- [LD4Studio](http://www.ld4dstudio.nl) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [LDCad](http://www.melkert.net/LDCad) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [LeoCad](https://github.com/leozide/leocad) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [PovRay Wizard](https://www.dropbox.com/s/bffd8t1mcwxosqu/pov.html?dl=1) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Proa text generator](https://www.dropbox.com/s/rgtxppi4wh6ivcq/proa.html?dl=1) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Tube generator](http://tente.webcindario.com/tubo.html) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [StopMotion for Tente 3D](https://www.dropbox.com/s/7iq2ucjaha622xd/stopmotion.html?dl=1) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [MLCad](http://mlcad.lm-software.com/): LDraw editor (Windows using wine). ![Runs with wine](./resources/images/icons/wine.png)
+- [LDView](http://ldview.sourceforge.net/): LDraw viewer (native). ![From source](./resources/images/icons/source.png)
+- [Blender](http://www.blender.org) + [Ldraw import addon](https://github.com/TobyLobster/ImportLDraw/releases): Open source 3D creation suite. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [BMP2LDraw](https://www.dropbox.com/s/a82giwfiof15ld5/bmp2ldraw.zip?dl=1): Make labels from BMP files to LDraw pieces. ![Runs with wine](./resources/images/icons/wine.png)
+- [LDDesignPad](https://sourceforge.net/projects/lddp): LDraw text editor (Windows using wine).  ![Runs with wine](./resources/images/icons/wine.png)
+- [LD4Studio](http://www.ld4dstudio.nl): LDraw animation (Windows using wine).  ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [LDCad](http://www.melkert.net/LDCad): LDraw editor (native).  ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [LeoCad](https://github.com/leozide/leocad): LDraw editor (native). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [PovRay Wizard](https://www.dropbox.com/s/bffd8t1mcwxosqu/pov.html?dl=1): Ray-tracing software. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Proa text generator](https://www.dropbox.com/s/rgtxppi4wh6ivcq/proa.html?dl=1): Make bow text for TENTE boats as LDraw pieces.  ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Tube generator](http://tente.webcindario.com/tubo.html): Make TENTE cable pieces as LDraw pieces. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [StopMotion for Tente 3D](https://www.dropbox.com/s/7iq2ucjaha622xd/stopmotion.html?dl=1): Make stopmotions with TENTE models. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
-[TENTE 3D](https://www.dropbox.com/s/irba95qphdxtiq7/LDrawTente_Ultima.zip?dl=0) y [LEGO 3D](http://www.ldraw.org) supported.
+[TENTE 3D](https://www.dropbox.com/s/irba95qphdxtiq7/LDrawTente_Ultima.zip?dl=0) & [LEGO 3D](http://www.ldraw.org) supported.
+You can add Exin Castillos support [in this web (on Spanish, requires login)](https://exincastillos.es/foro/viewtopic.php?f=87&t=8512).
 
 
 ## Render & 3D
-- [FreeCad](https://github.com/FreeCAD/FreeCAD/) ![From package](./resources/images/icons/package.png)
-- [Goxel](https://goxel.xyz). Voxel editor ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [OpenSCAD](https://www.openscad.org/) ![From package](./resources/images/icons/package.png)
-- [Wings 3D](http://www.wings3d.com/) ![Pure binary](./resources/images/icons/binary.png)
+- [FreeCad](https://github.com/FreeCAD/FreeCAD/): CAD software. ![From package](./resources/images/icons/package.png)
+- [Goxel](https://goxel.xyz): Voxel editor. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [OpenSCAD](https://www.openscad.org/): CAD software. ![From package](./resources/images/icons/package.png)
+- [Wings 3D](http://www.wings3d.com/): CAD software. ![Pure binary](./resources/images/icons/binary.png)
+
 
 
 ## Educational software
-- [Celestia](https://celestia.es/) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Free Mind](http://freemind.sourceforge.net) ![Pure java](./resources/images/icons/java.png)
-- [Gantt Project](https://descargarganttproject.org/linux/) ![From package](./resources/images/icons/package.png)
-- [Linux StopMotion](http://linuxstopmotion.org) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Celestia](https://celestia.es/): Virtual planetary. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Free Mind](http://freemind.sourceforge.net): Free mind-mapping software. ![Pure java](./resources/images/icons/java.png)
+- [Gantt Project](https://descargarganttproject.org/linux/): Gantt diagrams. ![From package](./resources/images/icons/package.png)
+- [Linux StopMotion](http://linuxstopmotion.org): Stop motion generator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [OpenBoard](https://openboard.ch): Interactive whiteboard for schools and universities. ![From package](./resources/images/icons/package.png)
 - [OpenRocket](https://openrocket.info/): Everything you need to design, simulate and fly better rockets ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [OpenToonz](https://github.com/opentoonz/opentoonz) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Scratch 3](https://scratch.mit.edu/). Lastest Scratch 3 ![From package](./resources/images/icons/package.png)
-- [SimulIDE](https://www.simulide.com). Electronics circuit simulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [OpenToonz](https://github.com/opentoonz/opentoonz): 2D animation software. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Scratch 3](https://scratch.mit.edu/): Lastest Scratch 3 ![From package](./resources/images/icons/package.png)
+- [SimulIDE](https://www.simulide.com): Electronics circuit simulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+
 
 
 ## Multimedia
-- [Beeper support](https://malagaoriginal.blogspot.com/2019/06/volver-usar-tu-altavoz-interno-con-beep.html) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [K3B](https://apps.kde.org/es/k3b) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [VideoLAN with MIDI support](https://wiki.videolan.org/Midi/) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Beeper support](https://malagaoriginal.blogspot.com/2019/06/volver-usar-tu-altavoz-interno-con-beep.html). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [K3B](https://apps.kde.org/es/k3b): Burning CD/DVD/BR software. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [LosslessCut](https://mifi.no/losslesscut/): The Swiss Army Knife of Lossless Video/Audio Editing ![AppImage binary](./resources/images/icons/appimage.png)
+- [VidCutter](https://github.com/ozmartian/vidcutter/blob/master/vidcutter) ![AppImage binary](./resources/images/icons/appimage.png)
+- [VideoLAN with MIDI support](https://wiki.videolan.org/Midi/): The great tool for video (watch, publish, broadcast, convert...). ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+
+
 
 ## Office automation
-- [Haroopad](http://pad.haroopress.com/user.html) Markdown editor ![From package](./resources/images/icons/package.png)
+- [Haroopad](http://pad.haroopress.com/user.html): Markdown editor. ![From package](./resources/images/icons/package.png)
 
 
 ## Tools for general propouse
-- [Angry IP Scanner](https://angryip.org) ![From package](./resources/images/icons/package.png)
-- [AnyDesk](https://anydesk.com) ![Pure binary](./resources/images/icons/binary.png)
-- [Ásbrú Connection Manager](https://www.asbru-cm.net) ![From package](./resources/images/icons/package.png)
-- [Depot MultiSystem](http://liveusb.info/) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png): Live USB Multiboot.
-- [Draw.io](https://app.diagrams.net/) ![Pure binary](./resources/images/icons/binary.png)
-- [Ghost XPS](https://www.ghostscript.com/download/gxpsdnld.html) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Sunflower](https://sunflower-fm.org). Double panel file explorer ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Marble maps](https://marble.kde.org/) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Team Viewer](https://www.teamviewer.com) ![Pure binary](./resources/images/icons/binary.png)
-- [Tesseract OCR](https://github.com/tesseract-ocr) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Thonny python IDE for beginners](https://thonny.org/) ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Angry IP Scanner](https://angryip.org): Discover devices and computer in your local network. ![From package](./resources/images/icons/package.png)
+- [AnyDesk](https://anydesk.com): Remote desktop. ![Pure binary](./resources/images/icons/binary.png)
+- [Ásbrú Connection Manager](https://www.asbru-cm.net): Remote terminal sessions organizer. ![From package](./resources/images/icons/package.png)
+- [Depot MultiSystem](http://liveusb.info/): Make boot USB devices with several systems. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png): Live USB Multiboot.
+- [Draw.io](https://app.diagrams.net/): Diagrams editor. ![Pure binary](./resources/images/icons/binary.png)
+- [Ghost XPS](https://www.ghostscript.com/download/gxpsdnld.html): XPS generator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Sunflower](https://sunflower-fm.org): Double panel file explorer. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Marble maps](https://marble.kde.org/): OpenStreetMap viewer. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Team Viewer](https://www.teamviewer.com): Remote desktop. ![Pure binary](./resources/images/icons/binary.png)
+- [Tesseract OCR](https://github.com/tesseract-ocr): OCR from console. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Thonny python IDE for beginners](https://thonny.org/): Python editor IDE. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
-## Programing games
-- [Godot Engine](https://godotengine.org/) ![Pure binary](./resources/images/icons/binary.png)
-- [LÖVE](https://love2d.org/) ![From package](./resources/images/icons/package.png)
-- [LUA](https://ubunlog.com/lua-lenguaje-scripting-ubuntu/) ![From package](./resources/images/icons/package.png)
-
-
-## AppImages
-- [LosslessCut](https://mifi.no/losslesscut/) The Swiss Army Knife of Lossless Video/Audio Editing
-- [VidCutter](https://github.com/ozmartian/vidcutter/blob/master/vidcutter)
 
 
 ## Web Apps for general propouse
-- [jslogo](https://calormen.com/jslogo) Logo in javascript ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [DesktopCal.js](https://github.com/hvianna/desktopCal.js/) Calendar generator ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Easi-Amsword to HTML converter](https://gitlab.com/cpcbegin/easiamsword2html) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [jslogo](https://calormen.com/jslogo): Logo in javascript. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [DesktopCal.js](https://github.com/hvianna/desktopCal.js/): Calendar generator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Easi-Amsword to HTML converter](https://gitlab.com/cpcbegin/easiamsword2html): Converts easy-amsword files in standard HTML ones. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 
 
 ## Tools for retro
 ### Programming
-- [CPCTelera (by L.Ronaldo)](https://github.com/lronaldo/cpctelera). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [CPCTools (by Ralferoo)](https://github.com/ralferoo/cpctools). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Pasmo Z80 Cross Assembler](http://pasmo.speccy.org/). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [SDCC - Small Device C Compiler](http://sdcc.sourceforge.net/). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Z88DK - The Development Kit for Z80 Computers](https://github.com/z88dk/z88dk). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [CPCTelera (by L.Ronaldo)](https://github.com/lronaldo/cpctelera): Suite for Amstrad CPC programming. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [CPCTools (by Ralferoo)](https://github.com/ralferoo/cpctools) Tools for manage some Amstrad CPC files. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Pasmo Z80 Cross Assembler](http://pasmo.speccy.org/): Z-80 assembler. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [SDCC - Small Device C Compiler](http://sdcc.sourceforge.net/): C compiler. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Z88DK - The Development Kit for Z80 Computers](https://github.com/z88dk/z88dk): Z-80 assembler. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 ### Retro media managers
-- [CasTools](https://github.com/lunderhage/c64tapedecode). MSX cas tape images converter. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [c64tapedecode](https://github.com/lunderhage/c64tapedecode) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [CPCDiskXP](http://www.cpcmania.com/cpcdiskxp/cpcdiskxp.htm) ![Runs with wine](./resources/images/icons/wine.png)
-- [CPCXFS](http://cpctech.cpc-live.com/download.html). Gestor de imagenes DSK de discos de Amstrad CPC. ![From source](./resources/images/icons/source.png)
-- [mtfuji's tap2wav](https://github.com/mtfuji/tap2wav). Manage Sharp X1G tape images. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [CasTools](https://github.com/lunderhage/c64tapedecode): MSX cas tape images converter. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [c64tapedecode](https://github.com/lunderhage/c64tapedecode): Commodore tape images converter.  ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [CPCDiskXP](http://www.cpcmania.com/cpcdiskxp/cpcdiskxp.htm): Amstrad CPC real disks and DSK manager. ![Runs with wine](./resources/images/icons/wine.png)
+- [CPCXFS](http://cpctech.cpc-live.com/download.html): Amstrad CPC DSK manager. ![From source](./resources/images/icons/source.png)
+- [mtfuji's tap2wav](https://github.com/mtfuji/tap2wav): Manage Sharp X1G tape images. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [NOCart](http://www.cpcwiki.eu/index.php/Nocart): Convert Amstrad DSK images to CPR cartridge images. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Ubercassette](http://www.retroreview.com/iang/UberCassette/). Several 8 bit systems tape converter. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [TZX Tools](https://github.com/shred/tzxtools). Gestor de imagenes de cintas de ZX Spectrum (TZX) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Ubercassette](http://www.retroreview.com/iang/UberCassette/): Several 8 bit systems tape converter. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [TZX Tools](https://github.com/shred/tzxtools): ZX Spectrum TZX tape files manager. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 ### Other retro tools
-- [ConvImgCPC](https://cpcrulez.fr/emulateurs_UTIL-GRA-convimgcpc.htm) ![Runs with wine](./resources/images/icons/wine.png)
-- [CPCTools (by Ralferoo)](https://github.com/ralferoo/cpctools). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Martine](https://github.com/jeromelesaux/martine) ![Pure binary](./resources/images/icons/binary.png) ![Source avalaible](./resources/images/icons/source.png)
-- [Pixel Polizei 2020](https://csdb.dk/release/?id=198001) ![Pure java](./resources/images/icons/java.png)
-- [SplitPather](https://malagaoriginal.blogspot.com/search?updated-max=2021-01-28). Copy files with an extension to a new path with a new structure for easy navigation. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [ConvImgCPC](https://cpcrulez.fr/emulateurs_UTIL-GRA-convimgcpc.htm): Converts images from PC to Amstrad CPC. ![Runs with wine](./resources/images/icons/wine.png)
+- [CPCTools (by Ralferoo)](https://github.com/ralferoo/cpctools): Tools for manage Amstrad CPC files. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Martine](https://github.com/jeromelesaux/martine). Converts JPG/PNG files in Amstrad CPC files (compatible with OCP art studio and Impdraw V2). ![Pure binary](./resources/images/icons/binary.png) ![Source avalaible](./resources/images/icons/source.png)
+- [Pixel Polizei 2020](https://csdb.dk/release/?id=198001): Graphic editor for export to retrocomputers. ![Pure java](./resources/images/icons/java.png)
+- [SplitPather](https://malagaoriginal.blogspot.com/search?updated-max=2021-01-28): Copy files with an extension to a new path with a new structure for easy navigation in gotek, tapuino, etc... ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 ### Retro Languages
-- [BBC Basic](https://github.com/rtrussell/BBCSDL). ![From source](./resources/images/icons/source.png)
-- [QB64](http://www.qb64.net/). ![From source](./resources/images/icons/source.png)
-- [ZX Basic](https://zxbasic.readthedocs.io) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [P65Pas](https://github.com/t-edson/P65Pas) ![Pure binary](./resources/images/icons/binary.png) ![From source](./resources/images/icons/source.png)
-- [KTurtle Logo](https://edu.kde.org/kturtle/) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [UCB Berkeley Logo](https://people.eecs.berkeley.edu/~bh/logo.html) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [BBC Basic](https://github.com/rtrussell/BBCSDL): Old BBC computer's Basic. ![From source](./resources/images/icons/source.png)
+- [QB64](http://www.qb64.net/): Basic compiler for new computers and systems. ![From source](./resources/images/icons/source.png)
+- [ZX Basic](https://zxbasic.readthedocs.io): Compile Basic to ZX Spectrum TZX files. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [P65Pas](https://github.com/t-edson/P65Pas): Compile Pascal to Commodore 64 files. ![Pure binary](./resources/images/icons/binary.png) ![From source](./resources/images/icons/source.png)
+- [KTurtle Logo](https://edu.kde.org/kturtle/): Logo interpreter. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [UCB Berkeley Logo](https://people.eecs.berkeley.edu/~bh/logo.html): Logo interpreter. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 
 #### Legend
@@ -236,6 +256,8 @@ You can see the menus on English or Spanish depending of your locale configurati
 ![Pure binary](./resources/images/icons/binary.png) Pure binary with no source code.
 
 ![Pure java binary](./resources/images/icons/java.png) Pure java binary with no source code.
+
+![Appimage package binary](./resources/images/icons/appimage.png) App image binary with no source code.
 
 ![Run with wine](./resources/images/icons/wine.png) Windows software compatible with GNU/Linux using wine.
 
@@ -265,4 +287,6 @@ Just type ./retroinstaller.sh and select the desired emulator or tool.
 For more details see my blogs:
 
 - [Selections of M.O.L](https://malagaoriginalenglish.blogspot.com/) (a selection of articles on English).
-- [Malagueños Originales y Libres](https://malagaoriginal.blogspot.com) (on Spanish, more complete).
+- [Malagueños Originales y Libres](https://malagaoriginal.blogspot.com) (all the articles on Spanish, more complete).
+
+![Emulator category in GNU/Linux](./resources/images/menu.png)

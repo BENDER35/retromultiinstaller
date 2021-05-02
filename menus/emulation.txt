@@ -5,7 +5,8 @@ Commodore Commodore computers
 MSX MSX computers
 ZXSpectrum ZX Spectrum
 Rare8bits Other 8-bit computers
-Consoles Consoles & Arcades
+Arcades Arcades emulation
+Consoles Consoles emulation
 Multisystem Several systems
 OS Just operating systems
 Exit Return to Main Menu

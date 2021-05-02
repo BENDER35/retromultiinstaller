@@ -1,8 +1,5 @@
-Cannonball Out Run Arcade emulator
 DeSmuME Nintendo DS emulator
 Dolphin WII/GameCube emulator
-Higan Multisystem emulator
-MAME Multi Arcade Machine emulator
 Mednafen Multisystem emulator
 Osmose SEGA Master System emulator
 PCSXR Playstation emulator
