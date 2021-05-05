@@ -1,3 +1,4 @@
+CrossLib universal retro-hardware abstraction layer
 CPCTelera Amstrad CPC programming suite
 Pasmo Z80 cross compiler
 SDCC Small Device C Compiler

@@ -1,0 +1,10 @@
+CROSS-LIB Universal retro compiler
+==================================
+
+Retro-hardware abstraction layer for coding "universal"
+software for hundreds of mostly 8-bit systems.
+
+- Installed in /opt/linuxemus/crosslib
+- See README.md for how to use.
+
+https://github.com/Fabrizio-Caruso/CROSS-LIB

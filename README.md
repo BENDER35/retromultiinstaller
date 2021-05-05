@@ -216,6 +216,7 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 
 ## Tools for retro
 ### Programming
+- [CROSS-LIB](https://github.com/Fabrizio-Caruso/CROSS-LIB): retro-hardware abstraction layer for 8 bit coding "universal". ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [CPCTelera (by L.Ronaldo)](https://github.com/lronaldo/cpctelera): Suite for Amstrad CPC programming. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [CPCTools (by Ralferoo)](https://github.com/ralferoo/cpctools) Tools for manage some Amstrad CPC files. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Pasmo Z80 Cross Assembler](http://pasmo.speccy.org/): Z-80 assembler. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
