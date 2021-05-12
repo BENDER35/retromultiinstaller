@@ -239,6 +239,7 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 - [Martine](https://github.com/jeromelesaux/martine). Converts JPG/PNG files in Amstrad CPC files (compatible with OCP art studio and Impdraw V2). ![Pure binary](./resources/images/icons/binary.png) ![Source avalaible](./resources/images/icons/source.png)
 - [Pixel Polizei 2020](https://csdb.dk/release/?id=198001): Graphic editor for export to retrocomputers. ![Pure java](./resources/images/icons/java.png)
 - [SplitPather](https://malagaoriginal.blogspot.com/search?updated-max=2021-01-28): Copy files with an extension to a new path with a new structure for easy navigation in gotek, tapuino, etc... ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [UniPixelViewer](https://www.pouet.net/prod.php?which=88808): Converts images between Amstrad CPC and PC (several formats). ![Pure java](./resources/images/icons/java.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 ### Retro Languages
 - [BBC Basic](https://github.com/rtrussell/BBCSDL): Old BBC computer's Basic. ![From source](./resources/images/icons/source.png)

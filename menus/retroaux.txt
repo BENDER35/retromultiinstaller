@@ -5,4 +5,5 @@ GimpCBM Commodore addons for GIMP
 Martine Native PC image converter to CPC
 PixelPol Pixel Polizei 2020
 SplitPather Path structure fixed to retro gadgets
+UniPixelViewer Converts images between CPC & PC
 Exit Return to RetroTools Menu

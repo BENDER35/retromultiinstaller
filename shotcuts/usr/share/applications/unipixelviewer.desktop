@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Encoding=UTF-8
+Name=UniPixelViewer
+Comment=Converts images between PC and CPC
+Comment[es]=Convierte imágenes entre PC y CPC
+Icon=unipixelviewer
+Exec=java -jar /opt/javaemus/unipixelviewer/UniPixelViewer.jar
+Path=/opt/javaemus/unipixelviewer
+Terminal=false
