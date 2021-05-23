@@ -1,0 +1,8 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Terminal=false
+Exec=/opt/linuxemus/cpcepower/CPCEPower_SDL
+Path=/opt/linuxemus/cpcepower
+Name=CPCEPower (Amstrad CPC)
+Icon=cpcepower
