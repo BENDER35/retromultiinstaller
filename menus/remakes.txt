@@ -2,6 +2,7 @@ AbuSimbel Abu Simbel Profanation DeLuxe Remake
 pcMaziacs Remake PC from ZX Spectrum version
 RocksNDiamonds Boulder Dash clone
 SMKClone Super Mario Kart clone
+SMBX Super Mario Bros clone
 HoracioES Horacio Esquiador
 Tanks Tanks classic remake
 Temptations Remake PC from MSX version

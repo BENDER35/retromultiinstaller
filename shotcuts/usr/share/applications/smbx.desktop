@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Encoding=UTF-8
+Name=Super Mario Bros X
+Icon=smbx
+Exec=/opt/linuxgames/smbx/build/output/bin/thextech
+Path=/opt/linuxgames/smbx/build/output/bin
+Terminal=false
+Categories=Game;

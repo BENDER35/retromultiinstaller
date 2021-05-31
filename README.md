@@ -105,6 +105,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [pcManiacs](http://www.sromero.org/wiki/spectrum/proyectos/pcmaziacs): Maniacs clone. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Rocks'n'Diamonds](https://www.artsoft.org/rocksndiamonds/): Boulder Dash clone. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [SMK clone](https://github.com/vmbatlle/super-mario-kart): Super Mario Kart clone. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [SMBX clone](https://github.com/Wohlstand/TheXTech): Super Mario Bros clone. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Horacio esquiador](https://computeremuzone.com/ficha/710/horacio-esquiador): Horacio esquiador remake. ![Pure binary](./resources/images/icons/binary.png)
 - [Tanks](https://github.com/krystiankaluzny/Tanks): Tanks game remake. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Temptations](https://github.com/pipagerardo/temptations): Temptations remake. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
