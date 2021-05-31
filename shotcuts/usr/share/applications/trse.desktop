@@ -1,0 +1,8 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Terminal=true
+Name=Turbo Rascal Syntax Error
+Exec=/opt/linuxemus/trse/trse.sh
+Path=/opt/linuxemus/trse
+Icon=trse
