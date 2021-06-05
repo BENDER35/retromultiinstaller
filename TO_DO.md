@@ -21,7 +21,6 @@ Software I'd like to add to the script in future, if it's possible.
 - [Cocos2d-x](https://github.com/cocos2d/cocos2d-x)
 - [libgdx](https://github.com/libgdx/libgdx): Framework java
 - [Gfx2crtc](http://www.cpcwiki.eu/index.php/Gfx2crtc). GFX convert tools to amstrad cpc format.
-- [CPCEPower](https://www.cpcwiki.eu/forum/emulators/cpcepower-v2101/msg197261/?topicseen#msg197261). Amstrad CPC Emulator.
 - [DCVG5K](http://dcvg5k.free.fr): Radiola VG5000 emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Yorg](https://www.ya2.it/pages/yorg.html): Yorg’s an Open Racing Game
 - [best-open-source-games](https://www.slant.co/topics/1933/~best-open-source-games)
@@ -29,6 +28,18 @@ Software I'd like to add to the script in future, if it's possible.
 - [Virtual-Jaguar-Rx](https://github.com/djipi/Virtual-Jaguar-Rx)
 - [Educational software](https://malagaoriginal.blogspot.com/2012/12/programas-educativos-para-gnulinux.html)
 - [dMagnetic](https://www.dettus.net/dMagnetic/) Magnetic Scrolls emulator ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [nvgamepads](https://github.com/miroof/node-virtual-gamepads): Convert your smartphone in a gamepad
+
+Electronic circuit designers:
+- [qucs](http://qucs.sourceforge.net/)
+- [xcos](https://www.scilab.org/software/xcos)
+- [simulide](https://www.simulide.com/p/home.html)
+- [boolr](http://boolr.me/)
+- [circuitjs1](https://github.com/SEVA77/circuitjs1)
+- [geda](http://www.geda-project.org/)
+- [ngspice](http://ngspice.sourceforge.net/)
+- [a-rostin](http://www.a-rostin.de/)
+- [ktechlab](ht(tps://sourceforge.net/projects/ktechlab/)
 
 I'll see this [list of remakes of old games](https://malagaoriginal.blogspot.com/2017/12/remakes-juegos-clasicos-para-linux.html).
 

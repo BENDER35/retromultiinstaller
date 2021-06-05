@@ -78,7 +78,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [PCEM](https://pcem-emulator.co.uk): Several classic PCs emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Retropie](https://retropie.org.uk/): Retrocomputing emulator system. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Retro Virtual Machine (by Juan Carlos González Amestoy)](https://www.retrovirtualmachine.org/): Amstrad CPC & ZX Spectrum emulator. ![From package](./resources/images/icons/package.png)
-- [Zesarux (by Ceśar Hernández Bañó)](https://github.com/chernandezba/zesarux): 8bit computers emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [ZEsarUX (by Ceśar Hernández Bañó)](https://github.com/chernandezba/zesarux): 8bit computers emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 
 ### Just OS emulators
