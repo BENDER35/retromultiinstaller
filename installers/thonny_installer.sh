@@ -6,4 +6,5 @@ cd thonny
 python3 ./setup.py build
 sudo python3 ./setup.py install
 sudo cp thonny/res/thonny.png /usr/share/pixmaps/
-sudo cp packaging/linux/org.thonny.Thonny.desktop /usr/share/applications/thonny.desktop
+cd ..
+sudo cp -f ../shotcuts/usr/share/applications/thonny.desktop /usr/share/applications/

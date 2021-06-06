@@ -59,6 +59,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 ### Consoles
 - [DesmuME](http://desmume.org/): Nintendo DS. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Dolphin](https://github.com/dolphin-emu/dolphin): WII & Game Cube emulator. ![From package](./resources/images/icons/package.png)
+- [DuckStation](https://github.com/stenzek/duckstation): Playstation. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Mednafen](https://mednafen.github.io/): Several consoles emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Osmose](https://segaretro.org/Osmose): Several consoles emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [PCSXR](https://github.com/iCatButler/pcsxr): Playstation. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)

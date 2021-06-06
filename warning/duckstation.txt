@@ -1,0 +1,7 @@
+DuckStation: Playstation emulator
+=================================
+
+This emulator need BIOS files in $HOME/.local/share/duckstation/bios
+
+To manage BIOS select this options:
+ Open Settings > General Settings > BIOS Settings
