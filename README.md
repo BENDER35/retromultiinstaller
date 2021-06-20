@@ -193,6 +193,7 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 
 ## Office automation
 - [Haroopad](http://pad.haroopress.com/user.html): Markdown editor. ![From package](./resources/images/icons/package.png)
+- [PDFMixTool](https://gitlab.com/scarpetta/pdfmixtool): An application to split, merge, rotate and mix PDF files. ![From source](./resources/images/icons/source.png)
 
 
 ## Development (general propouse)
