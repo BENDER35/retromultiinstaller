@@ -211,6 +211,7 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 - [Ghost XPS](https://www.ghostscript.com/download/gxpsdnld.html): XPS generator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Sunflower](https://sunflower-fm.org): Double panel file explorer. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Marble maps](https://marble.kde.org/): OpenStreetMap viewer. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [MultiBootUSB](https://github.com/mbusb/multibootusb): Install several systems in one pendrive. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Team Viewer](https://www.teamviewer.com): Remote desktop. ![Pure binary](./resources/images/icons/binary.png)
 - [Tesseract OCR](https://github.com/tesseract-ocr): OCR from console. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
