@@ -213,6 +213,7 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 - [Marble maps](https://marble.kde.org/): OpenStreetMap viewer. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [MultiBootUSB](https://github.com/mbusb/multibootusb): Install several systems in one pendrive. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Team Viewer](https://www.teamviewer.com): Remote desktop. ![Pure binary](./resources/images/icons/binary.png)
+- [Telegram Desktop](https://desktop.telegram.org/). Tool to see your Telegram in your PC. ![Pure binary](./resources/images/icons/binary.png)
 - [Tesseract OCR](https://github.com/tesseract-ocr): OCR from console. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 
@@ -231,6 +232,7 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 - [CPCTools (by Ralferoo)](https://github.com/ralferoo/cpctools) Tools for manage some Amstrad CPC files. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Pasmo Z80 Cross Assembler](http://pasmo.speccy.org/): Z-80 assembler. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [SDCC - Small Device C Compiler](http://sdcc.sourceforge.net/): C compiler. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [SQLYog Community](https://github.com/webyog/sqlyog-community/wiki/Downloads): Avanced SQL client. ![Runs with wine](./resources/images/icons/wine.png)
 - [Turbo Rascal Syntax Error](https://lemonspawn.com/turbo-rascal-syntax-error-expected-but-begin): Pascal for several 8 bits systems. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Z88DK - The Development Kit for Z80 Computers](https://github.com/z88dk/z88dk): Z-80 assembler. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 

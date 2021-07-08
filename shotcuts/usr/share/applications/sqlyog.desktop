@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=SQLyog Community - 32 bit
+Exec=env WINEPREFIX="/home/bobu/.wine" wine-stable C:\\\\windows\\\\command\\\\start.exe /Unix /home/bobu/.wine/dosdevices/c:/users/Public/Escritorio/SQLyog\\ Community\\ -\\ 32\\ bit.lnk
+Type=Application
+StartupNotify=true
+Path=/home/oper/.wine/dosdevices/c:/Program Files/SQLyog Community
+Icon=sqlyog
+StartupWMClass=sqlyogcommunity.exe
+Categories=Network;

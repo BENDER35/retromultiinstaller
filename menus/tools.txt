@@ -5,7 +5,9 @@ Beeper Activate internal speaker beep
 DepotMulti Multi boot in one pendrive
 Marble Open Source Maps Tool
 MultiBootUSB Install several OS in a pendrive
+SQLYog SQLYog Community
 SunFlower Double panel file explorer
 TeamViewer Remote Viewer
+Telegram Telegram Desktop
 Teseract Teseract OCR + ImageMagik
 Exit Return to Main Menu

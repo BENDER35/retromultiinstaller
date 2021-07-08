@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Terminal=false
+Exec=/opt/linuxutils/Telegram/Telegram
+Path=/opt/linuxutils/Telegram
+Name=Telegram
+Icon=telegram
+Categories=Network;

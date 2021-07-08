@@ -1,0 +1,11 @@
+#/bin/bash
+toolname="telegram"
+toolurl="https://telegram.org/dl/desktop/linux"
+pathdest="/opt/linuxutils"
+sudo apt -y install wget xz-utils
+../commonscripts/createshortcuts.sh $toolname
+source ../commonscripts/makeopenchangetodir.sh $pathdest
+wget $toolurl -O $toolname.tar.xz
+tar -xf $toolname.tar.xz
+chmod +x Telegram/Telegram
+rm -f $toolname.tar.xz
