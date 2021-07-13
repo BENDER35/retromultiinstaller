@@ -1,4 +1,4 @@
-#/bin/bash
+#!/usr/bin/env bash
 function is_missing_dialog_pkg() {
     if [ ! -f /usr/bin/dialog ]; then
         while true; do
