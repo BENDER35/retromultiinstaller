@@ -1,11 +1,11 @@
 #/bin/bash
 toolname="cpcemu"
 if [ `uname -m` == "x86_64" ]; then
-    toolurl="https://cpc-emu.org/Release/2021-07-07/cpcemu-linux-x86_64-2.3.tar.gz"
+    toolurl="https://cpc-emu.org/Release/2021-07-11/cpcemu-linux-x86_64-2.3.2.1.tar.gz"
 elif [ `uname -m` == "i686" ]; then
-    toolurl="https://cpc-emu.org/Release/2021-07-07/cpcemu-linux-x86-2.3.tar.gz"
+    toolurl="https://cpc-emu.org/Release/2021-07-11/cpcemu-linux-x86-2.3.2.1.tar.gz"
 else
-    toolurl="https://cpc-emu.org/Release/2021-07-07/cpcemu-linux-arm-2.3.tar.gz"
+    toolurl="https://cpc-emu.org/Release/2021-07-11/cpcemu-linux-arm-2.3.2.1.tar.gz"
 fi
 sudo apt -y install wget
 ../commonscripts/createshortcuts.sh $toolname
