@@ -1,0 +1,6 @@
+Gearcoleco installed
+=====================
+
+IMPORTANT! ColecoVision BIOS is required.
+
+Load a BIOS file using the "Emulator -> BIOS -> Load BIOS" menu option.

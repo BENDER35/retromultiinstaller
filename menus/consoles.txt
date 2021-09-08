@@ -1,6 +1,7 @@
 DeSmuME Nintendo DS emulator
 DuckStation Playstation emulator
 Dolphin WII/GameCube emulator
+GearColeco Coleco emulator
 Mednafen Multisystem emulator
 Osmose SEGA Master System emulator
 PCSXR Playstation emulator
