@@ -6,6 +6,7 @@ Education Educational Software
 Develop Development Software
 Office Tools for the office
 Multimedia Tools for audio, video, CD/DVD
+Network Tools based on network/internet
 Render Rendering software
 Tools Tools for generic propouses
 WebApps Apps to run in web browser

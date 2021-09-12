@@ -205,19 +205,22 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 
 
 ## Tools for general propouse
-- [Angry IP Scanner](https://angryip.org): Discover devices and computer in your local network. ![From package](./resources/images/icons/package.png)
-- [AnyDesk](https://anydesk.com): Remote desktop. ![Pure binary](./resources/images/icons/binary.png)
-- [Ásbrú Connection Manager](https://www.asbru-cm.net): Remote terminal sessions organizer. ![From package](./resources/images/icons/package.png)
 - [Depot MultiSystem](http://liveusb.info/): Make boot USB devices with several systems. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png): Live USB Multiboot.
 - [Draw.io](https://app.diagrams.net/): Diagrams editor. ![Pure binary](./resources/images/icons/binary.png)
 - [Ghost XPS](https://www.ghostscript.com/download/gxpsdnld.html): XPS generator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Sunflower](https://sunflower-fm.org): Double panel file explorer. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Marble maps](https://marble.kde.org/): OpenStreetMap viewer. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [MultiBootUSB](https://github.com/mbusb/multibootusb): Install several systems in one pendrive. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Team Viewer](https://www.teamviewer.com): Remote desktop. ![Pure binary](./resources/images/icons/binary.png)
-- [Telegram Desktop](https://desktop.telegram.org/). Tool to see your Telegram in your PC. ![Pure binary](./resources/images/icons/binary.png)
 - [Tesseract OCR](https://github.com/tesseract-ocr): OCR from console. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
+
+## Network tools
+- [Angry IP Scanner](https://angryip.org): Discover devices and computer in your local network. ![From package](./resources/images/icons/package.png)
+- [AnyDesk](https://anydesk.com): Remote desktop. ![Pure binary](./resources/images/icons/binary.png)
+- [Brave browser](https://brave.com/): Alternative web browser focused in privacy and avoid adventisements. ![Pure binary](./resources/images/icons/binary.png)
+- [Ásbrú Connection Manager](https://www.asbru-cm.net): Remote terminal sessions organizer. ![From package](./resources/images/icons/package.png)
+- [Marble maps](https://marble.kde.org/): OpenStreetMap viewer. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Team Viewer](https://www.teamviewer.com): Remote desktop. ![Pure binary](./resources/images/icons/binary.png)
+- [Telegram Desktop](https://desktop.telegram.org/). Tool to see your Telegram in your PC. ![Pure binary](./resources/images/icons/binary.png)
 
 
 ## Web Apps for general propouse
