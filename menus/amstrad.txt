@@ -1,5 +1,6 @@
 ArnoldRoflor Arnold Rofl0r
 Caprice32CP Caprice32 Collin Pitral
+CPCECGTK CPCEC fork emulator for developers
 CPCEmu New advanced CPCEmu 2.3.3
 CPCEPower CPCEPower emulator
 JavaCPC Java CPC emulator
