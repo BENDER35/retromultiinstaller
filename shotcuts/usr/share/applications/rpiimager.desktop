@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Raspberry Pi Imager
+Comment=Install Raspberry Pi OS and other operating systems to a microSD
+Comment[es]=Instala Raspberry Pi OS y otros sistemas a una microSD
+Exec=rpi-imager
+Icon=rpiimager
+Type=Application
+Categories=System;
+Terminal=false

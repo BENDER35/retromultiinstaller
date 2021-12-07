@@ -1,6 +1,7 @@
 Beeper Activate internal speaker beep
 DepotMulti Multi boot in one pendrive
 MultiBootUSB Install several OS in a pendrive
+RPIImager Burn dd images in a microSD (only x86-64)
 SQLYog SQLYog Community
 SunFlower Double panel file explorer
 Teseract Teseract OCR + ImageMagik
