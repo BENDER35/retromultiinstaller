@@ -1,9 +1,11 @@
 [Desktop Entry]
 Type=Application
 Encoding=UTF-8
-Name=desktopCal.js
+Name=Calendar creator desktopCal.js
+Name[es]=Creador de calendarios desktopCal.js
 Description=Calendar generator built with HTML, CSS & JavaScript
 Description[es]=Generador de calendarios hecho con HTML, CSS y JavaScript
 Icon=desktopcal
 Exec=sensible-browser /opt/webapps/desktopcal/index.html
 Terminal=false
+Categories=Office;
