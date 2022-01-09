@@ -1,7 +1,7 @@
 #/bin/bash
 toolname="cpcemu"
-toolver="2.3.3"
-tooldate="2021-07-29"
+toolver="2.4"
+tooldate="2021-12-29"
 if [ `uname -m` == "x86_64" ]; then
     toolurl="https://cpc-emu.org/Release/$tooldate/cpcemu-linux-x86_64-$toolver.tar.gz"
 elif [ `uname -m` == "i686" ]; then
