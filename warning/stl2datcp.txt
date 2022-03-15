@@ -1,0 +1,5 @@
+stl2dat cross platform installed!
+=================================
+
+Type
+stl2dat for details.
