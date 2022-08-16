@@ -3,6 +3,7 @@ AnyDesk Remote Viewer
 Asbru Connection Manager
 Brave Web browser
 Marble Open Source Maps Tool
+RustDesktop Remote Viewer FOSS
 TeamViewer Remote Viewer
 Telegram Telegram Desktop
 Exit Return to Main Menu

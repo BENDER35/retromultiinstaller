@@ -225,6 +225,7 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 - [Brave browser](https://brave.com/): Alternative web browser focused in privacy and avoid adventisements. ![Pure binary](./resources/images/icons/binary.png)
 - [Ásbrú Connection Manager](https://www.asbru-cm.net): Remote terminal sessions organizer. ![From package](./resources/images/icons/package.png)
 - [Marble maps](https://marble.kde.org/): OpenStreetMap viewer. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Rust Desktop](https://github.com/rustdesk/rustdesk): FOSS Remote desktop. ![Pure binary](./resources/images/icons/binary.png)
 - [Team Viewer](https://www.teamviewer.com): Remote desktop. ![Pure binary](./resources/images/icons/binary.png)
 - [Telegram Desktop](https://desktop.telegram.org/). Tool to see your Telegram in your PC. ![Pure binary](./resources/images/icons/binary.png)
 
