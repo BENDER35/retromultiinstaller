@@ -206,6 +206,7 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 - [Eclipse](https://www.eclipse.org/) ![Pure java](./resources/images/icons/java.png)
 - [Free Pascal](https://www.freepascal.org/) with [Lazarus IDE](https://www.lazarus-ide.org/) ![From package](./resources/images/icons/package.png)
 - [NetBeans](https://netbeans.apache.org/) ![Pure java](./resources/images/icons/java.png)
+- [Rust language](https://www.rust-lang.org): language similar to C++ created by Mozilla Foundation ![From package](./resources/images/icons/package.png)
 - [Thonny python IDE for beginners](https://thonny.org/): Python editor IDE. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 
