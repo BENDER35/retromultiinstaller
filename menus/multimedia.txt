@@ -1,6 +1,7 @@
 Audacium Audacity fork without telemetry
 K3B K3B DVD/CD burner
 LosslessCut Cut and join videos
+SpotiFlyer Download music
 VidCutter Cut and join videos
 VLCMidi Videolan with MIDI support
 Exit Return to Main Menu

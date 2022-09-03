@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Encoding=UTF-8
+Name=SpotiFlyer
+Comment=Descarga música
+Icon=spotiflyer
+Exec=java -jar /opt/javautils/spotiflyer/spotiflyer.jar
+Path=/opt/javautils/spotiflyer
+Terminal=false
+Categories=AudioVideo;
