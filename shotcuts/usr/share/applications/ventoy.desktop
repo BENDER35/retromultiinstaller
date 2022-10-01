@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Ventoy
+Comment=Create multisystem bootable USB drive
+Comment[es]=Crea USB arrancables con varios sistemas
+Path=/opt/linuxutils/ventoy
+Exec=/opt/linuxutils/ventoy/VentoyGUI.x86_64
+Icon=ventoy
+Type=Application
+Categories=System;
+Terminal=false
