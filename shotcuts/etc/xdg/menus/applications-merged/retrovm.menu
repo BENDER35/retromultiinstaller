@@ -6,7 +6,7 @@
         <Name>Emulators</Name>
         <Directory>emulators.directory</Directory>
         <Include>
-            <Filename>rvm.desktop</Filename>
+            <Filename>retrovm.desktop</Filename>
         </Include>
     </Menu>
 </Menu>
