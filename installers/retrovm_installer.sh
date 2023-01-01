@@ -2,7 +2,7 @@
 toolindex="retrovm"
 sudo apt -y install wget
 if [ `uname -m` == "x86_64" ]; then
-    downloadurl="https://static.retrovm.org/release/2.1.0/RetroVirtualMachine.2.1.0.Linux.x64.deb"
+    downloadurl="https://static.retrovm.org/release/2.1.1/RetroVirtualMachine.2.1.1.Linux.x64.deb"
     ../commonscripts/createshortcuts.sh $toolindex
     echo "Instaling RVM for 64 bits..."
 elif [ `uname -m` == "i686" ]; then
@@ -16,4 +16,4 @@ fi
 wget -c $downloadurl -O $toolindex.deb
 sudo dpkg -i $toolindex.deb
 sudo apt install -yf
-rm -f $toolindex.deb
+#rm -f $toolindex.deb
