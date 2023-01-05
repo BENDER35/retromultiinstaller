@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Encoding=UTF-8
+Name=CSFEC (Commodore)
+GenericName=CSFEC Commodore Emulator
+GenericName[es]=CSFEC Emulador Commodore
+Comment=Commodore Emulator
+Comment[es]=Emulador de Commodore
+Icon=/opt/linuxemus/cpcec/csfec.ico
+Path=/opt/linuxemus/cpcec
+Exec=/opt/linuxemus/cpcec/csfec.sh
+Terminal=false
+Categories=Application;X-Debian-Applications-Emulators;
