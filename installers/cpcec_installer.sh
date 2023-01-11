@@ -4,12 +4,9 @@
 ../commonscripts/createshortcuts.sh zxsec
 ../commonscripts/createshortcuts.sh csfec
 source ../commonscripts/makeopenchangetodir.sh /opt/linuxemus
-sudo apt install -y build-essential libsdl1.2-dev gcc wget
-mkdir cpcec
+sudo apt install -y build-essential libsdl1.2-dev gcc wget git
+git clone https://github.com/cpcitor/cpcec
 cd cpcec
-wget -c http://cngsoft.no-ip.org/cpcec-20220806.zip -O cpcec.zip
-unzip -xuoL cpcec.zip
-#rm cpcec.zip
 echo "** Compiling cpcec, please wait... **"
 gcc -DSDL2 -O2 -xc cpcec.c -lSDL2 -ocpcec.sh
 echo "** Compiling zxsec, please wait... ***"
