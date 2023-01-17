@@ -95,6 +95,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 ## Games
 ### Power games (you must play)
 - [Game Play Football](https://github.com/vi3itor/GameplayFootball.git): Advanced soccer game. ![From source](./resources/images/icons/source.png)
+- [Ltris](https://lgames.sourceforge.io/index.php?project=LTris): Tetris clone. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [MIndustry](https://mindustrygame.github.io/). Industry simulator. ![Java 14 binary](./resources/images/icons/java.png) ![Raspian compatible](./resources/images/icons/raspbian.png): A sandbox tower defense game.
 - [Minetest](https://www.minetest.net/) with [Mineclone 2](https://malagaoriginal.blogspot.com/2019/03/minetest-con-mineclone-2-en-gnulinux-y.html) included: Open source Minecraft clone. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [RVGL Re-Volt](https://rvgl.re-volt.io/): Re-volt engine. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
