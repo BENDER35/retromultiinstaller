@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=LTris
+GenericName=Puzzle game
+Comment=A tetris clone with nice graphics
+Exec=ltris
+Icon=ltris
+StartupNotify=true
+Terminal=false
+Type=Application
+Categories=Game;
+Keywords=Bricks;Tetris;
