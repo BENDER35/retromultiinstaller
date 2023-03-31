@@ -6,4 +6,5 @@ Marble Open Source Maps Tool
 RustDesktop Remote Viewer FOSS
 TeamViewer Remote Viewer
 Telegram Telegram Desktop
+ytdlp Multimedia downloader
 Exit Return to Main Menu

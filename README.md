@@ -232,6 +232,7 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 - [Rust Desktop](https://github.com/rustdesk/rustdesk): FOSS Remote desktop. ![Pure binary](./resources/images/icons/binary.png)
 - [Team Viewer](https://www.teamviewer.com): Remote desktop. ![Pure binary](./resources/images/icons/binary.png)
 - [Telegram Desktop](https://desktop.telegram.org/). Tool to see your Telegram in your PC. ![Pure binary](./resources/images/icons/binary.png)
+- [yt-dlp](https://github.com/yt-dlp/yt-dlp). Download multimedia from several sources. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 
 ## Web Apps for general propouse
