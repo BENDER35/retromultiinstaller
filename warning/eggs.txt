@@ -1,0 +1,26 @@
+Penguin eggs: make your own distro GNU/Linux
+============================================
+
+Configure:
+----------
+sudo eggs dad
+
+Make the egg:
+-------------
+sudo eggs produce 
+
+Backup all your system:
+-----------------------
+sudo eggs produce --clone
+
+Max.compression and remove eggs, calamares installer after instalation:
+-----------------------------------------------------------------------
+sudo eggs produce --max --release
+
+Reinstall calamares
+-------------------
+sudo eggs calamares --install
+
+Help:
+-----
+egg mon
