@@ -17,3 +17,4 @@ wget -c $downloadurl -O $toolindex.deb
 sudo dpkg -i $toolindex.deb
 sudo apt install -yf
 rm -f $toolindex.deb
+../commonscripts/createshortcuts.sh rvm
