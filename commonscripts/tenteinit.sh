@@ -31,7 +31,7 @@ fi
 #TENTE
 if [ ! -d "$LDRAWHOME/tente/parts" ]; then
     echo ">>> Installing TENTE 3D pieces"
-    wget -c https://www.dropbox.com/s/znqy8eqmx8slc92/LDrawTente_Ultima.zip?dl=1 -O $LDRAWTMP/LDrawTente_Ultima.zip
+    wget -c https://www.dropbox.com/s/g3f5reuwmiodvze/LDrawTente_Ultima.zip?dl=1 -O $LDRAWTMP/LDrawTente_Ultima.zip
     unzip -xu $LDRAWTMP/LDrawTente_Ultima.zip -d $LDRAWHOME/tente
     rm $LDRAWTMP/LDrawTente_Ultima.zip
     echo "Renombramos LDCONFIG.LDR por LDConfig.ldr (compatibilidad con software nativo GNU/Linux)"
