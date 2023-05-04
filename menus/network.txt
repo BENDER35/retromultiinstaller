@@ -5,6 +5,7 @@ Brave Web browser
 Marble Open Source Maps Tool
 gChrome Google Chrome
 RustDesktop Remote Viewer FOSS
+Opera Web Browser
 TeamViewer Remote Viewer
 Telegram Telegram Desktop
 ytdlp Multimedia downloader
