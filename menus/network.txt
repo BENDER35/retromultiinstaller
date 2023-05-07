@@ -8,5 +8,6 @@ RustDesktop Remote Viewer FOSS
 Opera Web Browser
 TeamViewer Remote Viewer
 Telegram Telegram Desktop
+Thunderbird Mail client
 ytdlp Multimedia downloader
 Exit Return to Main Menu
