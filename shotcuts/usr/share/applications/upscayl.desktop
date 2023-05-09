@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Terminal=false
+Exec=/opt/appimages/upscayl.AppImage
+Path=/opt/appimages
+Name=Upscayl
+Icon=upscayl
+Categories=AudioVideo;AudioVideoEditing;
