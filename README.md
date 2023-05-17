@@ -162,7 +162,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [STL2Dat CP](https://github.com/ondratu/stl2dat-cp): stl2dat cross platform converter. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [StopMotion for Tente 3D](https://www.dropbox.com/s/7iq2ucjaha622xd/stopmotion.html?dl=1): Make stopmotions with TENTE models. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
-[TENTE 3D](https://www.dropbox.com/s/znqy8eqmx8slc92/LDrawTente_Ultima.zip?dl=1) & [LEGO 3D](http://www.ldraw.org) supported.
+[TENTE 3D](https://www.dropbox.com/s/0zyi8vgx5fdowzb/LDrawTente_Ultima.zip?dl=1) & [LEGO 3D](http://www.ldraw.org) supported.
 You can add Exin Castillos support [in this web (on Spanish, requires login)](https://exincastillos.es/foro/viewtopic.php?f=87&t=8512).
 
 
