@@ -4,6 +4,7 @@ RocksNDiamonds Boulder Dash clone
 SMKClone Super Mario Kart clone
 SMBX Super Mario Bros clone
 HoracioES Horacio Esquiador
+Hurrican Turrican clone
 Tanks Tanks classic remake
 Temptations Remake PC from MSX version
 Vorton A Highway Encounter Remake

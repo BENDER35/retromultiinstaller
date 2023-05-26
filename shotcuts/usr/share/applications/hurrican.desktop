@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Hurrican
+Exec=/opt/linuxgames/Hurrican/Hurrican/hurrican
+Path=/opt/linuxgames/Hurrican/Hurrican
+Icon=hurrican
+Keywords=Game
+Categories=Game;

@@ -110,6 +110,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [SMK clone](https://github.com/vmbatlle/super-mario-kart): Super Mario Kart clone. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [SMBX clone](https://github.com/Wohlstand/TheXTech): Super Mario Bros clone. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Horacio esquiador](https://computeremuzone.com/ficha/710/horacio-esquiador): Horacio esquiador remake. ![Pure binary](./resources/images/icons/binary.png)
+- [Hurrican](https://github.com/HurricanGame): Turrican remake. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Tanks](https://github.com/krystiankaluzny/Tanks): Tanks game remake. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Temptations](https://github.com/pipagerardo/temptations): Temptations remake. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Vorton, a Highway Encounter remake](https://github.com/zerojay/vorton): Highway encounter remake. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
