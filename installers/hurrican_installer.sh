@@ -8,5 +8,6 @@ source ../commonscripts/makeopenchangetodir.sh /opt/linuxgames
 git clone --recurse-submodules https://github.com/HurricanGame/Hurrican.git
 cd Hurrican/Hurrican
 mkdir build && cd build
-cmake -DCMAKE_BUILD_TYPE=Release .
+cmake -DCMAKE_BUILD_TYPE=Release ..
 cmake --build .
+mv hurrican ..
