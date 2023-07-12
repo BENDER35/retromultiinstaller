@@ -19,6 +19,7 @@ if [ -n "$1" ]; then
             sudo cp -f ../shotcuts/usr/share/pixmaps/$category.png /usr/share/pixmaps/
         fi
     done
+    update-desktop-database
 else
     echo "ERROR: No parameters found."
 fi
