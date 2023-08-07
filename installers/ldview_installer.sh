@@ -5,7 +5,7 @@ my_distro=$(lsb_release -ds)
 if [[ "$my_distro" == *"Ubuntu 2"* ]]; then
     url='https://github.com/tcobbs/ldview/releases/download/v4.4.1/ldview-qt5-4.4.1-ubuntu-20.04.amd64.deb'
 elif [[ "$my_distro" == *"Debian"* ]]; then
-    url='https://github.com/tcobbs/ldview/releases/download/v4.4.1/ldview-qt5-4.4.1-debian-bullseye.amd64.deb'
+    url='https://github.com/tcobbs/ldview/releases/download/v4.5/ldview-qt5-4.5-debian-bullseye.amd64.deb'
 else
     url='http://download.opensuse.org/repositories/home:/pbartfai/xUbuntu_19.04/amd64/ldview_4.3_amd64.deb'
 fi
