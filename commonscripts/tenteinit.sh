@@ -38,7 +38,7 @@ if [ ! -d "$LDRAWHOME/tente/parts" ]; then
     mv $LDRAWHOME/tente/LDCONFIG.LDR $LDRAWHOME/tente/LDConfig.ldr
 fi
 #LEGO
-if [ ! -d "/usr/share/ldraw" ]; then
+if [ ! -d "$LDRAWHOME/lego" ]; then
     echo ">>> Installing LEGO 3D pieces"
     wget -c http://www.ldraw.org/library/updates/complete.zip
     unzip -xu complete.zip -d $LDRAWHOME
