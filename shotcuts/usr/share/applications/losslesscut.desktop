@@ -6,4 +6,4 @@ Exec=/opt/appimages/LosslessCut-linux.AppImage
 Path=/opt/appimages
 Name=LosslessCut
 Icon=losslesscut
-Categories=AudioVideo;AudioVideoEditing;
+Categories=AudioVideo;Video;AudioVideoEditing;
