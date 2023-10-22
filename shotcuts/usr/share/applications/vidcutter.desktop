@@ -2,7 +2,8 @@
 Version=1.0
 Type=Application
 Terminal=false
-Exec=/opt/appimages/duckstation-qt-x64.AppImage
+Exec=/opt/appimages/VidCutter.AppImage
 Path=/opt/appimages
-Name=DuckStation
-Icon=duckstation
+Name=VidCutter
+Icon=vidcutter
+Categories=AudioVideo;AudioVideoEditing;
