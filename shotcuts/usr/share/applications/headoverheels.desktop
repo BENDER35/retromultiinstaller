@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Encoding=UTF-8
+Name=Head over heels
+Comment=Head over hells remake
+Icon=headoverheels
+Exec=/opt/linuxgames/headoverheels/source/headoverheels
+Path=/opt/linuxgames/headoverheels/source
+Terminal=false
+Categories=Game;
