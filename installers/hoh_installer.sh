@@ -1,11 +1,11 @@
 #/bin/bash
 gamename="headoverheels"
-#echo ">>> Installing Head over hells remake..."
-#sudo apt install -y build-essential git cmake 
+echo ">>> Installing Head over hells remake..."
+sudo apt install -y build-essential git cmake 
 echo $gamename
 ../commonscripts/createshortcuts.sh $gamename
-#source ../commonscripts/makeopenchangetodir.sh /opt/linuxgames
-#git clone https://github.com/dougmencken/HeadOverHeels $gamename
-#cd $gamename
-#chmod +x ./linux-build.sh
-#./linux-build.sh
+source ../commonscripts/makeopenchangetodir.sh /opt/linuxgames
+git clone https://github.com/dougmencken/HeadOverHeels $gamename
+cd $gamename
+chmod +x ./linux-build.sh
+./linux-build.sh
