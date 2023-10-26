@@ -11,11 +11,9 @@ elif [ `uname -m` == "armv7l" ]; then
 else
     toolurl="https://cpc-emu.org/Release/$tooldate/cpcemu-linux-arm64-$toolver.tar.gz"
 fi
-sudo apt -y install wget
+../commonscripts/instalator.sh wget libsdl2-dev
 ../commonscripts/createshortcuts.sh $toolname
 source ../commonscripts/makeopenchangetodir.sh /opt/linuxemus
-sudo apt -y install wget
-sudo apt -y install libsdl2-dev
 wget -c $toolurl -O $toolname.tar.gz
 tar zxvf $toolname.tar.gz
 rm -rf $toolname.tar.gz

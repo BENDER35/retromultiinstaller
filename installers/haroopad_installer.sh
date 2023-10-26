@@ -5,7 +5,7 @@ if [ `uname -m` == "x86_64" ]; then
 elif [[ `uname -m` =~ .*x86.* ]]; then
     toolurl="https://bitbucket.org/rhiokim/haroopad-download/downloads/haroopad-v0.13.1-ia32.deb"
 fi
-sudo apt -y install libgconf2-dev
+../commonscripts/instalator.sh libgconf2-dev
 wget $toolurl -O $toolindex.deb
 sudo dpkg -i $toolindex.deb
 sudo apt install -fy

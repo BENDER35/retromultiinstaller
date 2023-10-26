@@ -1,5 +1,5 @@
 #/bin/bash
-sudo apt install -y git build-essential
+../commonscripts/instalator.sh git build-essential
 git clone https://github.com/ondratu/stl2dat-cp
 cd stl2dat-cp
 make

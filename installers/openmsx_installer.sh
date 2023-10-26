@@ -1,6 +1,6 @@
 #/bin/bash
 #OpenMSX
-sudo apt install -y openmsx wget unzip 
+../commonscripts/instalator.sh openmsx wget unzip 
 #@TO-DO openmsx-catapult
 wget -c  http://bluemsx.msxblue.com/rel_download/blueMSXv282full.zip
 unzip -u blueMSXv282full.zip Machines/*

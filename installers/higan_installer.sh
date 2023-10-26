@@ -1,4 +1,4 @@
 #/bin/bash
 #Higan multi emulator
-sudo apt install -y higan
+../commonscripts/instalator.sh higan
 ../commonscripts/createshortcuts.sh higan

@@ -1,7 +1,7 @@
 #/bin/bash
 gamename="headoverheels"
 echo ">>> Installing Head over hells remake..."
-sudo apt install -y build-essential git cmake 
+../commonscripts/instalator.sh build-essential git cmake 
 echo $gamename
 ../commonscripts/createshortcuts.sh $gamename
 source ../commonscripts/makeopenchangetodir.sh /opt/linuxgames

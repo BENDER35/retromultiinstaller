@@ -4,9 +4,8 @@ toolname="xcpc"
 toolurl="https://gitlab.com/ponceto/xcpc"
 setuppath="/opt/linuxemus"
 initialpath=$PWD
+../commonscripts/instalator.sh git build-essential xorg-dev autoconf automake libtool autoconf-archive zlib1g-dev libbz2-dev libgtk-3-dev libmotif-dev
 source ../commonscripts/makeopenchangetodir.sh $setuppath
-sudo apt install -y git build-essential xorg-dev autoconf automake libtool autoconf-archive
-sudo apt install -y zlib1g-dev libbz2-dev libgtk-3-dev libmotif-dev
 git clone $toolurl $toolname
 cd $toolname
 cp -rp 

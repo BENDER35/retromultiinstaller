@@ -1,5 +1,5 @@
 #/bin/bash
-sudo apt -y install wget
+../commonscripts/instalator.sh wget
 utilindex="eggs"
 if [ `uname -m` == "x86_64" ]; then
     utilurl="https://altushost-swe.dl.sourceforge.net/project/penguins-eggs/DEBS/eggs_9.4.5_amd64.deb"

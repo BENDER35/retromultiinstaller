@@ -1,6 +1,7 @@
 #/bin/bash
 source ../commonscripts/tenteinit.sh
 echo "Installing LDView..."
+../commonscripts/instalator.sh wget
 my_distro=$(lsb_release -ds)
 if [[ "$my_distro" == *"Ubuntu 2"* ]]; then
     url='https://github.com/tcobbs/ldview/releases/download/v4.4.1/ldview-qt5-4.4.1-ubuntu-20.04.amd64.deb'

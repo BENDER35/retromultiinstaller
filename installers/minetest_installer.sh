@@ -1,6 +1,6 @@
 #/bin/bash
 echo ">>> Installing Minetest with Mineclone..."
-sudo apt -y install minetest git
+../commonscripts/instalator.sh minetest git
 mkdir -p $HOME/.minetest/games
 cd $HOME/.minetest/games
 git clone git clone http://repo.or.cz/MineClone/MineClone2.git

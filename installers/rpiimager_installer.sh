@@ -2,7 +2,7 @@
 toolname="rpiimager"
 if [ `uname -m` == "x86_64" ]; then
     ../commonscripts/createshortcuts.sh $toolname
-    sudo apt -y install wget
+    ../commonscripts/instalator.sh wget
     wget -c https://downloads.raspberrypi.org/imager/imager_latest_amd64.deb -O $toolname.deb
     sudo dpkg -i $toolname.deb
     sudo apt install -yf

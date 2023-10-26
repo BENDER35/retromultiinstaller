@@ -1,2 +1,2 @@
 #/bin/bash
-sudo apt install -y gimp-cbmplugs
+../commonscripts/instalator.sh gimp-cbmplugs

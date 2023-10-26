@@ -1,5 +1,5 @@
 #/bin/bash
-sudo apt -y install wget
+../commonscripts/instalator.sh wget
 if [ `uname -m` == "x86_64" ]; then
     #../commonscripts/createshortcuts.sh pencilproject
     wget -c https://pencil.evolus.vn/dl/V3.1.0.ga/pencil_3.1.0.ga_amd64.deb -O pencil.deb

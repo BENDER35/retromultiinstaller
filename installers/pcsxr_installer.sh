@@ -1,4 +1,4 @@
 #/bin/bash
 #Pcsxr PSX emulator
-sudo apt install -y pcsxr
+../commonscripts/instalator.sh pcsxr
 ../commonscripts/createshortcuts.sh pcsxr

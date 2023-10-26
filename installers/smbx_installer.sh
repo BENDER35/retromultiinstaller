@@ -3,8 +3,7 @@ toolname="smbx"
 toolurl="https://github.com/Wohlstand/TheXTech"
 pathdest="/opt/linuxgames"
 pathgame=$HOME"/.PGE_Project/thextech/"
-sudo apt -y install wget 7z
-sudo apt -y install build-essential gcc g++ git cmake ninja-build libsdl2-dev libpng-dev libjpeg-dev
+../commonscripts/instalator.sh wget 7z build-essential gcc g++ git cmake ninja-build libsdl2-dev libpng-dev libjpeg-dev
 ../commonscripts/createshortcuts.sh $toolname
 source ../commonscripts/makeopenchangetodir.sh $pathdest
 git clone $toolurl $toolname

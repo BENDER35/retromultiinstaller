@@ -3,8 +3,8 @@ toolindex="clk"
 #toolpath="/opt/linuxemus"
 toolurl="https://github.com/TomHarte/CLK"
 #source ../commonscripts/makeopenchangetodir.sh $toolpath
+../commonscripts/instalator.sh git build-essential scons libsdl2-dev zlib1g-dev libopengl-dev mesa-utils
 ../commonscripts/createshortcuts.sh $toolindex
-sudo apt install -y git build-essential scons libsdl2-dev zlib1g-dev libopengl-dev mesa-utils
 git clone $toolurl $toolindex
 cd $toolindex
 cd OSBindings/SDL

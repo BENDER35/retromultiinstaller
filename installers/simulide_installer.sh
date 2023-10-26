@@ -1,2 +1,2 @@
 #/bin/bash
-sudo apt -y install simulide
+../commonscripts/instalator.sh simulide

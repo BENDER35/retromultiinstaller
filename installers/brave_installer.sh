@@ -1,5 +1,5 @@
 #/bin/bash
-sudo apt -y install apt-transport-https curl
+../commonscripts/instalator.sh apt-transport-https curl
 if [ -f /etc/apt/sources.list.d/brave-browser-release.list ]; then
     echo "Reposity already added"
 elif [ `uname -m` == "x86_64" ]; then

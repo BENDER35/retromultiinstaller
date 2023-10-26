@@ -1,4 +1,5 @@
 #/bin/bash
+../commonscripts/instalator.sh wget unzip
 echo ">>> Installing Abu Simbel Profanation DeLuxe..."
 ../commonscripts/createshortcuts.sh profanation
 source ../commonscripts/makeopenchangetodir.sh /opt/linuxgames

@@ -1,4 +1,3 @@
 #/bin/bash
-sudo apt install -y spectemu-x11
-sudo apt install -y spectrum-roms
+../commonscripts/instalator.sh spectemu-x11 spectrum-roms
 ../commonscripts/createshortcuts.sh xspect

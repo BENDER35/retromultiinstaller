@@ -1,5 +1,5 @@
 #/bin/bash
-sudo apt -y install build-essential make git
+../commonscripts/instalator.sh build-essential make git
 git clone https://github.com/mtfuji/tap2wav tapx1g2wav
 cd tapx1g2wav
 make

@@ -1,3 +1,3 @@
 #/bin/bash
-sudo apt install -y zsnes
+../commonscripts/instalator.sh zsnes
 ../commonscripts/createshortcuts.sh zsnes

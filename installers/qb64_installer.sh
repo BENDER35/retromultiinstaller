@@ -1,6 +1,6 @@
 #/bin/bash
 #QB64
-sudo apt install -y git build-essential g++ libglu1-mesa-dev
+../commonscripts/instalator.sh git build-essential g++ libglu1-mesa-dev
 sudo mkdir -p /opt/linuxutils
 sudo chmod 777 /opt/linuxutils
 cd /opt/linuxutils

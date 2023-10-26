@@ -1,5 +1,5 @@
 #/bin/bash
-sudo apt -y install wget unrar openjdk-11-jre
+../commonscripts/instalator.sh wget unrar openjdk-11-jre
 lang=$(locale | grep LANGUAGE | cut -d= -f2 | cut -d_ -f1)
 if [ $lang == "es" ]; then
     gameindex="abadiaext"

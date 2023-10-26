@@ -1,4 +1,4 @@
 #/bin/bash
 #KTurtle Logo
-sudo apt install -y kturtle
+../commonscripts/instalator.sh kturtle
 ../commonscripts/createshortcuts.sh kturtle

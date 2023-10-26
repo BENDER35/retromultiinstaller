@@ -1,4 +1,4 @@
 #!/bin/bash
 #pip install mdv
-sudo apt install python3-pip
+../commonscripts/instalator.sh python3-pip
 pip3 install mdv

@@ -1,6 +1,6 @@
 #/bin/bash
+../commonscripts/instalator.sh wget unrar openjdk-11-jre
 ../commonscripts/createshortcuts.sh pixelpol
-sudo apt -y install wget unrar openjdk-11-jre
 wget -c https://csdb.dk/getinternalfile.php/206465/ppolizei.zip
 unzip -ux ppolizei.zip
 mkdir -p /opt/javaemus

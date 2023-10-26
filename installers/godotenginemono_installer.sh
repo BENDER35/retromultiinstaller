@@ -1,5 +1,5 @@
 #/bin/bash
-sudo apt -y install wget unzip
+../commonscripts/instalator.sh wget unzip
 ../commonscripts/createshortcuts.sh godotenginemono
 source ../commonscripts/makeopenchangetodir.sh /opt/linuxutils
 if [ `uname -m` == "x86_64" ]; then

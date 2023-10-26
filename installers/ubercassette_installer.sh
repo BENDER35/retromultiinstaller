@@ -1,6 +1,5 @@
 #/bin/bash
-sudo apt -y install build-essential libc6-dev git
-#sudo apt -y install libc6-dev-i386
+../commonscripts/instalator.sh build-essential libc6-dev git
 git clone https://github.com/DusteDdk/ubercassette
 cd ubercassette
 cd src

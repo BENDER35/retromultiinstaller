@@ -1,3 +1,3 @@
 #/bin/bash
-sudo apt -y install ltris
+../commonscripts/instalator.sh ltris
 ../commonscripts/createshortcuts.sh ltris

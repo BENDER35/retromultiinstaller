@@ -1,4 +1,4 @@
 #/bin/bash
 #UCB Logo
-sudo apt install -y ucblogo
+../commonscripts/instalator.sh ucblogo
 ../commonscripts/createshortcuts.sh ucblogo

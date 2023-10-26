@@ -2,9 +2,9 @@
 toolindex="rc700"
 toolpath="/opt/linuxemus/rc700"
 toolurl="http://www.jbox.dk/rc702/rc700-src.zip"
+../commonscripts/instalator.sh wget build-essential
 ../commonscripts/createshortcuts.sh $toolindex
 source ../commonscripts/makeopenchangetodir.sh $toolpath
-sudo apt -y install wget build-essential
 wget -c http://www.jbox.dk/rc702/rc700-src.zip -O $toolindex.zip
 unzip -xu $toolindex.zip
 make

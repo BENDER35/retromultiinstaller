@@ -1,5 +1,5 @@
 #/bin/bash
-sudo apt -y install wget unzip openjdk-11-jre
+../commonscripts/instalator.sh wget unzip openjdk-11-jre
 lang=$(locale | grep LANGUAGE | cut -d= -f2 | cut -d_ -f1)
 utilindex="unipixelviewer"
 utilurl="http://cpc-live.com/data/UniPixelViewer.zip"

@@ -1,7 +1,7 @@
 #/bin/bash
 echo ">>> Installing Rise of the Triad Open Engine..."
+../commonscripts/instalator.sh rott
 ../commonscripts/createshortcuts.sh rott-shareware
-sudo apt -y install rott
 echo ">>> Installing Rise of the Triad shareware data..."
 ../commonscripts/makeopenchangetodir.sh /usr/share/games/rott/
 #wget -c http://icculus.org/rott/share/1rott13.zip

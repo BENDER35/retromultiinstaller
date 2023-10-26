@@ -1,4 +1,4 @@
 #/bin/bash
 #FBZX Spectrum
-sudo apt install -y sdcc
+../commonscripts/instalator.sh sdcc
 #../commonscripts/createshortcuts.sh sdcc

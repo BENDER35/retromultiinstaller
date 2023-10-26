@@ -1,2 +1,2 @@
 #/bin/bash
-sudo apt -y install lua5.4 || sudo apt -y install lua5.3 || sudo apt -y install lua50
+../commonscripts/instalator.sh lua5.4  lua5.3 lua50

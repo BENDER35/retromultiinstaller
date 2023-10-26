@@ -2,9 +2,9 @@
 toolname="ibmulator"
 toolurl="https://github.com/barotto/IBMulator/releases/download/v0.12/ibmulator-0.12-linux.x86_64.tar.gz"
 setuppath="/opt/linuxemus/ibmulator"
+../commonscripts/instalator.sh wget libsdl2-dev libsdl2-image-dev libglew-dev libarchive-dev libsamplerate-ocaml-dev zlib1g-dev cmake libfreetype-dev
 ../commonscripts/createshortcuts.sh $toolname
 source ../commonscripts/makeopenchangetodir.sh $setuppath
-sudo apt -y install wget libsdl2-dev libsdl2-image-dev libglew-dev libarchive-dev libsamplerate-ocaml-dev zlib1g-dev cmake libfreetype-dev
 wget $toolurl -O $toolname.tar.gz
 tar -zxvf $toolname.tar.gz
 #toolurl="https://github.com/barotto/IBMulator"

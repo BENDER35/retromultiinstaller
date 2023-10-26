@@ -1,5 +1,5 @@
 #/bin/bash
-sudo apt -y install wget openjdk-8-jre
+../commonscripts/instalator.sh wget openjdk-8-jre
 lang=$(locale | grep LANGUAGE | cut -d= -f2 | cut -d_ -f1)
 gameindex="openrocket"
 gameurl="https://github.com/openrocket/openrocket/releases/download/release-15.03/OpenRocket-15.03.jar"

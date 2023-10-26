@@ -1,8 +1,8 @@
 #/bin/bash
 #Cannonball Out Run emulator
+../commonscripts/instalator.sh build-essential cmake libsdl2-dev git libboost-dev pip3 libopengl-dev libglu1-mesa-dev
 ../commonscripts/createshortcuts.sh cannonball
 source ../commonscripts/makeopenchangetodir.sh /opt/linuxemus
-sudo apt install -y build-essential cmake libsdl2-dev git libboost-dev pip3 libopengl-dev libglu1-mesa-dev
 #sudo apt remove -y cmake
 #sudo pip3 install cmake --upgrade
 git clone --recurse-submodules https://github.com/djyt/cannonball

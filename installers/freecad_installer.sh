@@ -1,2 +1,2 @@
 #/bin/bash
-sudo apt -y freecad
+../commonscripts/instalator.sh freecad

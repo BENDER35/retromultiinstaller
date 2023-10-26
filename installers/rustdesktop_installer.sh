@@ -10,9 +10,9 @@ elif [[ `uname -m` =~ .*arm.* ]]; then
 else
     end
 fi
+../commonscripts/instalator.sh wget
 ../commonscripts/createshortcuts.sh $toolindex
 source ../commonscripts/makeopenchangetodir.sh $toolpath
-sudo apt -y install wget
 wget -c $toolurl -O $toolindex.deb
 sudo dpkg -i $toolindex.deb
 sudo apt install -yf

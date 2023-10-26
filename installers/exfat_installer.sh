@@ -1,2 +1,2 @@
 #/bin/bash
-sudo apt install -y sudo apt -y install exfat-fuse exfat-utils
+s../commonscripts/instalator.sh exfat-fuse exfat-utils

@@ -1,5 +1,5 @@
 #/bin/bash
-sudo apt -y install git python3 python3-pip
+../commonscripts/instalator.sh git python3 python3-pip
 pip3 install jedi setuptools pyserial pylint astroid docutils mypy asttokens send2trash
 git clone https://github.com/thonny/thonny
 cd thonny
