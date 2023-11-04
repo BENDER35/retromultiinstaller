@@ -4,8 +4,8 @@ toolname="tanks"
 toolurl="https://github.com/krystiankaluzny/Tanks"
 setuppath="/opt/linuxgames"
 ../commonscripts/createshortcuts.sh $toolname
-source ../commonscripts/makeopenchangetodir.sh $setuppath
 ../commonscripts/instalator.sh git build-essential libsdl2-dev libsdl2-ttf-dev libsdl2-image-dev
+source ../commonscripts/makeopenchangetodir.sh $setuppath
 git clone $toolurl $toolname
 cd $toolname
 make clean all

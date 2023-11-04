@@ -1,6 +1,9 @@
 #/bin/bash
+cp -rp ../shotcuts$LDRAWHOME/software/linuxscripts/ldview*.sh $LDRAWHOME/software/linuxscripts
+../commonscripts/createshortcuts.sh ldviewtente
+../commonscripts/createshortcuts.sh ldviewlego
+../commonscripts/createshortcuts.sh ldviewexincastillos
 source ../commonscripts/tenteinit.sh
-echo "Installing LDView..."
 ../commonscripts/instalator.sh wget
 my_distro=$(lsb_release -ds)
 if [[ "$my_distro" == *"Ubuntu 2"* ]]; then
@@ -17,7 +20,3 @@ sudo dpkg -i $LDRAWTMP/ldview.deb
 sudo apt install -fy
 rm $LDRAWTMP/ldview.deb
 mkdir -p $LDRAWHOME/software/linuxscripts
-cp -rp ../shotcuts$LDRAWHOME/software/linuxscripts/ldview*.sh $LDRAWHOME/software/linuxscripts
-../commonscripts/createshortcuts.sh ldviewtente
-../commonscripts/createshortcuts.sh ldviewlego
-../commonscripts/createshortcuts.sh ldviewexincastillos

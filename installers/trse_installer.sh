@@ -8,9 +8,3 @@ source ../commonscripts/makeopenchangetodir.sh $pathdest
 wget $toolurl -O $toolname.tar.gz
 tar -zxvf $toolname.tar.gz
 rm -f $toolname.tar.gz
-# @TODO from source
-#toolurl="https://github.com/leuat/TRSE/"
-#../commonscripts/createshortcuts.sh $toolname
-#sudo apt -y install git build-essential
-#git clone $toolurl $toolname
-#cd $toolname
