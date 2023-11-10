@@ -1,6 +1,6 @@
 #/bin/bash
 toolindex="retrovm"
-version="2.1.9"
+version="2.1.10"
 ../commonscripts/instalator.sh wget
 if [ `uname -m` == "x86_64" ]; then
     downloadurl="https://static.retrovm.org/release/$version/RetroVirtualMachine.$version.Linux.x64.deb"
