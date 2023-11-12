@@ -10,6 +10,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 
 ## Emulators included
 ### Amstrad
+- [ACE-DL](http://www.roudoudou.com/ACE-DL/): Amstrad CPC emulator. ![Pure binary](./resources/images/icons/binary.png)
 - [Arnold (by Rofl0r)](https://github.com/rofl0r/arnold): Amstrad CPC emulator (Rofl0r's fork of Arnold). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Caprice 32 (by Colin Pitrat)](https://github.com/ColinPitrat/caprice32): Amstrad CPC emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [CPCEC-GTK](https://bitbucket.org/norecess464/cpcec-gtk/src/master/): Amstrad CPC emulador, CPCEC fork focused in development. ![From package](./resources/images/icons/package.png)

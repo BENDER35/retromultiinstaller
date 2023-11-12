@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Encoding=UTF-8
+Name=AceDL (Amstrad CPC)
+GenericName=ACE-DL CPC Emulator
+GenericName[es]=AceDL Emulador CPC
+Comment=Amstrad CPC/CPC+ Emulator
+Comment[es]=Emulador de Amstrad CPC/CPC+
+Icon=acedl
+Path=/opt/linuxemus/acedl
+Exec=/opt/linuxemus/acedl/AceDL
+Terminal=false
