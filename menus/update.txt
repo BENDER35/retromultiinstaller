@@ -3,6 +3,7 @@ dvd DVD support
 exfat Exfat format support
 synaptic Synaptic+gdebi installer
 fonts Install special fonts
+multiinstall Install several software
 updateos Update system
 updateown Update this script
 readme List of installed software
