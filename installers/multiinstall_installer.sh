@@ -12,5 +12,5 @@ ejecutables=$(dialog --checklist $backtitle $height $width $height $opciones 2>&
 clear
 echo $(pwd)
 for ejecutable in $ejecutables; do
-    echo $rundir$ejecutable$suffix
+    $rundir$ejecutable$suffix
 done
