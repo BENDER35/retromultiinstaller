@@ -6,4 +6,4 @@ setuppath="/opt/linuxemus"
 ../commonscripts/createshortcuts.sh $toolname
 source ../commonscripts/makeopenchangetodir.sh $setuppath
 ../installers/z88_installer.sh
-git clone $toolurl $toolname
+../commonscripts/gitinstaller.sh $toolurl $toolname

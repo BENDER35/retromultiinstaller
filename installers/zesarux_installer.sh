@@ -1,6 +1,6 @@
 #/bin/bash
 ../commonscripts/instalator.sh git build-essential libsdl1.2-dev libncurses5-dev libaal-dev libcaca-dev
-git clone https://github.com/chernandezba/zesarux
+../commonscripts/gitinstaller.sh https://github.com/chernandezba/zesarux
 cd zesarux
 git pull
 cd src

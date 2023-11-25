@@ -4,7 +4,7 @@
 sudo mkdir -p /opt/linuxutils
 sudo chmod 777 /opt/linuxutils
 cd /opt/linuxutils
-git clone https://github.com/QB64Team/qb64
+../commonscripts/gitinstaller.sh https://github.com/QB64Team/qb64
 cd qb64
 git pull
 ./setup_lnx.sh

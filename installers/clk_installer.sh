@@ -3,7 +3,7 @@ toolindex="clk"
 toolurl="https://github.com/TomHarte/CLK"
 ../commonscripts/instalator.sh git build-essential scons libsdl2-dev zlib1g-dev libopengl-dev mesa-utils
 ../commonscripts/createshortcuts.sh $toolindex
-git clone $toolurl $toolindex
+../commonscripts/gitinstaller.sh $toolurl $toolindex
 cd $toolindex
 cd OSBindings/SDL
 scons

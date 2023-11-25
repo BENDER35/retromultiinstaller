@@ -6,7 +6,7 @@ toolurl="https://github.com/SartoxOnlyGNU/audacium"
 sudo pip3 install conan
 sudo apt install -y libgtk2.0-dev libasound2-dev libavformat-dev libjack-jackd2-dev uuid-dev
 ../commonscripts/createshortcuts.sh $toolname
-git clone $toolurl $toolname
+../commonscripts/gitinstaller.sh $toolurl $toolname
 cd $toolname
 mkdir build
 cd build

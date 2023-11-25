@@ -5,7 +5,7 @@
 ../commonscripts/createshortcuts.sh zxsec
 ../commonscripts/createshortcuts.sh csfec
 source ../commonscripts/makeopenchangetodir.sh /opt/linuxemus
-git clone https://github.com/cpcitor/cpcec
+../commonscripts/gitinstaller.sh https://github.com/cpcitor/cpcec
 cd cpcec
 echo "** Compiling cpcec, please wait... **"
 gcc -DSDL2 -O2 -xc cpcec.c -lSDL2 -ocpcec.sh

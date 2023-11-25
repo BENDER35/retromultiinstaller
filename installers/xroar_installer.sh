@@ -8,7 +8,7 @@ cd $homedir
 ../commonscripts/createshortcuts.sh xroarcoco
 ../commonscripts/createshortcuts.sh xroardragon
 ../commonscripts/instalator.sh git build-essential make gawk libsdl2-dev libsndfile1-dev libgtk2.0-dev libgtkglext1-dev libasound2-dev
-git clone http://www.6809.org.uk/git/xroar.git/
+../commonscripts/gitinstaller.sh http://www.6809.org.uk/git/xroar.git/
 cd xroar
 ./autogen.sh
 ./configure

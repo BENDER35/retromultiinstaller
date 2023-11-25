@@ -5,7 +5,7 @@
 source ../commonscripts/makeopenchangetodir.sh /opt/linuxemus
 #sudo apt remove -y cmake
 #sudo pip3 install cmake --upgrade
-git clone --recurse-submodules https://github.com/djyt/cannonball
+../commonscripts/gitinstaller.sh --recurse-submodules https://github.com/djyt/cannonball
 cd cannonball
 git reset --hard b6aa525ddd552f96b43b3b3a6f69326a277206bd
 mkdir roms

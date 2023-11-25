@@ -3,7 +3,7 @@
 ../commonscripts/createshortcuts.sh reicast
 source ../commonscripts/makeopenchangetodir.sh /opt/linuxemus
 #sudo apt install -y libpulse-dev
-git clone https://github.com/reicast/reicast-emulator.git reicast
+../commonscripts/gitinstaller.sh https://github.com/reicast/reicast-emulator.git reicast
 cd reicast/reicast/linux
 make
 mkdir -p ~/.local/share/reicast/data/

@@ -6,7 +6,7 @@ toolurl="https://github.com/cpcbegin/pdf-mix-tool"
 pathdest="/opt/linuxtools"
 ../commonscripts/instalator.sh git build-essential qt5-qmake cmake libqpdf-dev libqpdf-dev hicolor-icon-theme qtbase5-dev libqt5svg5-dev qttools5-dev qttools5-dev
 ../commonscripts/createshortcuts.sh eu.scarpetta.PDFMixTool
-git clone $toolurl $toolname
+../commonscripts/gitinstaller.sh $toolurl $toolname
 cd $toolname
 mkdir build
 cd build

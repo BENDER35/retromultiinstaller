@@ -6,7 +6,7 @@ pathgame=$HOME"/.PGE_Project/thextech/"
 ../commonscripts/instalator.sh wget 7z build-essential gcc g++ git cmake ninja-build libsdl2-dev libpng-dev libjpeg-dev
 ../commonscripts/createshortcuts.sh $toolname
 source ../commonscripts/makeopenchangetodir.sh $pathdest
-git clone $toolurl $toolname
+../commonscripts/gitinstaller.sh $toolurl $toolname
 cd $toolname
 git submodule init
 git submodule update

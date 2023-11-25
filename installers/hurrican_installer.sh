@@ -4,7 +4,7 @@ GAME=hurrican
 ../commonscripts/createshortcuts.sh $GAME
 #sudo apt install libsdl1.2-dev
 source ../commonscripts/makeopenchangetodir.sh /opt/linuxgames
-git clone --recurse-submodules https://github.com/HurricanGame/Hurrican.git
+../commonscripts/gitinstaller.sh --recurse-submodules https://github.com/HurricanGame/Hurrican.git
 cd Hurrican/Hurrican
 mkdir build && cd build
 cmake -DCMAKE_BUILD_TYPE=Release ..

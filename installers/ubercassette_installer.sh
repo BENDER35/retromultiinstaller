@@ -1,6 +1,6 @@
 #/bin/bash
 ../commonscripts/instalator.sh build-essential libc6-dev git
-git clone https://github.com/DusteDdk/ubercassette
+../commonscripts/gitinstaller.sh https://github.com/DusteDdk/ubercassette
 cd ubercassette
 cd src
 make

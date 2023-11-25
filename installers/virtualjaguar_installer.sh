@@ -2,7 +2,7 @@
 ../commonscripts/instalator.sh git qt5-qmake build-essential
 ../commonscripts/createshortcuts.sh virtualjaguar
 source ../commonscripts/makeopenchangetodir.sh /opt/linuxemus
-git clone https://github.com/mirror/virtualjaguar
+../commonscripts/gitinstaller.sh https://github.com/mirror/virtualjaguar
 cd virtualjaguar
 ./configure
 make

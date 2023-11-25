@@ -1,6 +1,6 @@
 #/bin/bash
 ../commonscripts/instalator.sh git python3-png
-git clone https://github.com/shred/tzxtools
+../commonscripts/gitinstaller.sh https://github.com/shred/tzxtools
 cd tzxtools
 python3 ./setup.py build
 sudo python3 ./setup.py install

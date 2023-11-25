@@ -6,7 +6,7 @@ setuppath="/opt/linuxemus"
 initialpath=$PWD
 ../commonscripts/instalator.sh git build-essential xorg-dev autoconf automake libtool autoconf-archive zlib1g-dev libbz2-dev libgtk-3-dev libmotif-dev
 source ../commonscripts/makeopenchangetodir.sh $setuppath
-git clone $toolurl $toolname
+../commonscripts/gitinstaller.sh $toolurl $toolname
 cd $toolname
 cp -rp 
 autoreconf -v -i -f

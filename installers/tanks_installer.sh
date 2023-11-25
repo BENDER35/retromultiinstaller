@@ -6,6 +6,6 @@ setuppath="/opt/linuxgames"
 ../commonscripts/createshortcuts.sh $toolname
 ../commonscripts/instalator.sh git build-essential libsdl2-dev libsdl2-ttf-dev libsdl2-image-dev
 source ../commonscripts/makeopenchangetodir.sh $setuppath
-git clone $toolurl $toolname
+../commonscripts/gitinstaller.sh $toolurl $toolname
 cd $toolname
 make clean all

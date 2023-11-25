@@ -13,7 +13,7 @@ mkdir -p $LDRAWTMP
 echo $LDRAWTMP
 ../installers/wine_installer.sh
 ../installers/compress_installer.sh
-sudo apt install -y git wget
+../commonscripts/instalator.sh git wget
 
 echo ">>> Creating all folders we need"
 for f in $LDRAWHOME $LDRAWHOME/tente $LDRAWTMP $APPSMERGED $DESKTOPDIR; do
@@ -26,7 +26,7 @@ done
 #modelos
 if [ ! -d "$LDRAWHOME/models" ]; then
     echo ">>> Installing example 3D models"
-    git clone https://github.com/cpcbegin/tentemodels $LDRAWHOME/models
+    ../commonscripts/gitinstaller.sh https://github.com/cpcbegin/tentemodels $LDRAWHOME/models
 fi
 #TENTE
 if [ ! -d "$LDRAWHOME/tente/parts" ]; then

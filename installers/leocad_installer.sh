@@ -4,7 +4,7 @@
 ../commonscripts/createshortcuts.sh leocadlego
 ../commonscripts/createshortcuts.sh leocadexincastillos
 source ../commonscripts/tenteinit.sh
-git clone https://github.com/leozide/leocad/
+../commonscripts/gitinstaller.sh https://github.com/leozide/leocad/
 cd leocad
 qmake leocad.pro
 make

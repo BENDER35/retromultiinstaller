@@ -5,7 +5,7 @@ echo ">>> Installing Head over hells remake..."
 echo $gamename
 ../commonscripts/createshortcuts.sh $gamename
 source ../commonscripts/makeopenchangetodir.sh /opt/linuxgames
-git clone https://github.com/dougmencken/HeadOverHeels $gamename
+../commonscripts/gitinstaller.sh https://github.com/dougmencken/HeadOverHeels $gamename
 cd $gamename
 chmod +x ./linux-build.sh
 ./linux-build.sh
