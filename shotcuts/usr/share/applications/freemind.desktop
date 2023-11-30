@@ -1,9 +1,0 @@
-[Desktop Entry]
-Type=Application
-Encoding=UTF-8
-Name=FreeMind
-Icon=freemind
-Exec=/opt/javautils/freemind/freemind.sh
-Path=/opt/javautils/freemind/
-Terminal=false
-Categories=Education;Science;

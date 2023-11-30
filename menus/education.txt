@@ -1,6 +1,6 @@
 Celestia To travel between stars
 DrawIO 3D flow diagrams software
-FreeMind Conceptual map
+FreePlane Conceptual map
 GanttProject Gantt diagrams & project scheduling
 Haroopad Markdown editor
 OpenBoard Interactive whiteboard

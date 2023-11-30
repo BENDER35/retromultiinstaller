@@ -180,7 +180,7 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 
 ## Educational software
 - [Celestia](https://celestia.es/): Virtual planetary. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Free Mind](http://freemind.sourceforge.net): Free mind-mapping software. ![Pure java](./resources/images/icons/java.png)
+- [Free Plane](https://sourceforge.net/projects/freeplane/): Application for Mind Mapping, Knowledge and Project Management. ![Pure java](./resources/images/icons/java.png)
 - [Gantt Project](https://descargarganttproject.org/linux/): Gantt diagrams. ![From package](./resources/images/icons/package.png)
 - [Linux StopMotion](http://linuxstopmotion.org): Stop motion generator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [OpenBoard](https://openboard.ch): Interactive whiteboard for schools and universities. ![From package](./resources/images/icons/package.png)
