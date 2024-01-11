@@ -53,6 +53,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [sz81](http://sz81.sourceforge.net). ZX 81 Emulador. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [XRoar](https://www.6809.org.uk/xroar/): Tandy CoCo & Dragon computers emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
+
 ### Arcade
 - [Cannonball](https://github.com/djyt/cannonball): Out Run emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [MAME](https://mame.net) ![From package](./resources/images/icons/package.png): Arcade machines emulator, legendary. ![Raspian compatible](./resources/images/icons/raspbian.png)
@@ -142,6 +143,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [OpenTyrian](https://github.com/opentyrian/opentyrian): Open tyrian engine with game. ![From package](./resources/images/icons/package.png)
 - [Rise of the Triad](https://icculus.org/rott): Rise of the triad engine with shareware game. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [The Legend of Zelda: Mystery of Solarus DX](https://www.solarus-games.org/en/games/the-legend-of-zelda-mystery-of-solarus-dx): Zelda games engine, includes one opensource game. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+
 
 ### Games development
 - [Godot Engine](https://godotengine.org/): Great engine to make your own games. ![Pure binary](./resources/images/icons/binary.png)
@@ -238,7 +240,7 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 - [Google Chrome](https://www.google.com/intl/es_es/chrome): Google Chrome web browser. ![From package](./resources/images/icons/package.png)
 - [Rust Desktop](https://github.com/rustdesk/rustdesk): FOSS Remote desktop. ![Pure binary](./resources/images/icons/binary.png)
 - [Opera brower](https://www.opera.com): Opera web browser. ![From package](./resources/images/icons/package.png)
-- [Team Viewer](https://www.teamviewer.com): Remote desktop. ![Pure binary](./resources/images/icons/binary.png)
+- [Team Viewer](https://www.teamviewer.com): Remote desktop. ![Pure binary](./resources/images/icons/binary.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Telegram Desktop](https://desktop.telegram.org/). Tool to see your Telegram in your PC. ![Pure binary](./resources/images/icons/binary.png)
 - [Thunderbird](https://www.thunderbird.net). E-mail client. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp). Download multimedia from several sources. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)

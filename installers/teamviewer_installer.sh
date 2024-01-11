@@ -5,13 +5,12 @@ if [ `uname -m` == "x86_64" ]; then
     downloadurl="https://download.teamviewer.com/download/linux/teamviewer_amd64.deb"
 elif [ `uname -m` == "i686" ]; then
     downloadurl="https://download.teamviewer.com/download/linux/teamviewer_i386.deb"
-elif [ `uname -m` == "armv7l" ]; then
+elif [[ `uname -m` =~ .*arm.* ]]; then
     downloadurl="https://download.teamviewer.com/download/linux/teamviewer_armhf.deb"
 elif [ `uname -m` == "aarch64" ]; then
-    downloadurl="https://download.teamviewer.com/download/linux/teamviewer_arm64.deb"
+    downloadurl="https://download.teamviewer.com/download/linux/teamviewer_armhf.deb"
 else
-    echo "ERROR: TeamViewer doen't support this architecture by the moment."
-    exit
+    exit ERRCODE "ERROR: TeamViewer doen't support this architecture by the moment."
 fi
 wget -c $downloadurl -O $toolindex.deb
 sudo dpkg -i $toolindex.deb
