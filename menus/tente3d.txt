@@ -11,5 +11,6 @@ PovRayWiz2 PovRay Wizard 2
 ProasGen Generates text in TENTE proa piece
 STL2DatCP stl2dat cross platform converter
 StopMotionTente StopMotion of a construction model
+SVG2LDraw Convert SVG to LDraw piece
 TuboGen Generates tube LDraw piece
 Exit Return to Main Menu

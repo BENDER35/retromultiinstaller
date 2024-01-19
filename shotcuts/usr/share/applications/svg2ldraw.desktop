@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Encoding=UTF-8
+Name=SVG2LDraw
+Comment=Convert SVG Images to LDraw Patterns
+Comment[es]=Convierte imagenes SVG en piezas LDraw
+Icon=svg2ldraw
+Exec=sensible-browser /opt/ldraw/webapps/svg2ldraw/index.htm
+Path=/opt/ldraw/webapps
+Terminal=false
