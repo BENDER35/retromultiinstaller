@@ -28,10 +28,10 @@ while true; do
     if  [ -f "./menus/${seleccion}.txt" ]; then
         ./retroinstaller.sh $seleccion
     else
-        mkdir opt
+        mkdir tmp
         clear
         echo ">>> Installing ${seleccion}..."
-        cd opt
+        cd tmp
         ../installers/${seleccion}_installer.sh
         ../commonscripts/warninggen.sh ${seleccion}
         cd ..
