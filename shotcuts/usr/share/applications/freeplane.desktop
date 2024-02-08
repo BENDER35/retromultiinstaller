@@ -2,6 +2,8 @@
 Type=Application
 Encoding=UTF-8
 Name=FreePlane
+Comment=Mental scheme
+Comment[es]=Esquemas mentales
 Icon=/opt/javautils/freeplane/freeplane.png
 Exec=/opt/javautils/freeplane/freeplane.sh
 Path=/opt/javautils/freeplane/

@@ -6,4 +6,4 @@ toolurl="https://archive.apache.org/dist/netbeans/netbeans-installers/14/Apache-
 wget $toolurl -O $toolname.sh
 chmod +x $toolname.sh
 ./$toolname.sh
-rm -f $toolname.zip
+rm -f $toolname.sh
