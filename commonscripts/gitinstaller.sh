@@ -7,11 +7,16 @@ if [ -n "$1" ]; then
     else
         destination=$(echo "$1" | rev | cut -d"/" -f1 |rev)
     fi
+    if [ -n "$3" ]; then
+        options="$3"
+    else
+        options=""
+    fi
     if [ -d "$destination" ]; then
         cd "$destination"
         git pull
     else
-        git clone $origin $destination
+        git clone $options $origin $destination
     fi
 else
     exit ERRCODE "ERROR: No parameters found."

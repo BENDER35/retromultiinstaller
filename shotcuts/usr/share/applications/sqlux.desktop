@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Encoding=UTF-8
+Name=sQLux (Sinclair QL)
+Comment=Sinclair QL Emulator
+Comment[es]=Emulador de Sinclair QL
+Icon=sqlux
+Path=/opt/linuxemus/sqlux
+Exec=/opt/linuxemus/sqlux/sqlux
+Terminal=false

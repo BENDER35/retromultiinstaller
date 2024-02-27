@@ -50,6 +50,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 
 ### Other 8-bits computers
 - [Regnecentralen RC700 Emulator](http://www.jbox.dk/rc702/emulator.shtm): RC700  emulator ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [sQLux](https://github.com/SinclairQL/sQLux). QL emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [sz81](http://sz81.sourceforge.net). ZX 81 Emulador. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [XRoar](https://www.6809.org.uk/xroar/): Tandy CoCo & Dragon computers emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
