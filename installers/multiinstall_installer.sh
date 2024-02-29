@@ -1,5 +1,5 @@
 #/bin/bash
-backtitle="Retro-multi-installer"
+backtitle="Multi-installer"
 pwddir=$(pwd)
 rundir="../installers/"
 suffix="_installer.sh"
