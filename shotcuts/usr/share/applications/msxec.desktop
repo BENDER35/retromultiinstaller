@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Encoding=UTF-8
+Name=MSXEC (MSX)
+GenericName=MSXEC MSX Emulator
+GenericName[es]=MSXEC Emulador MSX
+Comment=MSX Emulator
+Comment[es]=Emulador de MSX
+Icon=/opt/linuxemus/cpcec/msxec.ico
+Path=/opt/linuxemus/cpcec
+Exec=/opt/linuxemus/cpcec/msxec.sh
+Terminal=false
+Categories=Application;X-Debian-Applications-Emulators;

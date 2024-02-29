@@ -1,12 +1,15 @@
 #/bin/bash
 #CPCEC Emulator
-../commonscripts/instalator.sh build-essential libsdl1.2-dev gcc wget git
-../commonscripts/createshortcuts.sh cpcec
-../commonscripts/createshortcuts.sh zxsec
-../commonscripts/createshortcuts.sh csfec
+pwddir=$(pwd)
+$pwddir/../commonscripts/instalator.sh build-essential libsdl1.2-dev gcc wget git
+$pwddir/../commonscripts/createshortcuts.sh cpcec
+$pwddir/../commonscripts/createshortcuts.sh zxsec
+$pwddir/../commonscripts/createshortcuts.sh csfec
+$pwddir/../commonscripts/createshortcuts.sh msxec
 source ../commonscripts/makeopenchangetodir.sh /opt/linuxemus
-../commonscripts/gitinstaller.sh https://github.com/cpcitor/cpcec
+$pwddir/../commonscripts/gitinstaller.sh https://github.com/cpcitor/cpcec
 cd cpcec
+for original in *; do mv $original `echo $original | tr '[:upper:]' '[:lower:]'`; done
 echo "** Compiling cpcec, please wait... **"
 gcc -DSDL2 -O2 -xc cpcec.c -lSDL2 -ocpcec.sh
 echo "** Compiling zxsec, please wait... ***"
@@ -15,4 +18,6 @@ echo "** Compiling xrf, please wait... ***"
 gcc -DSDL2 -O2 -xc xrf.c -lSDL2 -oxrf.sh
 echo "** Compiling csfec, please wait... ***"
 gcc -DSDL2 -O2 -xc csfec.c -lSDL2 -ocsfec.sh
+echo "** Compiling msxec, please wait... ***"
+gcc -DSDL2 -O2 -xc msxec.c -lSDL2 -omsxec.sh
 chmod +x *.sh
