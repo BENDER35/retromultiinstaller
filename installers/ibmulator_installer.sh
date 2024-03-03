@@ -1,10 +1,11 @@
 #/bin/bash
+pwddir=$(pwd)
 toolname="ibmulator"
 toolurl="https://github.com/barotto/IBMulator/releases/download/v0.12/ibmulator-0.12-linux.x86_64.tar.gz"
 setuppath="/opt/linuxemus/ibmulator"
-../commonscripts/instalator.sh wget libsdl2-dev libsdl2-image-dev libglew-dev libarchive-dev libsamplerate-ocaml-dev zlib1g-dev cmake libfreetype-dev
-../commonscripts/createshortcuts.sh $toolname
-source ../commonscripts/makeopenchangetodir.sh $setuppath
+$pwddir/../commonscripts/instalator.sh wget libsdl2-dev libsdl2-image-dev libglew-dev libarchive-dev libsamplerate-ocaml-dev zlib1g-dev cmake libfreetype-dev
+$pwddir/../commonscripts/createshortcuts.sh $toolname
+source $pwddir/../commonscripts/makeopenchangetodir.sh $setuppath
 wget $toolurl -O $toolname.tar.gz
 tar -zxvf $toolname.tar.gz
 #toolurl="https://github.com/barotto/IBMulator"
@@ -14,7 +15,7 @@ tar -zxvf $toolname.tar.gz
 #cmake -G "Unix Makefiles"
 #make
 #cd ../..
-#../commonscripts/gitinstaller.sh $toolurl $toolname
+#$pwddir/../commonscripts/gitinstaller.sh $toolurl $toolname
 #cd $toolname
 #autoreconf --install
 #./configure --with-librocket-prefix=../librocket/Build

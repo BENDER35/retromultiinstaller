@@ -1,10 +1,11 @@
 #/bin/bash
-../commonscripts/instalator.sh git libqt4-dev zlib1g-dev build-essential
-../commonscripts/createshortcuts.sh leocadtente
-../commonscripts/createshortcuts.sh leocadlego
-../commonscripts/createshortcuts.sh leocadexincastillos
-source ../commonscripts/tenteinit.sh
-../commonscripts/gitinstaller.sh https://github.com/leozide/leocad/
+pwddir=$(pwd)
+$pwddir/../commonscripts/instalator.sh git libqt4-dev zlib1g-dev build-essential
+$pwddir/../commonscripts/createshortcuts.sh leocadtente
+$pwddir/../commonscripts/createshortcuts.sh leocadlego
+$pwddir/../commonscripts/createshortcuts.sh leocadexincastillos
+source $pwddir/../commonscripts/tenteinit.sh
+$pwddir/../commonscripts/gitinstaller.sh https://github.com/leozide/leocad/
 cd leocad
 qmake leocad.pro
 make

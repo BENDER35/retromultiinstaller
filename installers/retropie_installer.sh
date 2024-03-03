@@ -1,9 +1,10 @@
 #/bin/bash
-../commonscripts/instalator.sh git
-../commonscripts/createshortcuts.sh retropie
-../commonscripts/createshortcuts.sh retropiesetup
-source ../commonscripts/makeopenchangetodir.sh /opt/linuxemus
-../commonscripts/gitinstaller.sh https://github.com/RetroPie/RetroPie-Setup.git
+pwddir=$(pwd)
+$pwddir/../commonscripts/instalator.sh git
+$pwddir/../commonscripts/createshortcuts.sh retropie
+$pwddir/../commonscripts/createshortcuts.sh retropiesetup
+source $pwddir/../commonscripts/makeopenchangetodir.sh /opt/linuxemus
+$pwddir/../commonscripts/gitinstaller.sh https://github.com/RetroPie/RetroPie-Setup.git
 cd RetroPie-Setup
 chmod +x retropie_setup.sh
 sudo ./retropie_setup.sh

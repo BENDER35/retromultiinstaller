@@ -1,12 +1,13 @@
 #/bin/bash
+pwddir=$(pwd)
 toolname="smbx"
 toolurl="https://github.com/Wohlstand/TheXTech"
 pathdest="/opt/linuxgames"
 pathgame=$HOME"/.PGE_Project/thextech/"
-../commonscripts/instalator.sh wget 7z build-essential gcc g++ git cmake ninja-build libsdl2-dev libpng-dev libjpeg-dev
-../commonscripts/createshortcuts.sh $toolname
-source ../commonscripts/makeopenchangetodir.sh $pathdest
-../commonscripts/gitinstaller.sh $toolurl $toolname
+$pwddir/../commonscripts/instalator.sh wget 7z build-essential gcc g++ git cmake ninja-build libsdl2-dev libpng-dev libjpeg-dev
+$pwddir/../commonscripts/createshortcuts.sh $toolname
+source $pwddir/../commonscripts/makeopenchangetodir.sh $pathdest
+$pwddir/../commonscripts/gitinstaller.sh $toolurl $toolname
 cd $toolname
 git submodule init
 git submodule update
