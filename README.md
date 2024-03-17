@@ -187,6 +187,7 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 - [Free Plane](https://sourceforge.net/projects/freeplane/): Application for Mind Mapping, Knowledge and Project Management. ![Pure java](./resources/images/icons/java.png)
 - [Gantt Project](https://descargarganttproject.org/linux/): Gantt diagrams. ![From package](./resources/images/icons/package.png)
 - [Linux StopMotion](http://linuxstopmotion.org): Stop motion generator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Lumi H5P](https://github.com/Lumieducation/Lumi): H5P viewer and editor. ![AppImage binary](./resources/images/icons/appimage.png)
 - [OpenBoard](https://openboard.ch): Interactive whiteboard for schools and universities. ![From package](./resources/images/icons/package.png)
 - [OpenRocket](https://openrocket.info/): Everything you need to design, simulate and fly better rockets ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [OpenToonz](https://github.com/opentoonz/opentoonz): 2D animation software. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
