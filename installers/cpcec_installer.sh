@@ -1,7 +1,7 @@
 #/bin/bash
 #CPCEC Emulator
 pwddir=$(pwd)
-$pwddir/../commonscripts/instalator.sh build-essential libsdl1.2-dev gcc wget git
+$pwddir/../commonscripts/instalator.sh build-essential libsdl1.2-dev libsdl2-dev gcc wget git
 $pwddir/../commonscripts/createshortcuts.sh cpcec
 $pwddir/../commonscripts/createshortcuts.sh zxsec
 $pwddir/../commonscripts/createshortcuts.sh csfec
