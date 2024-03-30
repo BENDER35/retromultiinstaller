@@ -8,6 +8,6 @@ Comment=MSX Emulator
 Comment[es]=Emulador de MSX
 Icon=/opt/linuxemus/cpcec/msxec.ico
 Path=/opt/linuxemus/cpcec
-Exec=/opt/linuxemus/cpcec/msxec.sh
+Exec=/opt/linuxemus/cpcec/msxec
 Terminal=false
 Categories=Application;X-Debian-Applications-Emulators;

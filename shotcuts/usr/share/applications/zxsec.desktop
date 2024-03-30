@@ -8,6 +8,6 @@ Comment=ZX Spectrum Emulator
 Comment[es]=Emulador de ZX Spectrum
 Icon=/opt/linuxemus/cpcec/zxsec.ico
 Path=/opt/linuxemus/cpcec
-Exec=/opt/linuxemus/cpcec/zxsec.sh
+Exec=/opt/linuxemus/cpcec/zxsec
 Terminal=false
 Categories=Application;X-Debian-Applications-Emulators;

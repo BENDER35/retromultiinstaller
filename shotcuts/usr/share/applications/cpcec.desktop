@@ -8,5 +8,5 @@ Comment=Amstrad CPC Emulator
 Comment[es]=Emulador de Amstrad CPC
 Icon=/opt/linuxemus/cpcec/cpcec.ico
 Path=/opt/linuxemus/cpcec
-Exec=/opt/linuxemus/cpcec/cpcec.sh
+Exec=/opt/linuxemus/cpcec/cpcec
 Terminal=false
