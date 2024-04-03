@@ -1,7 +1,7 @@
 #/bin/bash
 toolindex="acedl"
 setuppath="/opt/linuxemus/${toolindex}"
-downloadurl="http://www.roudoudou.com/ACE-DL/ACE_Christmas_Linux.tar.gz"
+downloadurl="http://www.roudoudou.com/ACE-DL/AvrilLinux.tar.gz"
 ../commonscripts/instalator.sh wget libsdl2-dev
 ../commonscripts/createshortcuts.sh $toolindex
 source ../commonscripts/makeopenchangetodir.sh $setuppath
