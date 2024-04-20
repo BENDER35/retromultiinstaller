@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Terminal=false
+Exec=/opt/linuxgames/digger/digger -f
+Path=/opt/linuxgames/digger
+Name=digger
+Icon=digger
+Categories=Game;
