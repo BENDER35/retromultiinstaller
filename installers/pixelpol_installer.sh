@@ -1,5 +1,5 @@
 #/bin/bash
-../commonscripts/instalator.sh wget unrar openjdk-11-jre
+../commonscripts/instalator.sh wget unrar default-jre
 ../commonscripts/createshortcuts.sh pixelpol
 wget -c https://csdb.dk/getinternalfile.php/206465/ppolizei.zip
 unzip -ux ppolizei.zip

@@ -1,7 +1,7 @@
 #/bin/bash
 pwddir=$(pwd)
 toolname="ldparteditor"
-$pwddir/../commonscripts/instalator.sh git build-essential ant openjdk-17-jre
+$pwddir/../commonscripts/instalator.sh git build-essential ant default-jre
 $pwddir/../commonscripts/createshortcuts.sh $toolname
 source $pwddir/../commonscripts/makeopenchangetodir.sh /opt/ldraw/software
 $pwddir/../commonscripts/gitinstaller.sh https://github.com/nilsschmidt1337/ldparteditor $toolname

@@ -1,5 +1,5 @@
 #/bin/bash
-../commonscripts/instalator.sh wget unrar openjdk-11-jre
+../commonscripts/instalator.sh wget unrar default-jre
 ../commonscripts/createshortcuts.sh zxpoly
 source ../commonscripts/makeopenchangetodir.sh /opt/javaemus
 wget -c https://github.com/raydac/zxpoly/releases/download/2.3.2/zxpoly-emul-2.3.2-linux-amd64-jdk.tar.gz -O zxpoly.tar.gz
