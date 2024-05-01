@@ -4,5 +4,7 @@ Type=Application
 Terminal=false
 Exec=stopmotion
 Name=stopmotion
+Comment=Make a video with frames
+Comment[es]=Haz un vídeo fotograma a fotograma
 Icon=stopmotion
 Categories=Education;Science;

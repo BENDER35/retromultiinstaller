@@ -9,4 +9,4 @@ Icon=povraywiz1
 Exec=sensible-browser /opt/ldraw/webapps/povraywiz1/pov.html
 Path=/opt/ldraw/webapps
 Terminal=false
-Categories=Game;
+Categories=Tente;

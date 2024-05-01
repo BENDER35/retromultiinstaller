@@ -1,6 +1,7 @@
 [Desktop Entry]
 Name=X-Roar (Tandy CoCo)
 Comment=Tandy CoCo emulator
+Comment[es]=Emulador de Tandy CoCo
 Exec=xroar
 Path=/opt/linuxemus/xroar/coco
 Keywords=emulator;

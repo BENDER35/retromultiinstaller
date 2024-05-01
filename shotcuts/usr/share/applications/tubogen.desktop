@@ -9,4 +9,4 @@ Icon=tubogen
 Exec=sensible-browser /opt/ldraw/webapps/tubogen/tubo.html
 Path=/opt/ldraw/webapps
 Terminal=false
-Categories=Game;
+Categories=Tente;

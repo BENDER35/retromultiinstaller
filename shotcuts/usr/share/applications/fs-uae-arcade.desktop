@@ -1,6 +1,7 @@
 [Desktop Entry]
 Name=FS-UAE Arcade
 Comment=Full-screen game browser for FS-UAE
+Comment[es]=Lanzador de juegos para FS-UAE a pantalla completa
 TryExec=fs-uae-arcade
 Exec=fs-uae-arcade %f
 StartupNotify=true

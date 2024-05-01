@@ -2,8 +2,8 @@
 Type=Application
 Encoding=UTF-8
 Name=Commodore 64 (VICE SC Emu)
-GenericName=
-Comment=
+Comment=Commodore 64 (VICE SC) emulator
+Comment[es]=Emulador de Commodore 64 (VICE SC)
 Icon=x64sc
 Exec=x64sc
 Terminal=false

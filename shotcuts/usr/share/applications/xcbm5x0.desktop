@@ -2,8 +2,8 @@
 Type=Application
 Encoding=UTF-8
 Name=Commodore CBM 5x0 (VICE)
-GenericName=
-Comment=
+Comment=Commodore CBM 5x0 emulator
+Comment[es]=Emulador de Commodore CBM 5x0
 Icon=xcbm5x0
 Exec=xcbm5x0
 Terminal=false

@@ -4,6 +4,7 @@ Name=Thonny
 GenericName=Python IDE
 Exec=/usr/local/bin/thonny %F
 Comment=Python IDE for beginners
+Comment[es]=IDE python para principiantes
 Icon=thonny
 StartupWMClass=Thonny
 Terminal=false

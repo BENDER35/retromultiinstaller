@@ -1,6 +1,7 @@
 [Desktop Entry]
 Name=ZSNES
 Comment=Super Nintendo Entertainment System (TM) emulator
+Comment[es]=Emulador de Super Nintendo Entretainment System (TM)
 Exec=zsnes %f
 Icon=zsnes
 Terminal=false

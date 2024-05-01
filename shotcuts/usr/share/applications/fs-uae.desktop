@@ -1,6 +1,7 @@
 [Desktop Entry]
 Name=FS-UAE
 Comment=FS-UAE Amiga Emulator
+Comment[es]=Emulador de Amiga FS-UAE
 TryExec=fs-uae
 Exec=fs-uae %f
 StartupNotify=true

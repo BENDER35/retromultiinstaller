@@ -7,5 +7,5 @@ Exec=/opt/ldraw/software/ldcad/LDCad64
 Path=/opt/ldraw/software/ldcad
 Name=LDCad
 Comment=LDraw editor
-Comment[es_ES]=Editor LDraw de modelos LEGO
+Comment[es]=Editor LDraw de modelos LEGO
 Icon=ldcad

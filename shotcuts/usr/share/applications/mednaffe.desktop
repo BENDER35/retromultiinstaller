@@ -3,6 +3,7 @@ Type=Application
 Version=1.0
 Name=Mednaffe
 Comment=A front-end (GUI) for mednafen emulator
+Comment[es]=Un lanzador (GUI) para el emulador mednafen
 Exec=mednaffe
 Terminal=false
 Icon=mednaffe

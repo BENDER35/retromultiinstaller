@@ -7,4 +7,4 @@ Path=/opt/linuxemus/cannonball
 Name=Cannonball (Out Run emulator)
 Name[es]=Cannonball (Emulador de Out Run)
 Icon=cannonball
-Categories=Game;
+Categories=Emulator;

@@ -5,5 +5,7 @@ Terminal=false
 Exec=/opt/appimages/VidCutter.AppImage
 Path=/opt/appimages
 Name=VidCutter
+Comment=Cut and join videos
+Comment[es]=Corta y une vídeos
 Icon=vidcutter
 Categories=AudioVideo;AudioVideoEditing;

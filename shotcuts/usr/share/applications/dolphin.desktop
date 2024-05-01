@@ -7,4 +7,6 @@ Type=Application
 Categories=Emulator;
 Name=Dolphin Emulator
 GenericName=Wii/GameCube Emulator
+GenericName[es]=Emulador de Wii/GameCube
 Comment=A Wii/GameCube Emulator
+Comment[es]=Un emulador de Wii/GameCube

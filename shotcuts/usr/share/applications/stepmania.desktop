@@ -6,4 +6,6 @@ Exec=python3 /opt/linuxgames/pydance/pydance.py
 Path=/opt/linuxgames/pydance
 Name=pydance
 Icon=pydance
+Comment=Dance simulator
+Comment[es]=Simulador de baile
 Categories=Game;

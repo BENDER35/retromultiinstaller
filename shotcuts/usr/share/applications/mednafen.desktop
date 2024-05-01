@@ -3,7 +3,9 @@ Type=Application
 Version=1.0
 Name=Mednafen
 GenericName=Emulator
+GenericName[es]=Emulador de diversas consolas
 Comment=Multi-system video game emulator
+Comment[es]=Emulador multisistema de videojuegos
 # mednafen doesn't display a file chooser, no point displaying it in
 # the menus
 NoDisplay=true

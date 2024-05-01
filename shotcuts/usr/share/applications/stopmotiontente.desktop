@@ -2,7 +2,7 @@
 Type=Application
 Encoding=UTF-8
 Name=TENTE stopmotion constructor
-Name[es]=TENTE 3D: Stopmotion creación
+Name[es]=TENTE 3D: Stopmotion
 Icon=stopmotiontente
 Exec=sensible-browser /opt/ldraw/webapps/stopmotiontente/stopmotiontente.html
 Path=/opt/ldraw/webapps

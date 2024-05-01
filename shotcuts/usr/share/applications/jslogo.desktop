@@ -1,8 +1,8 @@
 [Desktop Entry]
 Type=Application
 Encoding=UTF-8
-Name=Interprete Logo JS
-Name[es]=Logo JS interpreter
+Name[es]=Interprete Logo JS
+Name=Logo JS interpreter
 Icon=jslogo
 Exec=sensible-browser /opt/ldraw/webapps/jslogo/index.html
 Path=/opt/ldraw/webapps

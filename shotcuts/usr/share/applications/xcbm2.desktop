@@ -2,8 +2,8 @@
 Type=Application
 Encoding=UTF-8
 Name=Commodore CBM-II (VICE)
-GenericName=
-Comment=
+Comment=Commodore CBM-II emulator
+Comment[es]=Emulador de Commodore CBM-II
 Icon=xcbm2
 Exec=xcbm2
 Terminal=false

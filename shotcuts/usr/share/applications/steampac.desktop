@@ -6,5 +6,6 @@ Exec=/opt/linuxgames/steampac/steampac_1_0_1
 Path=/opt/linuxgames/steampac
 Name=Steampac
 Comment=A maze game
+Comment[es]=Un juego de laberintos
 Icon=steampac
 Categories=Game;

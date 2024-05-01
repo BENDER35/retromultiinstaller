@@ -5,4 +5,6 @@ Terminal=false
 Exec=/opt/linuxemus/virtualjaguar/virtualjaguar
 Path=/opt/linuxemus/virtualjaguar
 Name=Virtual Jaguar
+Comment=Atari Jaguar emulator
+Comment[es]=Emulador de Atari Jaguar
 Icon=/opt/linuxemus/virtualjaguar/res/vj-icon.png

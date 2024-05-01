@@ -2,8 +2,8 @@
 Type=Application
 Encoding=UTF-8
 Name=Commodore PET (VICE)
-GenericName=
-Comment=
+Comment=Commodore PET emulator
+Comment[es]=Emulador de Commodore PET
 Icon=xpet
 Exec=xpet
 Terminal=false

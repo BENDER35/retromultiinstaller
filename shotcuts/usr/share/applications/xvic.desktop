@@ -2,8 +2,8 @@
 Type=Application
 Encoding=UTF-8
 Name=Commodore VIC-20 (VICE)
-GenericName=
-Comment=
+Comment=Commodore VIC-20 emulator
+Comment[es]=Emulador de Commodore VIC-20
 Icon=xvic
 Exec=xvic
 Terminal=false

@@ -2,8 +2,8 @@
 Type=Application
 Encoding=UTF-8
 Name=Commodore Plus/4 (VICE)
-GenericName=
-Comment=
+Comment=Commodore Plus/4 emulator
+Comment[es]=Emulador de Commodore Plus/4
 Icon=xplus4
 Exec=xplus4
 Terminal=false

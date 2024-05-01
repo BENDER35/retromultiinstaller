@@ -2,8 +2,8 @@
 Type=Application
 Encoding=UTF-8
 Name=Commodore 64 (VICE DTV Emu)
-GenericName=
-Comment=
+Comment=Commodore 64 (VICE DTV) emulator
+Comment[es]=Emulador de Commodore 64 (VICE DTV)
 Icon=x64dtv
 Exec=x64dtv
 Terminal=false

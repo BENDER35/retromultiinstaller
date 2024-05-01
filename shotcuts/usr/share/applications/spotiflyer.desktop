@@ -2,7 +2,8 @@
 Type=Application
 Encoding=UTF-8
 Name=SpotiFlyer
-Comment=Descarga música
+Comment=Download audio
+Comment[es]=Descarga audio
 Icon=spotiflyer
 Exec=java -jar /opt/javautils/spotiflyer/spotiflyer.jar
 Path=/opt/javautils/spotiflyer

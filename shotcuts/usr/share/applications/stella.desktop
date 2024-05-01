@@ -1,6 +1,7 @@
 [Desktop Entry]
 Name=Stella
 Comment=A multi-platform Atari 2600 emulator
+Comment[es]=Emulador de Atari 2600 multiplataforma
 Exec=stella %f
 Icon=stella
 Terminal=false

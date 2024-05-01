@@ -1,8 +1,10 @@
 [Desktop Entry]
 Type=Application
 Encoding=UTF-8
-Name=La Abadía del Crimen Extensum
-Comment=La abadía del crimen remake
+Name=The Abbey of Crime
+Name[es]=La Abadía del Crimen Extensum
+Comment=The Abbey of Crime remake
+Comment[es]=Remake de La abadía del crimen
 Icon=abadiaext
 Exec=java -jar /opt/javagames/abadiaext/AbadiaExtensum.jar
 Path=/opt/javagames/abadiaext

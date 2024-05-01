@@ -2,6 +2,7 @@
 Name=LTris
 GenericName=Puzzle game
 Comment=A tetris clone with nice graphics
+Comment[es]=Clon de Tetris con bonitos gráficos
 Exec=ltris
 Icon=ltris
 StartupNotify=true

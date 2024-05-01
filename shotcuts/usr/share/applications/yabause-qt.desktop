@@ -2,7 +2,7 @@
 Type=Application
 Name=Yabause (Qt port)
 Comment=Sega Saturn emulator
+Comment[es]=Emulador de Sega Saturn
 TryExec=yabause
 Exec=yabause-qt
 Icon=yabause
-Categories=KDE;Qt;Game;

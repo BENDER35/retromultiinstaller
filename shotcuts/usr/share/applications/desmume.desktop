@@ -2,7 +2,8 @@
 Version=1.0
 Type=Application
 Name=DeSmuME (Gtk)
-Comment=Nintento DS emulator
+Comment=Nintendo DS emulator
+Comment[es]=Emulador de Nintendo DS
 TryExec=desmume
 Exec=desmume
 Icon=DeSmuME

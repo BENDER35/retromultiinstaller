@@ -2,8 +2,8 @@
 Type=Application
 Encoding=UTF-8
 Name=Commodore 128 (VICE)
-GenericName=
-Comment=
+Comment=Commodore 128 emulator
+Comment[es]=Emulador de Commodore 128
 Icon=x128
 Exec=x128
 Terminal=false
