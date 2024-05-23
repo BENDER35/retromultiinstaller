@@ -1,21 +1,24 @@
 #/bin/bash
 toolindex="retrovm"
-version="2.1.11"
-../commonscripts/instalator.sh wget
+version="2.1.12"
+../commonscripts/instalator.sh wget unzip
 if [ `uname -m` == "x86_64" ]; then
-    downloadurl="https://static.retrovm.org/release/$version/RetroVirtualMachine.$version.Linux.x64.deb"
+    downloadurl="https://static.retrovm.org/release/$version/RetroVirtualMachine.$version.Linux.x64.zip"
     ../commonscripts/createshortcuts.sh $toolindex
     echo "Instaling RVM for 64 bits..."
+elif [ `uname -m` == "aarch64" ]; then
+    downloadurl="https://static.retrovm.org/release/$version/RetroVirtualMachine.$version.Linux.arm64.zip"
+    ../commonscripts/createshortcuts.sh $toolindex
+    echo "Instaling experimental RVM for Raspberry Pi 4/400/5.."
 elif [ `uname -m` == "i686" ]; then
-    downloadurl="https://retrovirtualmachine.ams3.digitaloceanspaces.com/release/beta1/linux/x86/RetroVirtualMachine.2.0.beta-1.r7.linux.x86.deb"
+    downloadurl="https://retrovirtualmachine.ams3.digitaloceanspaces.com/release/beta1/linux/x86/RetroVirtualMachine.2.0.beta-1.r7.linux.x86.zip"
     ../commonscripts/createshortcuts.sh $toolindex
     echo "Instaling RVM for 32 bits.."
 else
     echo "ERROR: RVM doen't support this architecture by the moment."
     exit
 fi
-wget -c $downloadurl -O $toolindex.deb
-sudo dpkg -i $toolindex.deb
-sudo apt install -yf
-rm -f $toolindex.deb
-../commonscripts/createshortcuts.sh rvm
+wget -c $downloadurl -O $toolindex.zip
+sudo unzip $toolindex.zip -du /usr/local/bin/
+sudo chmod +x /usr/local/bin/RetroVirtualMachine
+../commonscripts/createshortcuts.sh $toolindex
