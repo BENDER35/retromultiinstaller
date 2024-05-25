@@ -1,5 +1,6 @@
 #/bin/bash
 toolindex="retrovm"
+toolbin="RetroVirtualMachine"
 version="2.1.12"
 ../commonscripts/instalator.sh wget unzip
 if [ `uname -m` == "x86_64" ]; then
@@ -19,6 +20,7 @@ else
     exit
 fi
 wget -c $downloadurl -O $toolindex.zip
-sudo unzip $toolindex.zip -du /usr/local/bin/
-sudo chmod +x /usr/local/bin/RetroVirtualMachine
+unzip $toolindex.zip
+sudo mv $toolbin /usr/local/bin/
+sudo chmod +x /usr/local/bin/$toolbin
 ../commonscripts/createshortcuts.sh $toolindex
