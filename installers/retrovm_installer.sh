@@ -1,7 +1,7 @@
 #/bin/bash
 toolindex="retrovm"
 toolbin="RetroVirtualMachine"
-version="2.1.13"
+version="2.1.14"
 ../commonscripts/instalator.sh wget unzip
 if [ `uname -m` == "x86_64" ]; then
     downloadurl="https://static.retrovm.org/release/$version/RetroVirtualMachine.$version.Linux.x64.zip"
@@ -19,7 +19,7 @@ else
     echo "ERROR: RVM doen't support this architecture by the moment."
     exit
 fi
-wget -c $downloadurl -O $toolindex.zip
+wget $downloadurl -O $toolindex.zip
 unzip $toolindex.zip
 sudo mv $toolbin /usr/local/bin/
 sudo chmod +x /usr/local/bin/$toolbin
