@@ -1,4 +1,5 @@
 BBCBasic BBC Basic Interpreter
+FreeBasic Basic compiler compatible with QB/QBasic
 QB64 Basic compiler compatible with QB4.5/QBasic
 ZXBasic ZX Spectrum Basic compiler
 P65Pas Pascal cross-compilet for 6502 CPU

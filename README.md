@@ -288,6 +288,7 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 
 ### Retro Languages
 - [BBC Basic](https://github.com/rtrussell/BBCSDL): Old BBC computer's Basic. ![From source](./resources/images/icons/source.png)
+- [FreeBasic](https://freebasic.net/): Basic compiler for new computers and systems. ![Pure binary](./resources/images/icons/binary.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [QB64](http://www.qb64.net/): Basic compiler for new computers and systems. ![From source](./resources/images/icons/source.png)
 - [ZX Basic](https://zxbasic.readthedocs.io): Compile Basic to ZX Spectrum TZX files. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [P65Pas](https://github.com/t-edson/P65Pas): Compile Pascal to Commodore 64 files. ![Pure binary](./resources/images/icons/binary.png) ![From source](./resources/images/icons/source.png)

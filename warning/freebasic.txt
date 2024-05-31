@@ -1,0 +1,5 @@
+****************************************
+**    FreeBasic compiler installed    **
+****************************************
+
+type 'man fbc' for more information.
