@@ -206,6 +206,7 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 - [Upscayl](https://www.upscayl.org): Free and Open Source AI Image Upscaler. ![AppImage binary](./resources/images/icons/appimage.png)
 - [VidCutter](https://github.com/ozmartian/vidcutter/blob/master/vidcutter) ![AppImage binary](./resources/images/icons/appimage.png)
 - [VideoLAN with MIDI support](https://wiki.videolan.org/Midi/): The great tool for video (watch, publish, broadcast, convert...). ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Ytfzf](https://github.com/pystardust/ytfzf): CLI video viewer & editor with YouTube support added. [Info en castellano](https://linux-os.net/ytfzf-navega-por-youtube-desde-el-terminal-y-visualiza-los-videos-con-mpv-o-descargalos-con-yt-dlp/). ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 
 

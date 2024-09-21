@@ -1,0 +1,8 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Terminal=true
+Exec=ytfzf -s
+Name=ytfzf
+Icon=ytfzf
+Categories=AudioVideo;Video;AudioVideoEditing;

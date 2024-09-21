@@ -5,4 +5,5 @@ SpotiFlyer Download music
 Upscayl AI Image Upscaler
 VidCutter Cut and join videos
 VLCMidi Videolan with MIDI support
+Ytfzf YouTube viewer & editor CLI
 Exit Return to Main Menu
