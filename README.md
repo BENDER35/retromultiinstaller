@@ -277,6 +277,7 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 - [mtfuji's tap2wav](https://github.com/mtfuji/tap2wav): Manage Sharp X1G tape images. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [NOCart](http://www.cpcwiki.eu/index.php/Nocart): Convert Amstrad DSK images to CPR cartridge images. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Ubercassette](http://www.retroreview.com/iang/UberCassette/): Several 8 bit systems tape converter. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [TAP2Clean](https://sourceforge.net/projects/tapclean/): TAPClean is a Commodore tape preservation / restoration tool. It will check, repair, and remaster Commodore 64 and VIC 20 TAP or DC2N DMP files (tape images). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [TZX Tools](https://github.com/shred/tzxtools): ZX Spectrum TZX tape files manager. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 ### Other retro tools
