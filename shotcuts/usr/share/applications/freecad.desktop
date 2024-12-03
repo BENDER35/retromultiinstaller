@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Terminal=false
+Exec=/opt/appimages/freecad.AppImage
+Path=/opt/appimages
+Name=FreeCAD
+Comment=3D parametric modeler
+Comment[es]=Modelador paramétrico 3D
+Icon=freecad
+Categories=Graphics;3DGraphics;Engineering;
