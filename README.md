@@ -171,7 +171,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [StopMotion for Tente 3D](https://www.dropbox.com/s/7iq2ucjaha622xd/stopmotion.html?dl=1): Make stopmotions with TENTE models. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [SVG2LDraw](https://c-mt.dk/software/svg2ldraw/): Convert SVG Images to LDraw Patterns. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
-[TENTE 3D](https://www.dropbox.com/s/0zyi8vgx5fdowzb/LDrawTente_Ultima.zip?dl=1) & [LEGO 3D](http://www.ldraw.org) supported.
+[TENTE 3D](https://www.dropbox.com/scl/fi/v01a6asba0qvhws8149eo/LDrawTente_Ultima.zip?rlkey=lahysod016goqphwwe7v4xhee&dl=1) & [LEGO 3D](http://www.ldraw.org) supported.
 You can add Exin Castillos support [in this web (on Spanish, requires login)](https://exincastillos.es/foro/viewtopic.php?f=87&t=8512).
 
 
