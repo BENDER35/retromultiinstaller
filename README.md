@@ -41,6 +41,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 
 
 ### ZX Spectrum
+- [BasinC](https://arda.kisafilm.org/blog/): ZX Spectrum emulator for developers. ![Runs with wine](./resources/images/icons/wine.png)
 - [FBZX](https://rastersoft.com/programas/fbzx.html): ZX Spectrum emulator. ![From package](./resources/images/icons/package.png)
 - [FUSE](http://fuse-emulator.sourceforge.net/): ZX Spectrum emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Kosarev ZX Spectrum Emulator (python)](https://github.com/kosarev/zx): ZX Spectrum emulator (focused on soviet machines). ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)

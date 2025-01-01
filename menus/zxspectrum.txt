@@ -1,3 +1,4 @@
+BasinC ZX Spectrum emulator for developers
 FBZX FBZX emulator
 FUSE FUSE emulator
 SpectEmu SpectEmu Emulator
