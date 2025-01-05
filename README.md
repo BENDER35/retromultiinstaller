@@ -84,7 +84,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [IBMulator](https://github.com/barotto/IBMulator): IBM PC emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [PCEM](https://pcem-emulator.co.uk): Several classic PCs emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Retropie](https://retropie.org.uk/): Retrocomputing emulator system. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Retro Virtual Machine (by Juan Carlos González Amestoy)](https://www.retrovirtualmachine.org/): Amstrad CPC & ZX Spectrum emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Retro Virtual Machine (by Juan Carlos González Amestoy)](https://www.retrovirtualmachine.org/): Amstrad CPC & ZX Spectrum emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian64.png)
 - [ZEsarUX (by Ceśar Hernández Bañó)](https://github.com/chernandezba/zesarux): 8bit computers emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 
@@ -110,7 +110,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 
 ### Remakes
 - [Abu Simbel Profanation DeLuxe](https://computeremuzone.com/ficha/598/): Abu Simbel profanation remake. ![Pure binary](./resources/images/icons/binary.png) ![From source](./resources/images/icons/source.png)
-- [Digger](http://digger.org): Digger remake. ![Pure binary](./resources/images/icons/binary.png) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Digger](http://digger.org): Digger remake. ![Pure binary](./resources/images/icons/binary.png) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian64.png)
 - [pcManiacs](http://www.sromero.org/wiki/spectrum/proyectos/pcmaziacs): Maniacs clone. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Rocks'n'Diamonds](https://www.artsoft.org/rocksndiamonds/): Boulder Dash clone. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [SMK clone](https://github.com/vmbatlle/super-mario-kart): Super Mario Kart clone. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
@@ -207,7 +207,7 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 - [Upscayl](https://www.upscayl.org): Free and Open Source AI Image Upscaler. ![AppImage binary](./resources/images/icons/appimage.png)
 - [VidCutter](https://github.com/ozmartian/vidcutter/blob/master/vidcutter) ![AppImage binary](./resources/images/icons/appimage.png)
 - [VideoLAN with MIDI support](https://wiki.videolan.org/Midi/): The great tool for video (watch, publish, broadcast, convert...). ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Ytfzf](https://github.com/pystardust/ytfzf): CLI video viewer & editor with YouTube support added. [Info en castellano](https://linux-os.net/ytfzf-navega-por-youtube-desde-el-terminal-y-visualiza-los-videos-con-mpv-o-descargalos-con-yt-dlp/). ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Ytfzf](https://github.com/pystardust/ytfzf): CLI video viewer & editor with YouTube support added. [Info en castellano](https://linux-os.net/ytfzf-navega-por-youtube-desde-el-terminal-y-visualiza-los-videos-con-mpv-o-descargalos-con-yt-dlp/). ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian64.png)
 
 
 
