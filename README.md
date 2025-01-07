@@ -269,6 +269,7 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 - [SQLYog Community](https://github.com/webyog/sqlyog-community/wiki/Downloads): Avanced SQL client. ![Runs with wine](./resources/images/icons/wine.png)
 - [Turbo Rascal Syntax Error](https://lemonspawn.com/turbo-rascal-syntax-error-expected-but-begin): Pascal for several 8 bits systems. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Z88DK - The Development Kit for Z80 Computers](https://github.com/z88dk/z88dk): Z-80 assembler. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [ZX-Editor](https://zx-editor.software.informer.com/): Text editor for ZX-Spectrum emulator files. ![Runs with wine](./resources/images/icons/wine.png)
 
 ### Retro media managers
 - [CasTools](https://github.com/lunderhage/c64tapedecode): MSX cas tape images converter. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
