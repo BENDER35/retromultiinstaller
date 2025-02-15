@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Abbaye des Morts (Godot)
+Comment=Abbaye des Morts GPL remake made with Godot Engine
+Comment[es]=Remake GPL de Abbaye des Morts hecho con Godot Engine
+Exec=abbaymorts -f
+Categories=Game;
+Icon=abbaymorts
