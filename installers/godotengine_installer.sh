@@ -1,15 +1,23 @@
 #/bin/bash
-../commonscripts/instalator.sh wget unzip
-../commonscripts/createshortcuts.sh godotengine
-source ../commonscripts/makeopenchangetodir.sh /opt/linuxutils/godotengine
+toolname="godotengine"
+pwddir=$(pwd)
+version="4.3"
 if [ `uname -m` == "x86_64" ]; then
-    wget -c https://downloads.tuxfamily.org/godotengine/3.2.3/Godot_v3.2.3-stable_x11.64.zip -O godot.zip
+    arch="x86_64"
 elif [ `uname -m` == "i686" ]; then
-    wget -c https://downloads.tuxfamily.org/godotengine/3.2.3/Godot_v3.2.3-stable_x11.32.zip -O godot.zip
+    arch="x86_32"
+elif [ $arch == "aarch64" ]; then
+    arch="arm64"
+elif [ $arch == "armv7l" ]; then
+    arch="arm32"
 else
-    echo "ERROR: Godot Engine does NOT support this architecture by the moment."
-    sudo rm -f /usr/share/applications/godotengine.desktop
+    exit ERRCODE "ERROR: Godot Engine does NOT support this architecture by the moment."
 fi
-unzip -xu godot.zip
-mv Godot* godotengine
-rm -f godot.zip
+$pwddir/../commonscripts/instalator.sh wget unzip
+$pwddir/../commonscripts/createshortcuts.sh $toolname
+source ../commonscripts/makeopenchangetodir.sh /opt/linuxutils/$toolname
+wget -c https://github.com/godotengine/godot-builds/releases/download/$version-stable/Godot_v$version-stable_linux.x86_64.zip -O $toolname.zip
+unzip -xu $toolname.zip
+mv Godot* $toolname
+chmod +x $toolname
+rm -f $toolname.zip

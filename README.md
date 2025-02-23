@@ -154,7 +154,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 
 
 ### Games development
-- [Godot Engine](https://godotengine.org/): Great engine to make your own games. ![Pure binary](./resources/images/icons/binary.png)
+- [Godot Engine](https://godotengine.org/): Great open source engine to make your own games. ![Pure binary](./resources/images/icons/binary.png)
 - [LÖVE](https://love2d.org/): Make your own 2D games. ![From package](./resources/images/icons/package.png)
 - [LUA](https://ubunlog.com/lua-lenguaje-scripting-ubuntu/): Make your own 2D games. ![From package](./resources/images/icons/package.png)
 

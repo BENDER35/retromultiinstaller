@@ -1,17 +1,24 @@
 #/bin/bash
-../commonscripts/instalator.sh wget unzip
-../commonscripts/createshortcuts.sh godotenginemono
-source ../commonscripts/makeopenchangetodir.sh /opt/linuxutils
+toolnameshot="godotengine"
+toolname="godotenginemono"
+pwddir=$(pwd)
+version="4.3"
 if [ `uname -m` == "x86_64" ]; then
-    wget -c https://downloads.tuxfamily.org/godotengine/3.2.3/mono/Godot_v3.2.3-stable_mono_x11_64.zip -O godot.zip
+    arch="x86_64"
 elif [ `uname -m` == "i686" ]; then
-    wget -c https://downloads.tuxfamily.org/godotengine/3.2.3/mono/Godot_v3.2.3-stable_mono_x11_32.zip -O godot.zip
+    arch="x86_32"
+elif [ $arch == "aarch64" ]; then
+    arch="arm64"
+elif [ $arch == "armv7l" ]; then
+    arch="arm32"
 else
-    echo "ERROR: Godot Engine does NOT support this architecture by the moment."
-    sudo rm -f /usr/share/applications/godotenginemono.desktop
+    exit ERRCODE "ERROR: Godot Engine Mono does NOT support this architecture by the moment."
 fi
-unzip -xu godot.zip
-mv Godot* godotenginemono
-cd godotenginemono
-mv Godot_* godotenginemono
-rm -f ../godot.zip
+$pwddir/../commonscripts/instalator.sh wget unzip
+$pwddir/../commonscripts/createshortcuts.sh $toolname
+source ../commonscripts/makeopenchangetodir.sh /opt/linuxutils/$toolname
+wget -c https://github.com/godotengine/godot-builds/releases/download/$version-stable/Godot_v$version-stable_mono_linux.x86_64.zip -O $toolnameshort.zip
+unzip -xu $toolname.zip
+mv Godot* $toolname
+chmod +x $toolname
+rm -f $toolname.zip
