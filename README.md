@@ -149,6 +149,10 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [The Legend of Zelda: Mystery of Solarus DX](https://www.solarus-games.org/en/games/the-legend-of-zelda-mystery-of-solarus-dx): Zelda games engine, includes one opensource game. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 
+### Network games
+- [PuyoVS client](https://github.com/puyonexus/puyovs): PuyoVS network client. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+
+
 ### Games development
 - [Godot Engine](https://godotengine.org/): Great engine to make your own games. ![Pure binary](./resources/images/icons/binary.png)
 - [LÖVE](https://love2d.org/): Make your own 2D games. ![From package](./resources/images/icons/package.png)
