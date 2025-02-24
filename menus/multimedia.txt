@@ -1,4 +1,5 @@
 Audacium Audacity fork without telemetry
+FreeTube Great YouTube viewer
 K3B K3B DVD/CD burner
 LosslessCut Cut and join videos
 SpotiFlyer Download music
