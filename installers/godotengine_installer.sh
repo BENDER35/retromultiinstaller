@@ -6,12 +6,13 @@ if [ `uname -m` == "x86_64" ]; then
     arch="x86_64"
 elif [ `uname -m` == "i686" ]; then
     arch="x86_32"
-elif [ $arch == "aarch64" ]; then
+elif [ `uname -m` == "aarch64" ]; then
     arch="arm64"
-elif [ $arch == "armv7l" ]; then
+elif [ `uname -m` == "armv7l" ]; then
     arch="arm32"
 else
-    exit ERRCODE "ERROR: Godot Engine does NOT support this architecture by the moment."
+    echo "ERROR: Godot Engine does NOT support this architecture by the moment."
+    exit 1
 fi
 $pwddir/../commonscripts/instalator.sh wget unzip
 $pwddir/../commonscripts/createshortcuts.sh $toolname
