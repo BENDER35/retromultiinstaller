@@ -18,7 +18,7 @@ fi
 $pwddir/../commonscripts/instalator.sh wget unzip
 $pwddir/../commonscripts/createshortcuts.sh $toolname
 source ../commonscripts/makeopenchangetodir.sh /opt/linuxutils/$toolname
-wget -c https://github.com/godotengine/godot-builds/releases/download/$version-stable/Godot_v$version-stable_mono_linux.x86_64.zip -O $toolnameshort.zip
+wget -c https://github.com/godotengine/godot-builds/releases/download/$version-stable/Godot_v$version-stable_mono_linux.${arch}.zip -O $toolnameshort.zip
 unzip -xu $toolname.zip
 mv Godot* $toolname
 chmod +x $toolname
