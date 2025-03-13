@@ -1,7 +1,7 @@
 #/bin/bash
 toolname="godotengine"
 pwddir=$(pwd)
-version="4.3"
+version="4.4"
 if [ `uname -m` == "x86_64" ]; then
     arch="x86_64"
 elif [ `uname -m` == "i686" ]; then
