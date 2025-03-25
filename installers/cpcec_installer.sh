@@ -10,11 +10,11 @@ source ../commonscripts/makeopenchangetodir.sh /opt/linuxemus
 $pwddir/../commonscripts/gitinstaller.sh https://github.com/cpcitor/cpcec
 cd cpcec
 for original in *; do mv $original `echo $original | tr '[:upper:]' '[:lower:]'`; done
-emulators=(cpcec zxsec xrf csfec msxec runec)
+emulators=(cpcec zxsec xrf csfec msxec runec xrfec)
 for i in "${emulators[@]}"
 do
     echo "** Compiling $i, please wait... **"
-    gcc -fsigned-char -DDEBUG -DSDL2 -O2 -xc $i.c -lSDL2 -o$i
+    gcc -DDEBUG -DSDL2 -O2 -xc $i.c -lSDL2 -o$i
     chmod +x $i
 done
 #chmod +x !(*.*)
