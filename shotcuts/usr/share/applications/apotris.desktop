@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Apotris
+Comment=Advanced tetris
+Comment[es]=Tetris avanzado
+Path=/opt/linuxgames/apotris/
+Exec=/opt/linuxgames/apotris/Apotris
+Categories=Game;
+Icon=apotris
