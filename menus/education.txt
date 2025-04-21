@@ -2,7 +2,6 @@ Celestia To travel between stars
 DrawIO 3D flow diagrams software
 FreePlane Conceptual map
 GanttProject Gantt diagrams & project scheduling
-Haroopad Markdown editor
 Lumi H5P editor
 OpenBoard Interactive whiteboard
 OpenRocket Design simulate fly rockets

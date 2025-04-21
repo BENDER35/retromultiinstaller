@@ -1,4 +1,5 @@
 DesktopCal Calendar generator
+DrawIO Diagrams editor
 GhostXPS Convert OXPS files to PDF
 PDFMixTool Spit/merge/rotate/mix PDF files
 PencilProject Make Mockups

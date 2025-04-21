@@ -1,6 +1,8 @@
 Eclipse Eclipse IDE
+Haroopad Markdown editor (.md files)
 Lazarus FreePascal with Lazarus IDE
 NetBeans Apache NetBeans IDE
 RustC Rust language
+SQLYog Advanced SQL client
 Thonny Python editor and IDE
 Exit Return to Main Menu

@@ -47,10 +47,10 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [Kosarev ZX Spectrum Emulator (python)](https://github.com/kosarev/zx): ZX Spectrum emulator (focused on soviet machines). ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [SpectEmu](https://github.com/radekp/spectemu): ZX Spectrum emulator for GNU/Linux & other unixes. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [ZXPoly](https://github.com/raydac/zxpoly): Rare ZX Spectrum emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-
+- [ZXpython ZX](https://github.com/Q-Master/PyZX): ZX Spectrum emulator made with python. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 ### Other 8-bits computers
-- [Regnecentralen RC700 Emulator](http://www.jbox.dk/rc702/emulator.shtm): RC700  emulator ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Regnecentralen RC700 Emulator](http://www.jbox.dk/rc702/emulator.shtm): RC700  emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [sQLux](https://github.com/SinclairQL/sQLux). QL emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [sz81](http://sz81.sourceforge.net). ZX 81 Emulador. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [XRoar](https://www.6809.org.uk/xroar/): Tandy CoCo & Dragon computers emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
@@ -99,8 +99,8 @@ You can see the menus on English or Spanish depending of your locale configurati
 ## Games
 ### Power games (you must play)
 - [Game Play Football](https://github.com/vi3itor/GameplayFootball.git): Advanced soccer game. ![From source](./resources/images/icons/source.png)
-- [Maldita Castilla](https://portablelinuxgames.org/game/maldita-castilla). Ghost'n'goblings similar game. [Appimage package binary](./resources/images/icons/appimage.png)
-- [MIndustry](https://mindustrygame.github.io/). Industry simulator. ![Java 14 binary](./resources/images/icons/java.png) ![Raspian compatible](./resources/images/icons/raspbian.png): A sandbox tower defense game.
+- [Maldita Castilla](https://portablelinuxgames.org/game/maldita-castilla): Ghost'n'goblings similar game. ![AppImage binary](./resources/images/icons/appimage.png)
+- [MIndustry](https://mindustrygame.github.io/): Industry simulator. A sandbox tower defense game. ![Java 14 binary](./resources/images/icons/java.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Minetest](https://www.minetest.net/) with [Mineclone 2](https://malagaoriginal.blogspot.com/2019/03/minetest-con-mineclone-2-en-gnulinux-y.html) included: Open source Minecraft clone. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [RVGL Re-Volt](https://rvgl.re-volt.io/): Re-volt engine. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Step Mania](https://www.stepmania.com/): Dance game. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
@@ -111,7 +111,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 ### Remakes
 - [Abbaye des morts](https://git.disroot.org/nevat/abbayedesmorts-godot/releases): GPL remake made with Godot. ![Pure binary](./resources/images/icons/binary.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Abu Simbel Profanation DeLuxe](https://computeremuzone.com/ficha/598/): Abu Simbel profanation remake. ![Pure binary](./resources/images/icons/binary.png) ![From source](./resources/images/icons/source.png)
-- [Apotris] (https://akouzoukos.com/apotris): Advanced Tetris remake. ![Pure binary](./resources/images/icons/binary.png) ![Raspian 64 compatible](./resources/images/icons/raspbian64.png)
+- [Apotris](https://akouzoukos.com/apotris): Advanced Tetris remake. ![Pure binary](./resources/images/icons/binary.png) ![Raspian 64 compatible](./resources/images/icons/raspbian64.png)
 - [Digger](http://digger.org): Digger remake. ![Pure binary](./resources/images/icons/binary.png) ![From source](./resources/images/icons/source.png) ![Raspian 64 compatible](./resources/images/icons/raspbian64.png)
 - [pcManiacs](http://www.sromero.org/wiki/spectrum/proyectos/pcmaziacs): Maniacs clone. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Rocks'n'Diamonds](https://www.artsoft.org/rocksndiamonds/): Boulder Dash clone. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
@@ -173,10 +173,10 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [LeoCad](https://github.com/leozide/leocad): LDraw editor (native). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [PovRay Wizard](https://www.dropbox.com/s/bffd8t1mcwxosqu/pov.html?dl=1): Ray-tracing software. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Proa text generator](https://www.dropbox.com/s/rgtxppi4wh6ivcq/proa.html?dl=1): Make bow text for TENTE boats as LDraw pieces.  ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Tube generator](http://tente.webcindario.com/tubo.html): Make TENTE cable pieces as LDraw pieces. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [STL2Dat CP](https://github.com/ondratu/stl2dat-cp): stl2dat cross platform converter. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [StopMotion for Tente 3D](https://www.dropbox.com/s/7iq2ucjaha622xd/stopmotion.html?dl=1): Make stopmotions with TENTE models. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [SVG2LDraw](https://c-mt.dk/software/svg2ldraw/): Convert SVG Images to LDraw Patterns. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Tube generator](http://tente.webcindario.com/tubo.html): Make TENTE cable pieces as LDraw pieces. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 [TENTE 3D](https://www.dropbox.com/scl/fi/v01a6asba0qvhws8149eo/LDrawTente_Ultima.zip?rlkey=lahysod016goqphwwe7v4xhee&dl=1) & [LEGO 3D](http://www.ldraw.org) supported.
 You can add Exin Castillos support [in this web (on Spanish, requires login)](https://exincastillos.es/foro/viewtopic.php?f=87&t=8512).
@@ -192,6 +192,7 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 
 ## Educational software
 - [Celestia](https://celestia.es/): Virtual planetary. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [DrawIO 3D](https://github.com/jgraph/drawio-desktop): Flow diagrams software. ![From source](./resources/images/icons/source.png)
 - [Free Plane](https://sourceforge.net/projects/freeplane/): Application for Mind Mapping, Knowledge and Project Management. ![Pure java](./resources/images/icons/java.png)
 - [Gantt Project](https://descargarganttproject.org/linux/): Gantt diagrams. ![From package](./resources/images/icons/package.png)
 - [Linux StopMotion](http://linuxstopmotion.org): Stop motion generator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
@@ -219,22 +220,25 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 
 
 ## Office automation
-- [Haroopad](http://pad.haroopress.com/user.html): Markdown editor. ![From package](./resources/images/icons/package.png)
+- [DesktopCal Calendar generator](https://github.com/hvianna): DesktopCal Calendar generator for Firefox. ![From source](./resources/images/icons/source.png)
+- [Draw.io](https://app.diagrams.net/): Diagrams editor. ![Pure binary](./resources/images/icons/binary.png)
+- [GhostXPS](https://github.com/ArtifexSoftware/ghostpdl-downloads/releases): Convert OXPS files to PDF. ![Pure binary](./resources/images/icons/binary.png)
 - [PDFMixTool](https://gitlab.com/scarpetta/pdfmixtool): An application to split, merge, rotate and mix PDF files. ![From source](./resources/images/icons/source.png)
 - [Pencil project](https://pencil.evolus.vn/Downloads.html): Make mockups. ![From package](./resources/images/icons/package.png)
 
 
 ## Development (general propouse)
-- [Eclipse](https://www.eclipse.org/) ![Pure java](./resources/images/icons/java.png)
-- [Free Pascal](https://www.freepascal.org/) with [Lazarus IDE](https://www.lazarus-ide.org/) ![From package](./resources/images/icons/package.png)
-- [NetBeans](https://netbeans.apache.org/) ![Pure java](./resources/images/icons/java.png)
-- [Rust language](https://www.rust-lang.org): language similar to C++ created by Mozilla Foundation ![From package](./resources/images/icons/package.png)
+- [Eclipse](https://www.eclipse.org/): Development tool. ![Pure java](./resources/images/icons/java.png)
+- [Free Pascal](https://www.freepascal.org/) with [Lazarus IDE](https://www.lazarus-ide.org/): Pascal language. ![From package](./resources/images/icons/package.png)
+- [Haroopad](http://pad.haroopress.com/user.html): Markdown editor. ![From package](./resources/images/icons/package.png)
+- [NetBeans](https://netbeans.apache.org/): Development tool. ![Pure java](./resources/images/icons/java.png)
+- [Rust language](https://www.rust-lang.org): Language similar to C++ created by Mozilla Foundation. ![From package](./resources/images/icons/package.png)
+- [SQLYog Community](https://github.com/webyog/sqlyog-community/wiki/Downloads): Advanced SQL client. ![Runs with wine](./resources/images/icons/wine.png)
 - [Thonny python IDE for beginners](https://thonny.org/): Python editor IDE. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 
 ## Tools for general propouse
-- [Depot MultiSystem](http://liveusb.info/): Make boot USB devices with several systems. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png): Live USB Multiboot.
-- [Draw.io](https://app.diagrams.net/): Diagrams editor. ![Pure binary](./resources/images/icons/binary.png)
+- [Depot MultiSystem](http://liveusb.info/): Make boot USB devices with several systems. Live USB Multiboot. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Eggs](https://sourceforge-net.translate.goog/projects/penguins-eggs): Make your own distro. ![From package](./resources/images/icons/package.png)
 - [Ghost XPS](https://www.ghostscript.com/download/gxpsdnld.html): XPS generator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Sunflower](https://sunflower-fm.org): Double panel file explorer. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
@@ -267,13 +271,12 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 
 
 ## Tools for retro
-### Programming
+### Development
 - [CROSS-LIB](https://github.com/Fabrizio-Caruso/CROSS-LIB): retro-hardware abstraction layer for 8 bit coding "universal". ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [CPCTelera (by L.Ronaldo)](https://github.com/lronaldo/cpctelera): Suite for Amstrad CPC programming. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [CPCTools (by Ralferoo)](https://github.com/ralferoo/cpctools) Tools for manage some Amstrad CPC files. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Pasmo Z80 Cross Assembler](http://pasmo.speccy.org/): Z-80 assembler. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [SDCC - Small Device C Compiler](http://sdcc.sourceforge.net/): C compiler. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [SQLYog Community](https://github.com/webyog/sqlyog-community/wiki/Downloads): Avanced SQL client. ![Runs with wine](./resources/images/icons/wine.png)
 - [Turbo Rascal Syntax Error](https://lemonspawn.com/turbo-rascal-syntax-error-expected-but-begin): Pascal for several 8 bits systems. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Z88DK - The Development Kit for Z80 Computers](https://github.com/z88dk/z88dk): Z-80 assembler. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [ZX-Editor](https://zx-editor.software.informer.com/): Text editor for ZX-Spectrum emulator files. ![Runs with wine](./resources/images/icons/wine.png)
@@ -292,6 +295,8 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 ### Other retro tools
 - [ConvImgCPC](https://cpcrulez.fr/emulateurs_UTIL-GRA-convimgcpc.htm): Converts images from PC to Amstrad CPC. ![Runs with wine](./resources/images/icons/wine.png)
 - [CPCTools (by Ralferoo)](https://github.com/ralferoo/cpctools): Tools for manage Amstrad CPC files. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [easiamsword2html](https://gitlab.com/cpcbegin/easiamsword2html): CPC's easi-amsword to HMTL converter. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [gimp-cbmplugs](https://packages.debian.org/sid/gimp-cbmplugs): Commodore addons for GIMP. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Martine](https://github.com/jeromelesaux/martine). Converts JPG/PNG files in Amstrad CPC files (compatible with OCP art studio and Impdraw V2). ![Pure binary](./resources/images/icons/binary.png) ![Source avalaible](./resources/images/icons/source.png)
 - [Pixel Polizei 2020](https://csdb.dk/release/?id=198001): Graphic editor for export to retrocomputers. ![Pure java](./resources/images/icons/java.png)
 - [SplitPather](https://malagaoriginal.blogspot.com/search?updated-max=2021-01-28): Copy files with an extension to a new path with a new structure for easy navigation in gotek, tapuino, etc... ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
@@ -300,11 +305,12 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 ### Retro Languages
 - [BBC Basic](https://github.com/rtrussell/BBCSDL): Old BBC computer's Basic. ![From source](./resources/images/icons/source.png)
 - [FreeBasic](https://freebasic.net/): Basic compiler for new computers and systems. ![Pure binary](./resources/images/icons/binary.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [QB64](http://www.qb64.net/): Basic compiler for new computers and systems. ![From source](./resources/images/icons/source.png)
-- [ZX Basic](https://zxbasic.readthedocs.io): Compile Basic to ZX Spectrum TZX files. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [P65Pas](https://github.com/t-edson/P65Pas): Compile Pascal to Commodore 64 files. ![Pure binary](./resources/images/icons/binary.png) ![From source](./resources/images/icons/source.png)
+- [JSLogo](https://www.calormen.com/jslogo/): JS Logo Interpeter. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [KTurtle Logo](https://edu.kde.org/kturtle/): Logo interpreter. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [P65Pas](https://github.com/t-edson/P65Pas): Compile Pascal to Commodore 64 files. ![Pure binary](./resources/images/icons/binary.png) ![From source](./resources/images/icons/source.png)
+- [QB64](http://www.qb64.net/): Basic compiler for new computers and systems. ![From source](./resources/images/icons/source.png)
 - [UCB Berkeley Logo](https://people.eecs.berkeley.edu/~bh/logo.html): Logo interpreter. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [ZX Basic](https://zxbasic.readthedocs.io): Compile Basic to ZX Spectrum TZX files. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 
 #### Legend

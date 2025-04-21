@@ -1,9 +1,9 @@
 BBCBasic BBC Basic Interpreter
 FreeBasic Basic compiler compatible with QB/QBasic
-QB64 Basic compiler compatible with QB4.5/QBasic
-ZXBasic ZX Spectrum Basic compiler
-P65Pas Pascal cross-compilet for 6502 CPU
-UCBLogo Berkeley Logo freeware interpreter
-KTurtle KDE Logo interpreter
 JSLogo JS Logo Interpeter
+KTurtle KDE Logo interpreter
+P65Pas Pascal cross-compilet for 6502 CPU
+QB64 Basic compiler compatible with QB4.5/QBasic
+UCBLogo Berkeley Logo freeware interpreter
+ZXBasic ZX Spectrum Basic compiler
 Exit Return to RetroTools Menu

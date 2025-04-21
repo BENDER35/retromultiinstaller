@@ -1,4 +1,3 @@
-Beeper Activate internal speaker beep
 DepotMulti Multi boot in one pendrive
 Eggs Make your own system
 MultiBootUSB Install several OS in a pendrive
