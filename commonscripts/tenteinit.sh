@@ -26,7 +26,7 @@ done
 #modelos
 if [ ! -d "$LDRAWHOME/models" ]; then
     echo ">>> Installing example 3D models"
-    ../commonscripts/gitinstaller.sh https://github.com/cpcbegin/tentemodels $LDRAWHOME/models
+    ../commonscripts/gitinstaller.sh https://gitlab.com/cpcbegin/tentemodels $LDRAWHOME/models
 fi
 #TENTE
 if [ ! -d "$LDRAWHOME/tente/parts" ]; then
@@ -37,6 +37,9 @@ if [ ! -d "$LDRAWHOME/tente/parts" ]; then
     echo "Renombramos LDCONFIG.LDR por LDConfig.ldr (compatibilidad con software nativo GNU/Linux)"
     mv $LDRAWHOME/tente/LDCONFIG.LDR $LDRAWHOME/tente/LDConfig.ldr
 fi
+#Exin Castillos
+echo ">>> Installing Exin Castillos 3D pieces"
+../commonscripts/gitinstaller.sh https://gitlab.com/cpcbegin/ldraw_exincastillos $LDRAWHOME/exincastillos
 #LEGO
 if [ ! -d "$LDRAWHOME/lego" ]; then
     echo ">>> Installing LEGO 3D pieces"
