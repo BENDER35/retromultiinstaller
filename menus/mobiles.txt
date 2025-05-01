@@ -1,0 +1,2 @@
+scrcpy Screencopy: plug an Android mobile
+Exit Return to Main Menu

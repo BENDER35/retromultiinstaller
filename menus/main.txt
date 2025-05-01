@@ -5,6 +5,7 @@ Tente3D Software for Tente 3D
 Education Educational Software
 Develop Development Software
 Office Tools for the office
+Mobiles Tools to plug with mobiles
 Multimedia Tools for audio, video, CD/DVD
 Network Tools based on network/internet
 Render Rendering software

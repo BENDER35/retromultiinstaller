@@ -1,0 +1,12 @@
+This application mirrors Android devices (video and audio) connected via USB or TCP/IP and allows control using the computer's keyboard and mouse.
+It does not require root access or an app installed on the device.
+
+Make sure you enabled USB debugging on your device(s):
+1. Go to "Settings" on your phone.
+2. Tap "My Device".
+3. Find "All Specifications".
+4. Tap in your Android version 7-10 times until you'll see "You are now a developer!".
+5. Go back to main settings page and find "Additional Settings".
+6. Clic "Developer Options".
+7. Turn on "USB Debugging".
+8. Tap "OK."
