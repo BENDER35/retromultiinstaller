@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Pacman C
+Comment=Pacman remake
+Comment[es]=Remake Pacman
+Path=/opt/linuxgames/pacmanc/
+Exec=/opt/linuxgames/pacmanc/pacman
+Categories=Game;
+Icon=pacmanc
