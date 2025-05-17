@@ -9,5 +9,6 @@ Opera Web Browser
 TeamViewer Remote Viewer
 Telegram Telegram Desktop
 Thunderbird Mail client
+Vivaldi Web Browser
 ytdlp Multimedia downloader
 Exit Return to Main Menu

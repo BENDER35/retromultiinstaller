@@ -264,6 +264,7 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 - [Team Viewer](https://www.teamviewer.com): Remote desktop. ![Pure binary](./resources/images/icons/binary.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Telegram Desktop](https://desktop.telegram.org/). Tool to see your Telegram in your PC. ![Pure binary](./resources/images/icons/binary.png)
 - [Thunderbird](https://www.thunderbird.net). E-mail client. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Vivaldi brower](https://www.vivaldi.com): Vivaldi web browser. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp). Download multimedia from several sources. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 
