@@ -1,0 +1,9 @@
+*****************************************
+** GParted installed with full support **
+*****************************************
+
+Added full support to these formats:
+- EX-FAT.
+- FAT.
+- NTFS.
+- DOS utils.

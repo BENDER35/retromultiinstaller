@@ -1,9 +1,9 @@
 compress compress/uncompress software
 dvd DVD support
-exfat Exfat format support
-synaptic Synaptic+gdebi installer
+GParted GParted with several formats support
 fonts Install special fonts
 multiinstall Install several software
+synaptic Synaptic+gdebi installer
 updateos Update system
 updateown Update this script
 readme List of installed software
