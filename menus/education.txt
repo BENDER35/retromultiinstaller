@@ -9,5 +9,6 @@ OpenToonZ 2D animation software
 Scratch3 Install latest Scratch
 SimulIDE Electronics circuits simulator
 StopMotion Linux Stop Motion util
+Typing Software for typing skills
 Wings3D Advanced Subdivision Modeler
 Exit Return to Main Menu
