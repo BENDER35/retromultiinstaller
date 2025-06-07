@@ -239,6 +239,7 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 - [Rust language](https://www.rust-lang.org): Language similar to C++ created by Mozilla Foundation. ![From package](./resources/images/icons/package.png)
 - [SQLYog Community](https://github.com/webyog/sqlyog-community/wiki/Downloads): Advanced SQL client. ![Runs with wine](./resources/images/icons/wine.png)
 - [Thonny python IDE for beginners](https://thonny.org/): Python editor IDE. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [VSCodium](https://github.com/VSCodium/vscodium): Visual Studio Code fork without telemetry. ![From package](./resources/images/icons/package.png)
 
 
 ## Tools for general propouse
