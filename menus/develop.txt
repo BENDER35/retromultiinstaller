@@ -5,5 +5,6 @@ NetBeans Apache NetBeans IDE
 RustC Rust language
 SQLYog Advanced SQL client
 Thonny Python editor and IDE
+VSCode Visual Studio Code
 VSCodium VSC fork without telemetry
 Exit Return to Main Menu
