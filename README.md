@@ -133,6 +133,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 
 
 ### Simplest games
+- [Licar](https://drummyfish.itch.io/licar): Licar, free and selfless KISS racing game. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Ltris](https://lgames.sourceforge.io/index.php?project=LTris): Tetris clone. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [LPairs 2](http://lgames.sourceforge.net/LPairs/): Paired images game. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 

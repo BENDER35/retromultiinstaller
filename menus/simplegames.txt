@@ -1,3 +1,4 @@
+Licar KISS racing game
 LTris Tetris clone
 LPairs Pairs game (with TENTE cards)
 Exit Return to Games Menu

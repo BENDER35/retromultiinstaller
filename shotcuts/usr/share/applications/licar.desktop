@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Encoding=UTF-8
+Name=Licar
+Comment=CCO racing game
+Comment[es]=Juego de carreras de domino público
+Icon=licar
+Exec=/opt/linuxgames/licar/licar
+Path=/opt/linuxgames/licar
+Terminal=false
+Categories=Game;
