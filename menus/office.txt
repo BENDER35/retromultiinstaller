@@ -1,6 +1,6 @@
-DesktopCal Calendar generator
-DrawIO Diagrams editor
-GhostXPS Convert OXPS files to PDF
-PDFMixTool Spit/merge/rotate/mix PDF files
-PencilProject Make Mockups
-Exit Return to Main Menu
+all DesktopCal Calendar generator
+x86|x86_64 DrawIO Diagrams editor
+all GhostXPS Convert OXPS files to PDF
+all PDFMixTool Spit/merge/rotate/mix PDF files
+x86|x86_64 PencilProject Make Mockups
+all Exit Return to Main Menu

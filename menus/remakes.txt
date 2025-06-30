@@ -1,16 +1,16 @@
-AbbayMorts Abbaye des morts (GPL Godot version)
-AbuSimbel Abu Simbel Profanation DeLuxe Remake
-Apotris Advanced Tetris Remake
-Digger Digger remake
-PacmanC Pacman remake
-pcMaziacs Remake PC from ZX Spectrum version
-RocksNDiamonds Boulder Dash clone
-SMKClone Super Mario Kart clone
-SMBX Super Mario Bros clone
-HoH Head Over Hells remake
-HoracioES Horacio Esquiador
-Hurrican Turrican clone
-Tanks Tanks classic remake
-Temptations Remake PC from MSX version
-Vorton A Highway Encounter Remake
-Exit Return to Games Menu
+all AbbayMorts Abbaye des morts (GPL Godot version)
+x86|x86_64 AbuSimbel Abu Simbel Profanation DeLuxe Remake
+all Apotris Advanced Tetris Remake
+all Digger Digger remake
+all PacmanC Pacman remake
+all pcMaziacs Remake PC from ZX Spectrum version
+all RocksNDiamonds Boulder Dash clone
+all SMKClone Super Mario Kart clone
+all SMBX Super Mario Bros clone
+all HoH Head Over Hells remake
+all HoracioES Horacio Esquiador
+all Hurrican Turrican clone
+all Tanks Tanks classic remake
+all Temptations Remake PC from MSX version
+all Vorton A Highway Encounter Remake
+all Exit Return to Games Menu

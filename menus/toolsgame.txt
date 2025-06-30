@@ -1,2 +1,2 @@
-AntiMicroX Virtual gamepad mapped to keyboard
-Exit Return to Games Menu
+all AntiMicroX Virtual gamepad mapped to keyboard
+all Exit Return to Games Menu

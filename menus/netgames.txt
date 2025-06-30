@@ -1,2 +1,2 @@
-PuyoPuyoVS Puyo Puyo remake client
-Exit Return to Games Menu
+all PuyoPuyoVS Puyo Puyo remake client
+all Exit Return to Games Menu

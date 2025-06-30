@@ -1,2 +1,2 @@
-Hatari Atari ST emulator
-Exit Return to Emulators Menu
+all Hatari Atari ST emulator
+all Exit Return to Emulators Menu

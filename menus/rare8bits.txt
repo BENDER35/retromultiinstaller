@@ -1,5 +1,5 @@
-RC700 Regnecentralen RC700 Emulator
-sQLux Sinclair QL Emulator
-sz81 ZX80 & Z81 Sinclair
-XRoar Dragon & Tandy CoCo
-Exit Return to Emulators Menu
+all RC700 Regnecentralen RC700 Emulator
+all sQLux Sinclair QL Emulator
+all sz81 ZX80 & Z81 Sinclair
+all XRoar Dragon & Tandy CoCo
+all Exit Return to Emulators Menu

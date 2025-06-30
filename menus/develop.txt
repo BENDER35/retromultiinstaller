@@ -1,10 +1,10 @@
-Eclipse Eclipse IDE
-Haroopad Markdown editor (.md files)
-Lazarus FreePascal with Lazarus IDE
-NetBeans Apache NetBeans IDE
-RustC Rust language
-SQLYog Advanced SQL client
-Thonny Python editor and IDE
-VSCode Visual Studio Code
-VSCodium VSC fork without telemetry
-Exit Return to Main Menu
+x86|x86_64 Eclipse Eclipse IDE
+all Haroopad Markdown editor (.md files)
+x86|x86_64 Lazarus FreePascal with Lazarus IDE
+x86|x86_64 NetBeans Apache NetBeans IDE
+all RustC Rust language
+x86|x86_64 SQLYog Advanced SQL client
+all Thonny Python editor and IDE
+all VSCode Visual Studio Code
+all VSCodium VSC fork without telemetry
+all Exit Return to Main Menu

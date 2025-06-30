@@ -1,7 +1,7 @@
-BasinC ZX Spectrum emulator for developers
-FBZX FBZX emulator
-FUSE FUSE emulator
-SpectEmu SpectEmu Emulator
-ZXPoly Rare ZX Spectrum Emulator
-ZXpython ZX (made with python)
-Exit Return to Emulators Menu
+x86|x86_64 BasinC ZX Spectrum emulator for developers
+all FBZX FBZX emulator
+all FUSE FUSE emulator
+all SpectEmu SpectEmu Emulator
+all ZXPoly Rare ZX Spectrum Emulator
+all ZXpython ZX (made with python)
+all Exit Return to Emulators Menu

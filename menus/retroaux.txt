@@ -1,9 +1,9 @@
-ConvImgCPC PC image converter to CPC
-CPCTools Amstrad CPC programming tools
-EAmswordConv CPC's easi-amsword to HMTL converter
-GimpCBM Commodore addons for GIMP
-Martine Native PC image converter to CPC
-PixelPol Pixel Polizei 2020
-SplitPather Path structure fixed to retro gadgets
-UniPixelViewer Converts images between CPC & PC
-Exit Return to RetroTools Menu
+x86|x86_64 ConvImgCPC PC image converter to CPC
+all CPCTools Amstrad CPC programming tools
+all EAmswordConv CPC's easi-amsword to HMTL converter
+all GimpCBM Commodore addons for GIMP
+x86|x86_64 Martine Native PC image converter to CPC
+all PixelPol Pixel Polizei 2020
+all SplitPather Path structure fixed to retro gadgets
+all UniPixelViewer Converts images between CPC & PC
+all Exit Return to RetroTools Menu

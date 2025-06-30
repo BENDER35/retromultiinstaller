@@ -1,11 +1,11 @@
-Audacium Audacity fork without telemetry
-Beeper Activate internal speaker beep
-FreeTube Great YouTube viewer
-K3B K3B DVD/CD burner
-LosslessCut Cut and join videos
-SpotiFlyer Download music
-Upscayl AI Image Upscaler
-VidCutter Cut and join videos
-VLCMidi Videolan with MIDI support
-Ytfzf YouTube viewer & editor CLI
-Exit Return to Main Menu
+all Audacium Audacity fork without telemetry
+all Beeper Activate internal speaker beep
+all FreeTube Great YouTube viewer
+all K3B K3B DVD/CD burner
+x86|x86_64 LosslessCut Cut and join videos
+all SpotiFlyer Download music
+all Upscayl AI Image Upscaler
+x86|x86_64 VidCutter Cut and join videos
+all VLCMidi Videolan with MIDI support
+all Ytfzf YouTube viewer & editor CLI
+all Exit Return to Main Menu

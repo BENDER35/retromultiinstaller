@@ -11,5 +11,6 @@ height=$(wc -l "$filename"|cut -d" " -f1)
 height=$((9+$height))
 width=$(wc -L "$filename"|cut -d" " -f1)
 width=$((9+$width))
-opciones=$(cat "$filename")
+arch_sistema=$(arch)
+opciones=$(grep -E "$arch_sistema|all" "$filename" | cut -d" " -f2-)
 dialog --backtitle $backtitle --menu "$title" $height $width $height $opciones  2>&1 >/dev/tty

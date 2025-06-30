@@ -1,14 +1,14 @@
-Celestia To travel between stars
-DrawIO 3D flow diagrams software
-FreePlane Conceptual map
-GanttProject Gantt diagrams & project scheduling
-Lumi H5P editor
-OpenBoard Interactive whiteboard
-OpenRocket Design simulate fly rockets
-OpenToonZ 2D animation software
-Scratch3 Install latest Scratch
-SimulIDE Electronics circuits simulator
-StopMotion Linux Stop Motion util
-Typing Software for typing skills
-Wings3D Advanced Subdivision Modeler
-Exit Return to Main Menu
+all Celestia To travel between stars
+all DrawIO 3D flow diagrams software
+all FreePlane Conceptual map
+x86|x86_64 GanttProject Gantt diagrams & project scheduling
+x86|x86_64 Lumi H5P editor
+all OpenBoard Interactive whiteboard
+all OpenRocket Design simulate fly rockets
+all OpenToonZ 2D animation software
+all Scratch3 Install latest Scratch
+all SimulIDE Electronics circuits simulator
+all StopMotion Linux Stop Motion util
+all Typing Software for typing skills
+all Wings3D Advanced Subdivision Modeler
+all Exit Return to Main Menu

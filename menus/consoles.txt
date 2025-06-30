@@ -1,14 +1,14 @@
-DeSmuME Nintendo DS emulator
-DuckStation Playstation emulator
-Dolphin WII/GameCube emulator
-GearColeco Coleco emulator
-Mednafen Multisystem emulator
-Osmose SEGA Master System emulator
-PCSXR Playstation emulator
-PCSX2 Playstation 2 emulator
-Redream Dreamcast emulator
-ReiCast Dreamcast emulator
-Stella Atari 2600 emulator
-VirtualJaguar Atari Jaguar emulator
-ZSNES SNES emulator
-Exit Return to Emulators Menu
+all DeSmuME Nintendo DS emulator
+all DuckStation Playstation emulator
+all Dolphin WII/GameCube emulator
+all GearColeco Coleco emulator
+all Mednafen Multisystem emulator
+all Osmose SEGA Master System emulator
+all PCSXR Playstation emulator
+all PCSX2 Playstation 2 emulator
+all Redream Dreamcast emulator
+all ReiCast Dreamcast emulator
+all Stella Atari 2600 emulator
+all VirtualJaguar Atari Jaguar emulator
+all ZSNES SNES emulator
+all Exit Return to Emulators Menu

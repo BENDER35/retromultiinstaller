@@ -1,14 +1,14 @@
-AngryIPScanner Search IPs in a subnet
-AnyDesk Remote Viewer
-Asbru Connection Manager
-Brave Web browser
-Marble Open Source Maps Tool
-gChrome Google Chrome
-RustDesktop Remote Viewer FOSS
-Opera Web Browser
-TeamViewer Remote Viewer
-Telegram Telegram Desktop
-Thunderbird Mail client
-Vivaldi Web Browser
-ytdlp Multimedia downloader
-Exit Return to Main Menu
+all AngryIPScanner Search IPs in a subnet
+all AnyDesk Remote Viewer
+all Asbru Connection Manager
+x86|x86_64 Brave Web browser
+all Marble Open Source Maps Tool
+all gChrome Google Chrome
+all RustDesktop Remote Viewer FOSS
+all Opera Web Browser
+all TeamViewer Remote Viewer
+all Telegram Telegram Desktop
+all Thunderbird Mail client
+all Vivaldi Web Browser
+all ytdlp Multimedia downloader
+all Exit Return to Main Menu

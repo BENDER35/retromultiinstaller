@@ -1,2 +1,2 @@
-scrcpy Screencopy: plug an Android mobile
-Exit Return to Main Menu
+all scrcpy Screencopy: plug an Android mobile
+all Exit Return to Main Menu

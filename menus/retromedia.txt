@@ -1,10 +1,10 @@
-CASTools MSX cas tape image manager
-CPCDiskXP Amstrad CPC DSK Editor
-CPCXFS Amstrad CPC DSK file system tool
-Nocart Create CPC+ image cartridge
-TAPClean Commodore tap to wav fixed convertion
-Tap2Wav Commodore tap to wav converter
-Tap2WavJP Sharp X1G tap to wav converter
-TZXTools ZX Spectrum tap manager
-UberCassette Several 8-bits tape converter
-Exit Return to RetroTools Menu
+all CASTools MSX cas tape image manager
+x86|x86_64 CPCDiskXP Amstrad CPC DSK Editor
+all CPCXFS Amstrad CPC DSK file system tool
+all Nocart Create CPC+ image cartridge
+all TAPClean Commodore tap to wav fixed convertion
+all Tap2Wav Commodore tap to wav converter
+all Tap2WavJP Sharp X1G tap to wav converter
+all TZXTools ZX Spectrum tap manager
+all UberCassette Several 8-bits tape converter
+all Exit Return to RetroTools Menu

@@ -1,12 +1,12 @@
-Amstrad Amstrad CPC/PCW
-Apple Apple computers
-Atari Atari computers & consoles
-Commodore Commodore computers
-MSX MSX computers
-ZXSpectrum ZX Spectrum
-Rare8bits Other 8-bit computers
-Arcades Arcades emulation
-Consoles Consoles emulation
-Multisystem Several systems
-OS Just operating systems
-Exit Return to Main Menu
+all Amstrad Amstrad CPC/PCW
+all Apple Apple computers
+all Atari Atari computers & consoles
+all Commodore Commodore computers
+all MSX MSX computers
+all ZXSpectrum ZX Spectrum
+all Rare8bits Other 8-bit computers
+all Arcades Arcades emulation
+all Consoles Consoles emulation
+all Multisystem Several systems
+all OS Just operating systems
+all Exit Return to Main Menu

@@ -1,5 +1,5 @@
-RetroDev Retro development tools
-RetroLang Retro programming languages
-RetroMedia Retro media managers
-RetroAux Other auxiliary retro tools
-Exit Return to Main Menu
+all RetroDev Retro development tools
+all RetroLang Retro programming languages
+all RetroMedia Retro media managers
+all RetroAux Other auxiliary retro tools
+all Exit Return to Main Menu

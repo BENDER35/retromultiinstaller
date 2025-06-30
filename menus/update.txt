@@ -1,10 +1,10 @@
-compress compress/uncompress software
-dvd DVD support
-GParted GParted with several formats support
-fonts Install special fonts
-multiinstall Install several software
-synaptic Synaptic+gdebi installer
-updateos Update system
-updateown Update this script
-readme List of installed software
-Exit Return to Main Menu
+all compress compress/uncompress software
+x86|x86_64 dvd DVD support
+all GParted GParted with several formats support
+all fonts Install special fonts
+all multiinstall Install several software
+all synaptic Synaptic+gdebi installer
+all updateos Update system
+all updateown Update this script
+all readme List of installed software
+all Exit Return to Main Menu

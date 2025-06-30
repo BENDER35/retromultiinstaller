@@ -1,2 +1,2 @@
-OpenMSX MSX computers emulator
-Exit Return to Emulators Menu
+all OpenMSX MSX computers emulator
+all Exit Return to Emulators Menu

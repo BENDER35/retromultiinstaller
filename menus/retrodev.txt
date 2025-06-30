@@ -1,9 +1,9 @@
-CrossLib universal retro-hardware abstraction layer
-CPCTelera Amstrad CPC programming suite
-CPCTools manage Amstrad CPC files
-Pasmo Z80 cross compiler
-SDCC Small Device C Compiler
-TRSE Turbo Rascal Syntax Error
-Z88 Z88DK Development Kit for Z80 Computers
-ZXEditor ZX editor
-Exit Return to RetroTools Menu
+all CrossLib universal retro-hardware abstraction layer
+all CPCTelera Amstrad CPC programming suite
+all CPCTools manage Amstrad CPC files
+all Pasmo Z80 cross compiler
+all SDCC Small Device C Compiler
+all TRSE Turbo Rascal Syntax Error
+all Z88 Z88DK Development Kit for Z80 Computers
+all ZXEditor ZX editor
+all Exit Return to RetroTools Menu

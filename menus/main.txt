@@ -1,15 +1,15 @@
-Emulation Install emulators
-Games Native games
-RetroTools Tools for retro computers
-Tente3D Software for Tente 3D
-Education Educational Software
-Develop Development Software
-Office Tools for the office
-Mobiles Tools to plug with mobiles
-Multimedia Tools for audio, video, CD/DVD
-Network Tools based on network/internet
-Render Rendering software
-Tools Tools for generic propouses
-Misc Miscellaneous Software
-Update Update and Configuration
-Exit Exit this script
+all Emulation Install emulators
+all Games Native games
+all RetroTools Tools for retro computers
+all Tente3D Software for Tente 3D
+all Education Educational Software
+all Develop Development Software
+all Office Tools for the office
+all Mobiles Tools to plug with mobiles
+all Multimedia Tools for audio, video, CD/DVD
+all Network Tools based on network/internet
+all Render Rendering software
+all Tools Tools for generic propouses
+all Misc Miscellaneous Software
+all Update Update and Configuration
+all Exit Exit this script
