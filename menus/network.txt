@@ -1,14 +1,14 @@
-all AngryIPScanner Search IPs in a subnet
-all AnyDesk Remote Viewer
+x86_64 AngryIPScanner Search IPs in a subnet
+x86_64 AnyDesk Remote Viewer
 all Asbru Connection Manager
 x86|x86_64 Brave Web browser
 all Marble Open Source Maps Tool
 all gChrome Google Chrome
-all RustDesktop Remote Viewer FOSS
+x86_64|armv7l|aarch64 RustDesktop Remote Viewer FOSS
 all Opera Web Browser
 all TeamViewer Remote Viewer
-all Telegram Telegram Desktop
+x86_64 Telegram Telegram Desktop
 all Thunderbird Mail client
-all Vivaldi Web Browser
-all ytdlp Multimedia downloader
+x86_64|armv7l|aarch64 Vivaldi Web Browser
+x86_64|armv7l|aarch64 ytdlp Multimedia downloader
 all Exit Return to Main Menu

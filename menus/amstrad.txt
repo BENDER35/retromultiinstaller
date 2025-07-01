@@ -1,9 +1,9 @@
-x86|x86_64 ACEdl ACE-DL CPC emulator
+x86_64 ACEdl ACE-DL CPC emulator
 all ArnoldRoflor Arnold Rofl0r
 all Caprice32CP Caprice32 Collin Pitral
 x86|x86_64 CPCECGTK CPCEC fork emulator for developers
 all CPCEmu New advanced CPCEmu 2.3.3
-all CPCEPower CPCEPower emulator
+x86_64 CPCEPower CPCEPower emulator
 all JavaCPC Java CPC emulator
 all JoycePCW Joyce PCW/Anne emulator
 x86|x86_64 WinAPE WinAPE CPC emulator

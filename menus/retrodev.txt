@@ -3,7 +3,7 @@ all CPCTelera Amstrad CPC programming suite
 all CPCTools manage Amstrad CPC files
 all Pasmo Z80 cross compiler
 all SDCC Small Device C Compiler
-all TRSE Turbo Rascal Syntax Error
+x86_64 TRSE Turbo Rascal Syntax Error
 all Z88 Z88DK Development Kit for Z80 Computers
-all ZXEditor ZX editor
+x86|x86_64 ZXEditor ZX editor
 all Exit Return to RetroTools Menu

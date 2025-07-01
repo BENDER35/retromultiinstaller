@@ -2,7 +2,7 @@ x86|x86_64 CLK Clock Signal (several 8-bit)
 all CPCEC CPCEC ZXCEC emulators
 all Higan Multisystem emulator
 all IBMulator IBM PC emulator
-all PCEm Multiple PC emulator
+x86_64 PCEm Multiple PC emulator
 armv7l Retropie Multi Emulationstation Enviroment
 x86|x86_64|aarch64 RetroVM Retro Virtual Machine
 all ZEsarUX ZEsarUX multi emulator

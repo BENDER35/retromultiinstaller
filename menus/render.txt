@@ -1,5 +1,5 @@
 all FreeCAD 3D parametric modeler
 all Goxel GNU Voxel Graphics Editor
 all OpenSCAD 3D parametric modeler
-all Wings3D Advanced Subdivision Modeler
+x86_64 Wings3D Advanced Subdivision Modeler
 all Exit Return to Main Menu
