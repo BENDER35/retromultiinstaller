@@ -1,4 +1,5 @@
 #/bin/bash
+arch_sistema=$(arch)
 if [ "$1" == "" ]; then
     title="Main Menu"
     filename="./menus/main.txt"
@@ -7,10 +8,9 @@ else
     filename="./menus/$1.txt"
 fi
 backtitle="Retro-multi-installer"
-height=$(wc -l "$filename"|cut -d" " -f1)
-height=$((9+$height))
+height=$(cat "$filename" | grep -E "$arch_sistema|all" | wc -l)
+height=$((7+$height))
 width=$(wc -L "$filename"|cut -d" " -f1)
 width=$((9+$width))
-arch_sistema=$(arch)
 opciones=$(grep -E "$arch_sistema|all" "$filename" | cut -d" " -f2-)
 dialog --backtitle $backtitle --menu "$title" $height $width $height $opciones  2>&1 >/dev/tty
