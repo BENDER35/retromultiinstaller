@@ -7,5 +7,5 @@ all SpotiFlyer Download music
 all Upscayl AI Image Upscaler
 x86|x86_64 VidCutter Cut and join videos
 all VLCMidi Videolan with MIDI support
-all Ytfzf YouTube viewer & editor CLI
+x86|x86_64|aarch64 Ytfzf YouTube viewer & editor CLI
 all Exit Return to Main Menu

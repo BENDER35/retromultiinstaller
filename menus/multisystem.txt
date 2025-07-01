@@ -3,7 +3,7 @@ all CPCEC CPCEC ZXCEC emulators
 all Higan Multisystem emulator
 all IBMulator IBM PC emulator
 all PCEm Multiple PC emulator
-all Retropie Multi Emulationstation Enviroment
-all RetroVM Retro Virtual Machine
+armv7l Retropie Multi Emulationstation Enviroment
+x86|x86_64|aarch64 RetroVM Retro Virtual Machine
 all ZEsarUX ZEsarUX multi emulator
 all Exit Return to Emulators Menu
