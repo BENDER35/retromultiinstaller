@@ -1,4 +1,16 @@
 #/bin/bash
 ../commonscripts/instalator.sh wget
-sudo wget -c https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp -O /usr/local/bin/yt-dlp
-sudo chmod a+rx /usr/local/bin/yt-dlp
+tool="yt-dlp"
+if [ `uname -m` == "x86_64" ]; then
+    downloadurl="https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp"
+elif [ `uname -m` == "aarch64" ]; then
+    downloadurl="https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_linux_aarch64"
+elif [ `uname -m` == "i686" ]; then
+    downloadurl="https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_linux_armv7l"
+else
+    echo "ERROR: RVM doen't support this architecture by the moment."
+    exit
+fi
+wget -c $downloadurl -O $tool
+sudo mv -f $tool /usr/local/bin/
+sudo chmod a+rx /usr/local/bin/$tool
