@@ -6,4 +6,4 @@ all SDCC Small Device C Compiler
 x86_64 TRSE Turbo Rascal Syntax Error
 all Z88 Z88DK Development Kit for Z80 Computers
 x86|x86_64 ZXEditor ZX editor
-all Exit Return to RetroTools Menu
+menu Exit Return to RetroTools Menu

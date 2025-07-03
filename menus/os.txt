@@ -2,4 +2,4 @@ all DosBox DOS Emulator
 x86|x86_64 WINE Windows software
 all ANSICPM CP/M emulator
 all IZCPM CP/M emulator
-all Exit Return to Emulators Menu
+menu Exit Return to Emulators Menu

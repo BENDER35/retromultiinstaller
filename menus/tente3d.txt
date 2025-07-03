@@ -13,4 +13,4 @@ all STL2DatCP stl2dat cross platform converter
 all StopMotionTente StopMotion of a construction model
 all SVG2LDraw Convert SVG to LDraw piece
 all TuboGen Generates tube LDraw piece
-all Exit Return to Main Menu
+menu Exit Return to Main Menu

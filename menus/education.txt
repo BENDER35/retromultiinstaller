@@ -11,4 +11,4 @@ all SimulIDE Electronics circuits simulator
 all StopMotion Linux Stop Motion util
 all Typing Software for typing skills
 all Wings3D Advanced Subdivision Modeler
-all Exit Return to Main Menu
+menu Exit Return to Main Menu

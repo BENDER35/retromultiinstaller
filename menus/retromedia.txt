@@ -7,4 +7,4 @@ all Tap2Wav Commodore tap to wav converter
 all Tap2WavJP Sharp X1G tap to wav converter
 all TZXTools ZX Spectrum tap manager
 all UberCassette Several 8-bits tape converter
-all Exit Return to RetroTools Menu
+menu Exit Return to RetroTools Menu

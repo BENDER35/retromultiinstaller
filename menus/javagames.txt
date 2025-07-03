@@ -1,4 +1,4 @@
 all AbbeyExt The Abbey of Crime Extensum
 x86|x86_64 MarsCol Mars Colonial 3D Game
 all SteamPac A Maze Game in 3D
-all Exit Return to Games Menu
+menu Exit Return to Games Menu

@@ -11,4 +11,4 @@ all ReiCast Dreamcast emulator
 all Stella Atari 2600 emulator
 all VirtualJaguar Atari Jaguar emulator
 all ZSNES SNES emulator
-all Exit Return to Emulators Menu
+menu Exit Return to Emulators Menu

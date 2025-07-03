@@ -8,4 +8,4 @@ all JavaCPC Java CPC emulator
 all JoycePCW Joyce PCW/Anne emulator
 x86|x86_64 WinAPE WinAPE CPC emulator
 x86|x86_64 XCPC X-CPC emulator
-all Exit Return to Emulators Menu
+menu Exit Return to Emulators Menu

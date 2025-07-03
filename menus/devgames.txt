@@ -2,4 +2,4 @@ all Love2D Framework to make 2D games
 all Lua Scripting language to make games
 x86|x86_64 GodotEngine Godot Engine develop games
 x86|x86_64 GodotEngineMono Godot Engine with Mono support
-all Exit Return to Games Menu
+menu Exit Return to Games Menu

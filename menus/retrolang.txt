@@ -6,4 +6,4 @@ x86|x86_64 P65Pas Pascal cross-compilet for 6502 CPU
 x86|x86_64 QB64 Basic compiler compatible with QB4.5/QBasic
 all UCBLogo Berkeley Logo freeware interpreter
 all ZXBasic ZX Spectrum Basic compiler
-all Exit Return to RetroTools Menu
+menu Exit Return to RetroTools Menu

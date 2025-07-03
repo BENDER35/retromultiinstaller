@@ -1,10 +1,10 @@
-all PowerGames Games with best graphics
-all Remakes New version of Classic games
-all Engines New engines for Classic games
-all JavaGames Games written in Java
-all SimpleGames Games with most simple graphics
-all BashGames Games for Unix console
-all ToolsGame Tools for gaming
-all NetGames Network games
-all DevGames Developt your own games
-all Exit Return to Main Menu
+menu PowerGames Games with best graphics
+menu Remakes New version of Classic games
+menu Engines New engines for Classic games
+menu JavaGames Games written in Java
+menu SimpleGames Games with most simple graphics
+menu BashGames Games for Unix console
+menu ToolsGame Tools for gaming
+menu NetGames Network games
+menu DevGames Developt your own games
+menu Exit Return to Main Menu

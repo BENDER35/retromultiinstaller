@@ -4,4 +4,4 @@ all FUSE FUSE emulator
 all SpectEmu SpectEmu Emulator
 all ZXPoly Rare ZX Spectrum Emulator
 all ZXpython ZX (made with python)
-all Exit Return to Emulators Menu
+menu Exit Return to Emulators Menu

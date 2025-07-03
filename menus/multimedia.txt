@@ -8,4 +8,4 @@ x86|x86_64 Upscayl AI Image Upscaler
 x86|x86_64 VidCutter Cut and join videos
 all VLCMidi Videolan with MIDI support
 x86|x86_64|aarch64 Ytfzf YouTube viewer & editor CLI
-all Exit Return to Main Menu
+menu Exit Return to Main Menu

@@ -1,2 +1,2 @@
 all CoolOldTerm Old-style retro Unix Console
-all Exit Return to Main Menu
+menu Exit Return to Main Menu

@@ -6,4 +6,4 @@ x86|x86_64 Martine Native PC image converter to CPC
 all PixelPol Pixel Polizei 2020
 all SplitPather Path structure fixed to retro gadgets
 all UniPixelViewer Converts images between CPC & PC
-all Exit Return to RetroTools Menu
+menu Exit Return to RetroTools Menu

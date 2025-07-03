@@ -1,4 +1,4 @@
 all OpenTyrian Native Tyrian Engine
 all ROTT Rise of the Triad Engine
 all ZeldaSolarus The Legend of Zelda(Solarus)
-all Exit Return to Games Menu
+menu Exit Return to Games Menu

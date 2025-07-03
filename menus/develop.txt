@@ -7,4 +7,4 @@ x86|x86_64 SQLYog Advanced SQL client
 all Thonny Python editor and IDE
 all VSCode Visual Studio Code
 all VSCodium VSC fork without telemetry
-all Exit Return to Main Menu
+menu Exit Return to Main Menu

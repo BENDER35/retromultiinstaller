@@ -13,4 +13,4 @@ all Hurrican Turrican clone
 all Tanks Tanks classic remake
 all Temptations Remake PC from MSX version
 all Vorton A Highway Encounter Remake
-all Exit Return to Games Menu
+menu Exit Return to Games Menu

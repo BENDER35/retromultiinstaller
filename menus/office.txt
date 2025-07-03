@@ -3,4 +3,4 @@ x86|x86_64 DrawIO Diagrams editor
 all GhostXPS Convert OXPS files to PDF
 all PDFMixTool Spit/merge/rotate/mix PDF files
 x86|x86_64 PencilProject Make Mockups
-all Exit Return to Main Menu
+menu Exit Return to Main Menu

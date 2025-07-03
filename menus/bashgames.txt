@@ -1,2 +1,2 @@
 all Amurak Amurak Cbomber remake for console
-all Exit Return to Games Menu
+menu Exit Return to Games Menu

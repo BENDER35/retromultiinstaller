@@ -6,4 +6,4 @@ all RVGL Remote control cars game
 all StepMania Dance pads game
 all VDrift Great race cars game
 all UWOL Amazing platform game
-all Exit Return to Games Menu
+menu Exit Return to Games Menu
