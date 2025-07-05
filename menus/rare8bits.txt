@@ -1,3 +1,4 @@
+all M2000 Phillips P2000 Emulator
 all RC700 Regnecentralen RC700 Emulator
 all sQLux Sinclair QL Emulator
 all sz81 ZX80 & Z81 Sinclair

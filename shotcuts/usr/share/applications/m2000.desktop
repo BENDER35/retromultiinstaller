@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Encoding=UTF-8
+Name=M2000 (P2000 emulator)
+Comment=Phillips P2000 cassette Basic emulator
+Icon=m2000
+Path=/opt/linuxemus/m2000
+Exec=/opt/linuxemus/m2000/M2000
+Terminal=false
