@@ -1,5 +1,5 @@
 Now you can download multimedia from several sources with the new command
 
-yt-dpl
+yt-dlp
 
 For more details see https://github.com/yt-dlp/yt-dlp
