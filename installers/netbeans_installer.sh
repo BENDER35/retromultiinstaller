@@ -1,9 +1,12 @@
 #/bin/bash
+pwddir=$(pwd)
 toolname="netbeans"
-toolurl="https://archive.apache.org/dist/netbeans/netbeans-installers/14/Apache-NetBeans-14-bin-linux-x64.sh"
-../commonscripts/instalator.sh wget default-jre
-../commonscripts/createshortcuts.sh $toolname
-wget $toolurl -O $toolname.sh
-chmod +x $toolname.sh
-./$toolname.sh
-rm -f $toolname.sh
+version="25"
+toolurl="https://archive.apache.org/dist/netbeans/netbeans-installers/${version}/Apache-NetBeans-$version-bin-linux-x64.sh"
+toolurl="https://archive.apache.org/dist/netbeans/netbeans/${version}/netbeans-${version}-bin.zip"
+$pwddir/../commonscripts/instalator.sh wget default-jre
+$pwddir/../commonscripts/createshortcuts.sh $toolname
+source $pwddir/../commonscripts/makeopenchangetodir.sh /opt/linuxutils/
+wget $toolurl -O $toolname.zip
+unzip -u $toolname.zip
+rm -f $toolname.zip

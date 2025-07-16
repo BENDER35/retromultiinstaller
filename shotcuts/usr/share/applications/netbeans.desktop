@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Encoding=UTF-8
+Name=NetBeans
+Comment=Suite development
+Comment[es]=Entorno de desarrollo
+Icon=netbeans
+Exec=/opt/linuxutils/netbeans/bin/netbeans
+Path=/opt/linuxutils/netbeans/bin
+Terminal=false
+Categories=Development;
