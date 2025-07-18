@@ -1,4 +1,4 @@
-x86|x86_64 Eclipse Eclipse IDE
+x86_64|aarch64 Eclipse Eclipse IDE
 all Haroopad Markdown editor (.md files)
 x86|x86_64 Lazarus FreePascal with Lazarus IDE
 x86|x86_64 NetBeans Apache NetBeans IDE
