@@ -1,14 +1,16 @@
 #/bin/bash
 ../commonscripts/instalator.sh wget
 utilindex="eggs"
+#https://sourceforge.net/projects/penguins-eggs/files/Packages/debs/penguins-eggs_25.7.14-1_amd64.deb/download
 if [ `uname -m` == "x86_64" ]; then
-    utilurl="https://altushost-swe.dl.sourceforge.net/project/penguins-eggs/DEBS/eggs_9.4.5_amd64.deb"
+    utilurl="https://sourceforge.net/projects/penguins-eggs/files/Packages/debs/penguins-eggs_25.7.14-1_amd64.deb"
 elif [ `uname -m` == "x86" ]; then
-    utilurl="https://altushost-swe.dl.sourceforge.net/project/penguins-eggs/DEBS/eggs_8.17.17-1_i386.deb"
-elif [[ `uname -m` =~ .*arm.* ]]; then
-    utilurl="https://altushost-swe.dl.sourceforge.net/project/penguins-eggs/DEBS/eggs_9.4.5_armel.deb"
+    utilurl="https://sourceforge.net/projects/penguins-eggs/files/Packages/debs/old/penguins-eggs_10.1.1-18_i386.deb"
+elif [ `uname -m` == "aarch64" ]; then
+    utilurl="https://sourceforge.net/projects/penguins-eggs/files/Packages/debs/old/penguins-eggs_10.1.1-18_arm64.deb"
 else
-    end
+    echo "ERROR: Eggs doen't support this architecture by the moment."
+    exit
 fi
 wget -c $utilurl -O $utilindex.deb
 sudo dpkg -i $utilindex.deb

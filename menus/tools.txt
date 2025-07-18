@@ -1,5 +1,5 @@
 all DepotMulti Multi boot in one pendrive
-x86|x86_64 Eggs Make your own system
+x86|x86_64|aarch64 Eggs Make your own system
 x86|x86_64 MultiBootUSB Install several OS in a pendrive
 x86_64 RPIImager Burn dd images in a microSD (only x86-64)
 x86|x86_64 SQLYog SQLYog Community
