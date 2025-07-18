@@ -8,5 +8,5 @@ $pwddir/../commonscripts/instalator.sh wget default-jre
 $pwddir/../commonscripts/createshortcuts.sh $toolname
 source $pwddir/../commonscripts/makeopenchangetodir.sh /opt/linuxutils/
 wget $toolurl -O $toolname.zip
-unzip -u $toolname.zip
+unzip -xu $toolname.zip
 rm -f $toolname.zip
