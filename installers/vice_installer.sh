@@ -21,3 +21,4 @@ cd ..
 ../commonscripts/createshortcuts.sh xvic
 ../commonscripts/createshortcuts.sh xplus4
 ../commonscripts/createshortcuts.sh xpet
+../commonscripts/createshortcuts.sh x128c80

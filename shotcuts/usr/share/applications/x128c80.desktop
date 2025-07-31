@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Encoding=UTF-8
+Name=Commodore 128 80c (VICE)
+Comment=Commodore 128 emulator (80 columns)
+Comment[es]=Emulador de Commodore 128 (80 columnas)
+Icon=x128c80
+Exec=x128 -80col
+Terminal=false
+Categories=Application;X-Debian-Applications-Emulators;
