@@ -1,7 +1,10 @@
 #/bin/bash
 #VICE Commodore Emulator
-version="3.8"
-../commonscripts/instalator.sh xa65 p7zip build-essential byacc texi2html flex libreadline-dev libxaw7-dev texinfo libxaw7-dev libgtk2.0-cil-dev libgtkglext1-dev libpulse-dev wget dos2unix libcurl4-gnutls-dev
+pwddir=$(pwd)
+version="3.9"
+$pwddir/../commonscripts/supertouch.sh vice.log $HOME/.local/state/vice
+exit 0
+$pwddir/../commonscripts/instalator.sh xa65 p7zip build-essential byacc texi2html flex libreadline-dev libxaw7-dev texinfo libxaw7-dev libgtk2.0-cil-dev libgtkglext1-dev libpulse-dev wget dos2unix libcurl4-gnutls-dev
 wget -c https://downloads.sourceforge.net/project/vice-emu/releases/binaries/windows/GTK3VICE-$version-win64.7z
 sudo chmod +rx /usr/share/lib/
 sudo 7zr x -o/usr/share/lib GTK3VICE-$version-win64.7z GTK3VICE-$version-win64-r37296
@@ -13,12 +16,12 @@ cd vice-$version
 make
 sudo make install
 cd ..
-../commonscripts/createshortcuts.sh x128
-../commonscripts/createshortcuts.sh x64sc
-../commonscripts/createshortcuts.sh x64dtv
-../commonscripts/createshortcuts.sh xcbm2
-../commonscripts/createshortcuts.sh xcbm5x0
-../commonscripts/createshortcuts.sh xvic
-../commonscripts/createshortcuts.sh xplus4
-../commonscripts/createshortcuts.sh xpet
-../commonscripts/createshortcuts.sh x128c80
+$pwddir/../commonscripts/createshortcuts.sh x128
+$pwddir/../commonscripts/createshortcuts.sh x64sc
+$pwddir/../commonscripts/createshortcuts.sh x64dtv
+$pwddir/../commonscripts/createshortcuts.sh xcbm2
+$pwddir/../commonscripts/createshortcuts.sh xcbm5x0
+$pwddir/../commonscripts/createshortcuts.sh xvic
+$pwddir/../commonscripts/createshortcuts.sh xplus4
+$pwddir/../commonscripts/createshortcuts.sh xpet
+$pwddir/../commonscripts/createshortcuts.sh x128c80
