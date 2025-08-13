@@ -1,0 +1,5 @@
+FUSE: ZX Spectrum emulator
+===========================
+
+FUSE can run with opense.rom but limited.
+If you want to use original ROMs add non-free packages in apt configuration and reinstall it.

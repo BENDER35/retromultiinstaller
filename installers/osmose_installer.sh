@@ -1,4 +1,4 @@
 #/bin/bash
-#Osmose SMS emulator
-../commonscripts/instalator.sh osmose-emulator
-../commonscripts/createshortcuts.sh osmose-emulator
+pwddir=$(pwd)
+$pwddir/../commonscripts/instalator.sh osmose-emulator
+$pwddir/../commonscripts/createshortcuts.sh osmose-emulator
