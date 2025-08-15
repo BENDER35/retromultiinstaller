@@ -1,12 +1,9 @@
 #/bin/bash
-#QB64
-../commonscripts/instalator.sh git build-essential g++ libglu1-mesa-dev
-sudo mkdir -p /opt/linuxutils
-sudo chmod 777 /opt/linuxutils
-cd /opt/linuxutils
-../commonscripts/gitinstaller.sh https://github.com/QB64Team/qb64
-cd qb64
-git pull
+pwddir=$(pwd)
+toolname="qb64"
+$pwddir/../commonscripts/instalator.sh git build-essential g++ libglu1-mesa-dev
+source $pwddir/../commonscripts/makeopenchangetodir.sh /opt/linuxutils
+$pwddir/../commonscripts/gitinstaller.sh https://github.com/QB64Team/qb64 ${toolname}
+cd ${toolname}
 ./setup_lnx.sh
-cd ..
-../commonscripts/createshortcuts.sh qb64
+$pwddir/../commonscripts/createshortcuts.sh ${toolname}

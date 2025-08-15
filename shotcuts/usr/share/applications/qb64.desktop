@@ -1,0 +1,8 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name[es]=QB64 (Compilador Basic)
+Name=QB64 (Basic compiler)
+Exec=qb64
+Icon=qb64
+Categories=Emulator;
