@@ -1,10 +1,10 @@
 #/bin/bash
 pwddir=$(pwd)
-cp -rp ../shotcuts$LDRAWHOME/software/linuxscripts/ldview*.sh $LDRAWHOME/software/linuxscripts
 $pwddir/../commonscripts/createshortcuts.sh ldviewtente
 $pwddir/../commonscripts/createshortcuts.sh ldviewlego
 $pwddir/../commonscripts/createshortcuts.sh ldviewexincastillos
-source $pwddir/../commonscripts/tenteinit.sh
+source $pwddir/../installers/ldrawpieces_installer.sh
+cp -rp $pwddir/../shotcuts$LDRAWHOME/software/linuxscripts/ldview*.sh $LDRAWHOME/software/linuxscripts
 $pwddir/../commonscripts/instalator.sh wget
 my_distro=$(lsb_release -ds)
 if [[ "$my_distro" == *"Ubuntu 2"* ]]; then
@@ -16,8 +16,8 @@ else
 fi
 echo "Tu distro es $my_distro y se ha descargado LDView de la URL: $url."
 sudo apt remove -y ldview
-wget -c $url -O $LDRAWTMP/ldview.deb
-sudo dpkg -i $LDRAWTMP/ldview.deb
+wget -c $url -O $LDRAWHOME/ldview.deb
+sudo dpkg -i $LDRAWHOME/ldview.deb
 sudo apt install -fy
-rm $LDRAWTMP/ldview.deb
+rm $LDRAWHOME/ldview.deb
 mkdir -p $LDRAWHOME/software/linuxscripts

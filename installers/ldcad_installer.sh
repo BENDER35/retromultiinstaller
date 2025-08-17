@@ -1,8 +1,8 @@
 #/bin/bash
-../commonscripts/instalator.sh wget
-../commonscripts/createshortcuts.sh ldcad
-source ../commonscripts/tenteinit.sh
-wget -c http://www.melkert.net/action/download/LDCad-1-6d-Linux.tar.bz2 -O $LDRAWTMP/ldcad.tar.bz2
-tar -xjvf $LDRAWTMP/ldcad.tar.bz2 -C $LDRAWHOME/software
+pwddir=$(pwd)
+$pwddir/../commonscripts/createshortcuts.sh ldcad
+source $pwddir/../installers/ldrawpieces_installer.sh
+wget -c http://www.melkert.net/action/download/LDCad-1-6d-Linux.tar.bz2 -O $LDRAWHOME/ldcad.tar.bz2
+tar -xjvf $LDRAWHOME/ldcad.tar.bz2 -C $LDRAWHOME/software
 mv $LDRAWHOME/software/LDCad-1-6d-Linux $LDRAWHOME/software/ldcad
-rm $LDRAWTMP/ldcad.tar.bz2
+rm $LDRAWHOME/ldcad.tar.bz2
