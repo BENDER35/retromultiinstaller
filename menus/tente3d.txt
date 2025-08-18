@@ -1,5 +1,6 @@
 x86|x86_64 MLCad MLCad 3.40, LDraw editor
 all LDView LDView 4.4 LDraw viewer
+x86_64 StudIO StudIO 2.x, advanced render
 all Blender Blender with import LDraw addon
 x86|x86_64 BMP2LDraw Convert BMP labels to LDraw piece
 x86|x86_64 LDDesignPad LDraw text editor

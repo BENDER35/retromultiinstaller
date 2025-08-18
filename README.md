@@ -167,21 +167,22 @@ You can see the menus on English or Spanish depending of your locale configurati
 ## TENTE 3D
 - [MLCad](http://mlcad.lm-software.com/): LDraw editor (Windows using wine). ![Runs with wine](./resources/images/icons/wine.png)
 - [LDView](http://ldview.sourceforge.net/): LDraw viewer (native). ![From source](./resources/images/icons/source.png)
+- [Bricklink StudIO](https://www.bricklink.com/v3/studio): Digital brick building software, powered by the LEGO Group.  ![Runs with wine](./resources/images/icons/wine.png)
+- [LeoCad](https://github.com/leozide/leocad): LDraw editor (native). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Blender](http://www.blender.org) + [Ldraw import addon](https://github.com/TobyLobster/ImportLDraw/releases): Open source 3D creation suite. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [PovRay Wizard](https://www.dropbox.com/s/bffd8t1mcwxosqu/pov.html?dl=1): Ray-tracing software. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [BMP2LDraw](https://www.dropbox.com/s/a82giwfiof15ld5/bmp2ldraw.zip?dl=1): Make labels from BMP files to LDraw pieces. ![Runs with wine](./resources/images/icons/wine.png)
 - [LDDesignPad](https://sourceforge.net/projects/lddp): LDraw text editor (Windows using wine).  ![Runs with wine](./resources/images/icons/wine.png)
 - [LD4Studio](http://www.ld4dstudio.nl): LDraw animation (Windows using wine).  ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [LDCad](http://www.melkert.net/LDCad): LDraw editor (native).  ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [LDPartEditor](https://nilsschmidt1337.github.io/ldparteditor/). Ldraw pieces editor. ![From source](./resources/images/icons/source.png)
-- [LeoCad](https://github.com/leozide/leocad): LDraw editor (native). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [PovRay Wizard](https://www.dropbox.com/s/bffd8t1mcwxosqu/pov.html?dl=1): Ray-tracing software. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Proa text generator](https://www.dropbox.com/s/rgtxppi4wh6ivcq/proa.html?dl=1): Make bow text for TENTE boats as LDraw pieces.  ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [STL2Dat CP](https://github.com/ondratu/stl2dat-cp): stl2dat cross platform converter. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [StopMotion for Tente 3D](https://www.dropbox.com/s/7iq2ucjaha622xd/stopmotion.html?dl=1): Make stopmotions with TENTE models. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [SVG2LDraw](https://c-mt.dk/software/svg2ldraw/): Convert SVG Images to LDraw Patterns. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Tube generator](http://tente.webcindario.com/tubo.html): Make TENTE cable pieces as LDraw pieces. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
-[TENTE 3D](https://www.dropbox.com/scl/fi/v01a6asba0qvhws8149eo/LDrawTente_Ultima.zip?rlkey=lahysod016goqphwwe7v4xhee&dl=1) & [LEGO 3D](http://www.ldraw.org) supported.
+[TENTE 3D](https://gitlab.com/cpcbegin/tenteldrawpieces) & [LEGO 3D](http://www.ldraw.org) supported.
 You can add Exin Castillos support [in this web (on Spanish, requires login)](https://exincastillos.es/foro/viewtopic.php?f=87&t=8512).
 
 
