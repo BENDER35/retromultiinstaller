@@ -1,0 +1,10 @@
+RetroMultiinstaller autoinstalled
+=================================
+
+Now you can find RetroMultiInstaller in your system menu in a place like this:
+
+System tools > RetroMultiInstaller
+
+RetroMultiInstaller is installed in /opt/linuxutils/retromultiinstaller
+
+Now you can delete where you installed manually before to avoid duplicate copies and save space.

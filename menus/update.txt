@@ -1,3 +1,4 @@
+all autoinstall Install this script in OS menu
 all compress compress/uncompress software
 x86|x86_64 dvd DVD support
 all GParted GParted with several formats support

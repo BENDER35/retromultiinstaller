@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Encoding=UTF-8
+Name=RetroMultiInstaller
+Comment=Easy install for several software
+Comment[es]=Instalador sencillo de diverso software
+Icon=retromultiinstaller
+Exec=/opt/linuxutils/retromultiinstaller/retroinstaller.sh
+Path=/opt/linuxutils/retromultiinstaller
+Terminal=true
+Categories=System
