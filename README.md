@@ -68,6 +68,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [DuckStation](https://github.com/stenzek/duckstation): Playstation. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [GearColeco](https://github.com/drhelius/Gearcoleco): Coleco. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Mednafen](https://mednafen.github.io/): Several consoles emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Mupen64](https://www.mupen64plus.org/): N64 emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Osmose](https://segaretro.org/Osmose): Several consoles emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [PCSXR](https://github.com/iCatButler/pcsxr): Playstation. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [PCSX2](https://pcsx2.net/): Playstation II ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)

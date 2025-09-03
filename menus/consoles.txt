@@ -3,6 +3,7 @@ x86_64 DuckStation Playstation emulator
 all Dolphin WII/GameCube emulator
 all GearColeco Coleco emulator
 all Mednafen Multisystem emulator
+all Mupen64plus Nintendo 64 emulator
 all Osmose SEGA Master System emulator
 all PCSXR Playstation emulator
 all PCSX2 Playstation 2 emulator
