@@ -11,7 +11,7 @@ fi
 echo "ZESarUX $versionpack"
 $pwddir/../commonscripts/instalator.sh git build-essential libsdl1.2-dev libsdl2-dev libncurses5-dev libaal-dev libcaca-dev wget
 #Desde codigo del raiz del proyecto
-$pwddir/../commonscripts/gitinstaller.sh https://github.com/chernandezba/zesarux
+#$pwddir/../commonscripts/gitinstaller.sh https://github.com/chernandezba/zesarux
 #Desde el código comprimido en releases
 wget -c https://github.com/chernandezba/zesarux/releases/download/ZEsarUX-$versionpack/ZEsarUX_src-$versionpack.tar.gz -O $software.tar.gz
 tar -zxvf $software.tar.gz

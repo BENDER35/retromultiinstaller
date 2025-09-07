@@ -1,12 +1,12 @@
 [Desktop Entry]
 Type=Application
 Encoding=UTF-8
-Name=xAnne (Amstrad NC)
-GenericName=xJoyce (Amstrad NC emulator)
-GenericName[es]=xJoyce (emulador de Amstrad NC)
-Comment=Amstrad NC emulator
-Comment[es]=Emulador de Amstrad NC
+Name=xAnne (Amstrad PCW16)
+GenericName=xJoyce (Amstrad PCW16 emulator)
+GenericName[es]=xJoyce (emulador de Amstrad PCW16)
+Comment=Amstrad PCW16 emulator
+Comment[es]=Emulador de Amstrad PCW16
 Icon=/usr/share/pixmaps/xanne.png
-Exec=xanne
+Exec=xanne -hwsurface
 Terminal=false
 Categories=Application;X-Debian-Applications-Emulators;menulibre-emuladores;Emuladores;

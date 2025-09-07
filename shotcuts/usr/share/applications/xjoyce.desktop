@@ -7,6 +7,6 @@ GenericName[es]=xJoyce (emulador de Amstrad PCW)
 Comment=Amstrad PCW emulator
 Comment[es]=Emulador de Amstrad PCW
 Icon=xjoyce
-Exec=xjoyce
+Exec=xjoyce -hwsurface
 Terminal=false
 Categories=Application;X-Debian-Applications-Emulators;menulibre-emuladores;Emuladores;

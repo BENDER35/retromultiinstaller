@@ -1,1 +1,7 @@
-You will need to add these files to run xjoyce.
+xjoyce/xanne emulator installed
+===============================
+xjoyce emulates Amstrad PCW 8XXX and xanne Amstrad PCW16.
+
+You must add in $HOME/wsurface with these files:
+./Boot/boot0.dsk
+./Boot/boot1.dsk
