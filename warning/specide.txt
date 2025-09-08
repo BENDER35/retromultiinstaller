@@ -1,0 +1,4 @@
+SpecIde ZX Spectrum emulator installed!
+=======================================
+
+Copy 48.rom to ~/.SpecIde/roms

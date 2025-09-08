@@ -46,6 +46,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [FUSE](http://fuse-emulator.sourceforge.net/): ZX Spectrum emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Kosarev ZX Spectrum Emulator (python)](https://github.com/kosarev/zx): ZX Spectrum emulator (focused on soviet machines). ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [SpectEmu](https://github.com/radekp/spectemu): ZX Spectrum emulator for GNU/Linux & other unixes. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [SpecIde](https://github.com/MartianGirl/SpecIde): ZX Spectrum emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [ZXPoly](https://github.com/raydac/zxpoly): Rare ZX Spectrum emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [ZXpython ZX](https://github.com/Q-Master/PyZX): ZX Spectrum emulator made with python. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 

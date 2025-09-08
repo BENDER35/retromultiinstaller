@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Terminal=false
+Exec=SpecIde
+Name=SpecIde
+Comment=ZX Spectrum emulator
+Comment[es]=Emulador de ZX Spectrum
+Icon=specide
