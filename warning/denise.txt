@@ -1,0 +1,13 @@
+Denise Commodore 64 & Amiga emulator installed
+==============================================
+
+- To change language:
+Optionen > Treiber > Allgemein > Sprache
+
+- Configuration files in $HOME/.config/denise:
+c64_recent.ini
+amiga_recent.ini
+C64.pal
+C64_settings.ini
+global_settings.ini
+Amiga_settings.ini
