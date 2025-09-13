@@ -3,10 +3,14 @@
 <Menu>
     <Name>Applications</Name>
     <Menu>
-        <Name>Emulators</Name>
-        <Directory>emulators.directory</Directory>
-        <Include>
-            <Filename>x64sc.desktop</Filename>
-        </Include>
-    </Menu>
+         <Name>Emulators</Name>
+         <Directory>emulators.directory</Directory>
+         <Menu>
+           <Name>Commodore</Name>
+           <Directory>commodore.directory</Directory>
+           <Include>
+             <Filename>x64sc.desktop</Filename>
+           </Include>
+         </Menu>
+     </Menu>
 </Menu>
