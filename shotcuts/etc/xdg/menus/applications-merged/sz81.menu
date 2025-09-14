@@ -3,10 +3,14 @@
 <Menu>
     <Name>Applications</Name>
     <Menu>
-        <Name>Emulators</Name>
-        <Directory>emulators.directory</Directory>
-        <Include>
-            <Filename>sz81.desktop</Filename>
-        </Include>
-    </Menu>
+         <Name>Emulators</Name>
+         <Directory>emulators.directory</Directory>
+         <Menu>
+           <Name>ZX Spectrum</Name>
+           <Directory>zxspectrum.directory</Directory>
+           <Include>
+             <Filename>zxsec.desktop</Filename>
+           </Include>
+         </Menu>
+     </Menu>
 </Menu>

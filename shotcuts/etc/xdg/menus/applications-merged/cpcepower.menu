@@ -3,10 +3,14 @@
 <Menu>
     <Name>Applications</Name>
     <Menu>
-        <Name>Emulators</Name>
-        <Directory>emulators.directory</Directory>
-        <Include>
-            <Filename>cpcepower.desktop</Filename>
-        </Include>
-    </Menu>
+         <Name>Emulators</Name>
+         <Directory>emulators.directory</Directory>
+         <Menu>
+           <Name>Amstrad</Name>
+           <Directory>amstrad.directory</Directory>
+           <Include>
+             <Filename>cpcepower.desktop</Filename>
+           </Include>
+         </Menu>
+     </Menu>
 </Menu>
