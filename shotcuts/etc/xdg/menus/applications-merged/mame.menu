@@ -3,10 +3,14 @@
 <Menu>
     <Name>Applications</Name>
     <Menu>
-        <Name>Emulators</Name>
-        <Directory>emulators.directory</Directory>
-        <Include>
-            <Filename>mame.desktop</Filename>
-        </Include>
-    </Menu>
+         <Name>Emulators</Name>
+         <Directory>emulators.directory</Directory>
+         <Menu>
+           <Name>Arcade</Name>
+           <Directory>arcade.directory</Directory>
+           <Include>
+             <Filename>mame.desktop</Filename>
+           </Include>
+         </Menu>
+     </Menu>
 </Menu>

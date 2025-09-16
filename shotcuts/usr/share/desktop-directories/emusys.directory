@@ -1,0 +1,8 @@
+[Desktop Entry]
+Version=1.1
+Name=OS
+Name[es]=Sistemas Operativos
+Comment=Operating systems emulation
+Comment[es]=Emuladores de sistemas operativos
+Icon=emusys
+Type=Directory

@@ -3,10 +3,14 @@
 <Menu>
     <Name>Applications</Name>
     <Menu>
-        <Name>Emulators</Name>
-        <Directory>emulators.directory</Directory>
-        <Include>
-            <Filename>reicast.desktop</Filename>
-        </Include>
-    </Menu>
+         <Name>Emulators</Name>
+         <Directory>emulators.directory</Directory>
+         <Menu>
+           <Name>Consoles</Name>
+           <Directory>consoles.directory</Directory>
+           <Include>
+             <Filename>reicast.desktop</Filename>
+           </Include>
+         </Menu>
+     </Menu>
 </Menu>
