@@ -3,10 +3,14 @@
 <Menu>
     <Name>Applications</Name>
     <Menu>
-        <Name>Emulators</Name>
-        <Directory>emulators.directory</Directory>
-        <Include>
-            <Filename>kturtle.desktop</Filename>
-        </Include>
-    </Menu>
+         <Name>Emulators</Name>
+         <Directory>emulators.directory</Directory>
+         <Menu>
+           <Name>Retro Tools</Name>
+           <Directory>retrotools.directory</Directory>
+           <Include>
+             <Filename>kturtle.desktop</Filename>
+           </Include>
+         </Menu>
+     </Menu>
 </Menu>

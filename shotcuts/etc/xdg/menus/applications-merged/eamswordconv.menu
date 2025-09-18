@@ -3,14 +3,18 @@
 <Menu>
     <Name>Applications</Name>
     <Menu>
-         <Name>Emulators</Name>
-         <Directory>emulators.directory</Directory>
-         <Menu>
+        <Name>Emulators</Name>
+        <Directory>emulators.directory</Directory>
+        <Menu>
            <Name>Amstrad</Name>
            <Directory>amstrad.directory</Directory>
-           <Include>
-             <Filename>eamswordconv.desktop</Filename>
-           </Include>
-         </Menu>
-     </Menu>
+            <Menu>
+                <Name>Retro Tools</Name>
+                <Directory>retrotools.directory</Directory>
+                <Include>
+                    <Filename>eamswordconv.desktop</Filename>
+                </Include>
+            </Menu>
+        </Menu>
+    </Menu>
 </Menu>
