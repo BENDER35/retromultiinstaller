@@ -5,6 +5,6 @@ Name=Easi-Amsword to HTML converter
 Name[es]=Easi-Amsword: Conversor a HTML
 Icon=eamswordconv
 Exec=sensible-browser /opt/webapps/eamswordconv/eamsword2html.html
-Path=/opt/ldraw/webapps
+Path=/opt/webapps
 Terminal=false
 Categories=Emulator;
