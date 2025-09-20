@@ -9,7 +9,7 @@
            <Name>ZX Spectrum</Name>
            <Directory>zxspectrum.directory</Directory>
            <Include>
-             <Filename>zxsec.desktop</Filename>
+             <Filename>sz81.desktop</Filename>
            </Include>
          </Menu>
      </Menu>

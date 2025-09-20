@@ -6,7 +6,7 @@
          <Name>Emulators</Name>
          <Directory>emulators.directory</Directory>
          <Menu>
-           <Name>RetroPC</Name>
+           <Name>retropc</Name>
            <Directory>retropc.directory</Directory>
            <Include>
              <Filename>pcem.desktop</Filename>

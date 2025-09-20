@@ -3,10 +3,10 @@
 <Menu>
     <Name>Applications</Name>
     <Menu>
-         <Name>ZX Spectrum</Name>
+         <Name>Emulators</Name>
          <Directory>emulators.directory</Directory>
          <Menu>
-           <Name>MSX</Name>
+           <Name>ZX Spectrum</Name>
            <Directory>zxspectrum.directory</Directory>
            <Include>
              <Filename>fbzx.desktop</Filename>

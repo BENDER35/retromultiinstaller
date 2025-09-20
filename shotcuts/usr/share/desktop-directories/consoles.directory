@@ -1,6 +1,7 @@
 [Desktop Entry]
 Version=1.1
 Name=Consoles
+Name[es]=Consolas
 Comment=Consoles emulation
 Comment[es]=Emuladores de consolas
 Icon=consoles

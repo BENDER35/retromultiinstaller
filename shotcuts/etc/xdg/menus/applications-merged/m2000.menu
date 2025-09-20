@@ -3,10 +3,14 @@
 <Menu>
     <Name>Applications</Name>
     <Menu>
-        <Name>Emulators</Name>
-        <Directory>emulators.directory</Directory>
-        <Include>
-            <Filename>m2000.desktop</Filename>
-        </Include>
-    </Menu>
+         <Name>Emulators</Name>
+         <Directory>emulators.directory</Directory>
+         <Menu>
+           <Name>rare8bits</Name>
+           <Directory>rare8bits.directory</Directory>
+           <Include>
+             <Filename>m2000.desktop</Filename>
+           </Include>
+         </Menu>
+     </Menu>
 </Menu>
