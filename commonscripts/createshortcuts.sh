@@ -20,6 +20,8 @@ if [ -n "$1" ]; then
         fi
     done
     update-desktop-database
+    xdg-desktop-menu forceupdate --mode system
+    #mate-panel --replace &
 else
     echo "ERROR: No parameters found."
 fi
