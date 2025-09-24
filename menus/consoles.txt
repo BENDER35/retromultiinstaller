@@ -1,15 +1,15 @@
 all DeSmuME Nintendo DS emulator
 x86_64 DuckStation Playstation emulator
-all Dolphin WII/GameCube emulator
+x86_64 Dolphin WII/GameCube emulator
 all GearColeco Coleco emulator
 all Mednafen Multisystem emulator
-all Mupen64plus Nintendo 64 emulator
+x86|x86_64 Mupen64plus Nintendo 64 emulator
 all Osmose SEGA Master System emulator
 all PCSXR Playstation emulator
-all PCSX2 Playstation 2 emulator
+x86_64 PCSX2 Playstation 2 emulator
 x86_64|armv7l|aarch64 Redream Dreamcast emulator
 all ReiCast Dreamcast emulator
 all Stella Atari 2600 emulator
 all VirtualJaguar Atari Jaguar emulator
-all ZSNES SNES emulator
+x86|x86_64 ZSNES SNES emulator
 menu Exit Return to Emulators Menu

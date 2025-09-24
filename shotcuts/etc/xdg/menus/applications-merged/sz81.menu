@@ -6,8 +6,8 @@
          <Name>Emulators</Name>
          <Directory>emulators.directory</Directory>
          <Menu>
-           <Name>ZX Spectrum</Name>
-           <Directory>zxspectrum.directory</Directory>
+           <Name>rare8bits</Name>
+           <Directory>rare8bits.directory</Directory>
            <Include>
              <Filename>sz81.desktop</Filename>
            </Include>
