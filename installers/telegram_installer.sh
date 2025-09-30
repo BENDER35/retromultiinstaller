@@ -9,3 +9,4 @@ wget $toolurl -O $toolname.tar.xz
 tar -xf $toolname.tar.xz
 chmod +x Telegram/Telegram
 rm -f $toolname.tar.xz
+rm -f $HOME/.local/share/applications/org.telegram.desktop.*.desktop

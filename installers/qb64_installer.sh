@@ -7,3 +7,4 @@ source $pwddir/../commonscripts/makeopenchangetodir.sh /opt/linuxutils
 $pwddir/../commonscripts/gitinstaller.sh https://github.com/QB64Team/qb64 ${toolname}
 cd ${toolname}
 ./setup_lnx.sh
+rm -f $HOME/.local/share/applications/qb64.desktop
