@@ -9,11 +9,12 @@ cd joyce-$joycever/
 ./configure 
 make
 sudo make install
-$pwddir/../commonscripts/createshortcuts.sh xjoyce
-$pwddir/../commonscripts/createshortcuts.sh xanne
 mkdir -p $HOME/wsurface/Boot
 touch $HOME/wsurface/Boot/joycebt.xml
 touch $HOME/wsurface/joycehw.xml
 touch $HOME/wsurface/Boot/annehw.xml
 touch $HOME/wsurface/annehw.xml
 ln -s $HOME/wsurface $HOME/Joyce
+cd $pwddir
+$pwddir/../commonscripts/createshortcuts.sh xjoyce
+$pwddir/../commonscripts/createshortcuts.sh xanne

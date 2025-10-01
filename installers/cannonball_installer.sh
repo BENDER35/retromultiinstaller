@@ -2,7 +2,6 @@
 #Cannonball Out Run emulator
 pwddir=$(pwd)
 $pwddir/../commonscripts/instalator.sh build-essential cmake libsdl2-dev git libboost-dev pip3 libopengl-dev libglu1-mesa-dev
-$pwddir/../commonscripts/createshortcuts.sh cannonball
 source $pwddir/../commonscripts/makeopenchangetodir.sh /opt/linuxemus
 #sudo apt remove -y cmake
 #sudo pip3 install cmake --upgrade
@@ -14,3 +13,5 @@ mkdir build
 cd build
 cmake -DTARGET:STRING=sdl2 ../cmake
 make
+cd $pwddir
+$pwddir/../commonscripts/createshortcuts.sh cannonball

@@ -1,4 +1,5 @@
 #/bin/bash
+pwddir=$(pwd)
 toolname="cpcemu"
 toolver="2.5"
 tooldate="2022-08-13"
@@ -11,9 +12,8 @@ elif [ `uname -m` == "armv7l" ]; then
 else
     toolurl="https://cpc-emu.org/Release/$tooldate/cpcemu-linux-arm64-$toolver.tar.gz"
 fi
-../commonscripts/instalator.sh wget libsdl2-dev
-../commonscripts/createshortcuts.sh $toolname
-source ../commonscripts/makeopenchangetodir.sh /opt/linuxemus
+$pwddir/../commonscripts/instalator.sh wget libsdl2-dev
+source $pwddir/../commonscripts/makeopenchangetodir.sh /opt/linuxemus
 wget -c $toolurl -O $toolname.tar.gz
 tar zxvf $toolname.tar.gz
 rm -rf $toolname.tar.gz
@@ -23,3 +23,5 @@ mkdir SDCARD
 chmod +x ./cpc464
 mkdir -p ~/.CPCemu
 cp cpcemu0.cfg ~/.CPCemu/cpcemu.cfg
+cd $pwddir
+$pwddir/../commonscripts/createshortcuts.sh $toolname

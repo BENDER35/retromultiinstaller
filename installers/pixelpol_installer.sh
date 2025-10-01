@@ -1,6 +1,6 @@
 #/bin/bash
-../commonscripts/instalator.sh wget unrar default-jre
-../commonscripts/createshortcuts.sh pixelpol
+pwddir=$(pwd)
+$pwddir/../commonscripts/instalator.sh wget unrar default-jre
 wget -c https://csdb.dk/getinternalfile.php/206465/ppolizei.zip
 unzip -ux ppolizei.zip
 mkdir -p /opt/javaemus
@@ -11,3 +11,5 @@ elif [ `uname -m` == "i686" ]; then
 else
     cp -rp ppolizei_release/linux32 /opt/javaemus/pixelpol
 fi
+cd $pwddir/
+$pwddir/../commonscripts/createshortcuts.sh pixelpol

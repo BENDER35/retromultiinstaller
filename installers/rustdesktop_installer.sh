@@ -1,4 +1,5 @@
 #/bin/bash
+pwddir=$(pwd)
 toolindex="rustdesk"
 toolversion="1.1.9"
 downloadurl="https://github.com/rustdesk/rustdesk/releases/download"
@@ -10,10 +11,11 @@ elif [[ `uname -m` =~ .*arm.* ]]; then
 else
     end
 fi
-../commonscripts/instalator.sh wget
-../commonscripts/createshortcuts.sh $toolindex
+$pwddir/../commonscripts/instalator.sh wget
 source ../commonscripts/makeopenchangetodir.sh $toolpath
 wget -c $toolurl -O $toolindex.deb
 sudo dpkg -i $toolindex.deb
 sudo apt install -yf
 rm -f $toolindex.deb
+cd $pwddir
+$pwddir/../commonscripts/createshortcuts.sh $toolindex

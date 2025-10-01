@@ -1,7 +1,7 @@
 #/bin/bash
 toolindex="lumi"
-../commonscripts/instalator.sh wget dirmngr ca-certificates software-properties-common gnupg gnupg2 apt-transport-https
-../commonscripts/createshortcuts.sh lumi
+pwddir=$(pwd)
+$pwddir/../commonscripts/instalator.sh wget dirmngr ca-certificates software-properties-common gnupg gnupg2 apt-transport-https
 if [ `uname -m` == "x86_64" ]; then
     downloadurl="https://github.com/Lumieducation/Lumi/releases/download/v0.10.0/Lumi-0.10.0.AppImage"
 elif [ `uname -m` == "i686" ]; then
@@ -16,3 +16,5 @@ fi
 source ../commonscripts/makeopenchangetodir.sh /opt/appimages
 wget -c $downloadurl -O $toolindex.AppImage
 chmod +x $toolindex.AppImage
+cd $pwddir
+$pwddir/../commonscripts/createshortcuts.sh lumi

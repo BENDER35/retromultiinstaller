@@ -11,8 +11,9 @@ else
     exit 1
 fi
 $pwddir/../commonscripts/instalator.sh wget unzip
-$pwddir/../commonscripts/createshortcuts.sh $toolname
-source ../commonscripts/makeopenchangetodir.sh /opt/linuxgames/$toolname
+source $pwddir/../commonscripts/makeopenchangetodir.sh /opt/linuxgames/$toolname
 wget https://apotrisstorage.blob.core.windows.net/binaries/Apotris-v${version}Linux-${arch}.zip -O $toolname.zip
 unzip -xu $toolname.zip
 rm -f $toolname.zip
+cd $pwddir
+$pwddir/../commonscripts/createshortcuts.sh $toolname

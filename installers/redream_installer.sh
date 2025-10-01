@@ -1,4 +1,5 @@
 #/bin/bash
+pwddir=$(pwd)
 toolindex="redream"
 #version="1.5.0"
 version="1.5.0-1133-g03c2ae9"
@@ -10,9 +11,10 @@ elif [[ `uname -m` =~ .*arm.* ]]; then
 else
     end
 fi
-../commonscripts/instalator.sh wget
-../commonscripts/createshortcuts.sh $toolindex
-source ../commonscripts/makeopenchangetodir.sh $toolpath
+$pwddir/../commonscripts/instalator.sh wget
+source $pwddir/../commonscripts/makeopenchangetodir.sh $toolpath
 wget -c $toolurl -O $toolindex.tar.gz
 tar -zxvf $toolindex.tar.gz
 rm -f $toolindex.tar.gz
+cd $pwddir
+$pwddir/../commonscripts/createshortcuts.sh $toolindex

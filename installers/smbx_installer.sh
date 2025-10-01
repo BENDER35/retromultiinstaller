@@ -5,7 +5,6 @@ toolurl="https://github.com/Wohlstand/TheXTech"
 pathdest="/opt/linuxgames"
 pathgame=$HOME"/.PGE_Project/thextech/"
 $pwddir/../commonscripts/instalator.sh wget 7z build-essential gcc g++ git cmake ninja-build libsdl2-dev libpng-dev libjpeg-dev
-$pwddir/../commonscripts/createshortcuts.sh $toolname
 source $pwddir/../commonscripts/makeopenchangetodir.sh $pathdest
 $pwddir/../commonscripts/gitinstaller.sh $toolurl $toolname
 cd $toolname
@@ -26,3 +25,5 @@ rm -f hextech-smbx13-assets-full.7z
 wget -c https://wohlsoft.ru/TheXTech/_downloads/thextech-adventure-of-demo-assets-full.7z
 7z x thextech-adventure-of-demo-assets-full.7z
 rm -f thextech-adventure-of-demo-assets-full.7z
+cd $pwddir
+$pwddir/../commonscripts/createshortcuts.sh $toolname

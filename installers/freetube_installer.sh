@@ -13,8 +13,9 @@ else
     exit 1
 fi
 $pwddir/../commonscripts/instalator.sh wget unzip
-$pwddir/../commonscripts/createshortcuts.sh $toolname
 source ../commonscripts/makeopenchangetodir.sh /opt/appimages
 #https://github.com/FreeTubeApp/FreeTube/releases/download/v0.23.9-beta/freetube-0.23.9-beta-amd64.AppImage
 wget https://github.com/FreeTubeApp/FreeTube/releases/download/v${version}-beta/freetube-${version}-beta-${arch}.AppImage -O $toolname.AppImage
 chmod +x $toolname.AppImage
+cd $pwddir
+$pwddir/../commonscripts/createshortcuts.sh $toolname
