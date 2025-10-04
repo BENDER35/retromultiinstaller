@@ -8,5 +8,6 @@ menu Rare8bits Other 8-bit computers
 menu Arcades Arcades emulation
 menu Consoles Consoles emulation
 menu Multisystem Several systems
+menu RetroCals Calculators emulation
 menu OS Just operating systems
 menu Exit Return to Main Menu

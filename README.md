@@ -104,6 +104,11 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [IZ CP/M](https://github.com/ivanizag/iz-cpm): CP/M systems emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 
+### Calculators
+- [TilEm](https://sourceforge.net/projects/tilem/): Texas Instruments Z80-based graphing calculators emulator & debugger ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+
+
+
 
 ## Games
 ### Power games (you must play)
