@@ -1,6 +1,7 @@
 all CASTools MSX cas tape image manager
 x86|x86_64 CPCDiskXP Amstrad CPC DSK Editor
 all CPCXFS Amstrad CPC DSK file system tool
+all ddosutils Unix Kinns' Dragon DOS Utils
 all Nocart Create CPC+ image cartridge
 all TAPClean Commodore tap to wav fixed convertion
 all Tap2Wav Commodore tap to wav converter
