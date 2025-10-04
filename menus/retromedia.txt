@@ -1,4 +1,5 @@
 all CASTools MSX cas tape image manager
+all CBMconvert Commodore media manager
 x86|x86_64 CPCDiskXP Amstrad CPC DSK Editor
 all CPCXFS Amstrad CPC DSK file system tool
 all ddosutils Unix Kinns' Dragon DOS Utils

@@ -65,12 +65,16 @@ You can see the menus on English or Spanish depending of your locale configurati
 
 
 ### Consoles
+- [Ares](https://github.com/ares-emulator/ares): Atari, Nintendo, Sega, Sony, NEC, SNK, Microsoft, Coleco, Bandai & Benesse emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [BlastEm](https://www.retrodev.com/blastem/): Sega Genesis/Mega Drive, Master System & Game Gear emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [DeSmuME](http://desmume.org/): Nintendo DS. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Dolphin](https://github.com/dolphin-emu/dolphin): WII & Game Cube emulator. ![From package](./resources/images/icons/package.png)
 - [DuckStation](https://github.com/stenzek/duckstation): Playstation. ![From package](./resources/images/icons/package.png)
 - [GearColeco](https://github.com/drhelius/Gearcoleco): Coleco. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Mednafen](https://mednafen.github.io/): Several consoles emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [mGBA](https://mgba.io/): Game Boy advaced emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Mupen64](https://www.mupen64plus.org/): N64 emulator. ![From package](./resources/images/icons/package.png)
+- [Nestopia](https://nestopia.sourceforge.net/): NES/Famicom emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Osmose](https://segaretro.org/Osmose): Several consoles emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [PCSXR](https://github.com/iCatButler/pcsxr): Playstation. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [PCSX2](https://pcsx2.net/): Playstation II ![From package](./resources/images/icons/package.png)
@@ -93,7 +97,8 @@ You can see the menus on English or Spanish depending of your locale configurati
 
 
 ### Just OS emulators
-- [Dosbox](https://www.dosbox.com/): DOS systems emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [DOSBox](https://www.dosbox.com/): DOS systems emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [DOSBox-X](https://dosbox-x.com/): enhaced fork of DOSBox. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [WINE](https://www.winehq.org/): Windows instruction interpreter. ![From package](./resources/images/icons/package.png)
 - [ANSI CP/M](https://github.com/z88dk/cpm): CP/M systems emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [IZ CP/M](https://github.com/ivanizag/iz-cpm): CP/M systems emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
@@ -299,7 +304,8 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 ### Retro media managers
 - [CasTools](https://github.com/lunderhage/c64tapedecode): MSX cas tape images converter. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [c64tapedecode](https://github.com/lunderhage/c64tapedecode): Commodore tape images converter.  ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [CPCDiskXP](http://www.cpcmania.com/cpcdiskxp/cpcdiskxp.htm): Amstrad CPC real disks and DSK manager. ![Runs with wine](./resources/images/icons/wine.png)
+- [Marble maps](https://marble.kde.org/): OpenStreetMap viewer. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [cbmconvert](https://www.zimmers.net/anonftp/pub/cbm/crossplatform/converters/unix/cbmconvert.html): Commodore 64 media manager. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [CPCXFS](http://cpctech.cpc-live.com/download.html): Amstrad CPC DSK manager. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Kinns' Dragon DOS Utils](https://github.com/pulkomandy/ddosutils): Utilities designed to handle Dragon DOS floppy disks ![From source](./resources/images/icons/source.png)
 - [mtfuji's tap2wav](https://github.com/mtfuji/tap2wav): Manage Sharp X1G tape images. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)

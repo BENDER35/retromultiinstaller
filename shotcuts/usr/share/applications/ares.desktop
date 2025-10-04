@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=ares
+Comment=Consoles emulator
+Comment[es]=Emulador de varias consolas
+Exec=ares
+Icon=ares
+Terminal=false
+Type=Application
+Categories=Emulator;

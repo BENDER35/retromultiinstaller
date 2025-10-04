@@ -1,0 +1,16 @@
+<!DOCTYPE Menu PUBLIC "-//freedesktop//DTD Menu 1.0//EN"
+    "http://www.freedesktop.org/standards/menu-spec/menu-1.0.dtd">
+<Menu>
+    <Name>Applications</Name>
+    <Menu>
+         <Name>Emulators</Name>
+         <Directory>emulators.directory</Directory>
+         <Menu>
+           <Name>Consoles</Name>
+           <Directory>consoles.directory</Directory>
+           <Include>
+             <Filename>mgba.desktop</Filename>
+           </Include>
+         </Menu>
+     </Menu>
+</Menu>

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=blastem
+Comment=SEGA Emulator
+Comment[es]=Emulador de consolas SEGA
+Exec=blastem
+Icon=blastem
+Terminal=false
+Type=Application
+Categories=Emulator;

@@ -1,8 +1,12 @@
 all DeSmuME Nintendo DS emulator
+all ARESemu Several consoles emulator
+all BlastEm SEGA consoles emulator
 x86_64 DuckStation Playstation emulator
 x86_64 Dolphin WII/GameCube emulator
 all GearColeco Coleco emulator
 all Mednafen Multisystem emulator
+all Nestopia NES/Famicom emulator
+all mGBA Gameboy Advanced emulator
 x86|x86_64 Mupen64plus Nintendo 64 emulator
 all Osmose SEGA Master System emulator
 all PCSXR Playstation emulator
