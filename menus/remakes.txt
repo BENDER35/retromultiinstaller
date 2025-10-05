@@ -7,6 +7,7 @@ all pcMaziacs Remake PC from ZX Spectrum version
 all RocksNDiamonds Boulder Dash clone
 all SMKClone Super Mario Kart clone
 all SMBX Super Mario Bros clone
+all StuntCarRemake Stun Car remake
 all HoH Head Over Hells remake
 all HoracioES Horacio Esquiador
 all Hurrican Turrican clone

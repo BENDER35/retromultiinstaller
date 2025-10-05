@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Stunt Car remake
+Comment=Stunt Car GPL remake
+Comment[es]=Remake GPL de Stunt Car
+Exec=/opt/linuxgames/stuntcarremake/stuntcarracer -f
+Path=/opt/linuxgames/stuntcarremake
+Categories=Game;
+Icon=stuntcarremake
