@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Encoding=UTF-8
+Name=ArcEm (Acorn Archimedes)
+Comment=Acorn Archimedes Emulator
+Comment[es]=Emulador de Acorn Archimedes
+Icon=arcem
+Exec=/opt/linuxemus/arcem/arcem
+Path=/opt/linuxemus/arcem
+Terminal=false

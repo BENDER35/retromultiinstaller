@@ -1,4 +1,5 @@
 menu Amstrad Amstrad CPC/PCW
+menu Acorn Acorn computers
 menu Apple Apple computers
 menu Atari Atari computers & consoles
 menu Commodore Commodore computers

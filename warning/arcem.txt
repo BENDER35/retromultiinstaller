@@ -1,0 +1,4 @@
+ARCEm (Acorn Archimedes emulator) installed!
+============================================
+
+Need rom file with Risc OS renamed as 'ROM' to work.

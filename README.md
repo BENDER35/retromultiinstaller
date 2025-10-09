@@ -9,6 +9,11 @@ You can see the menus on English or Spanish depending of your locale configurati
 
 
 ## Emulators included
+### Acorn
+- [ArcEm)](https://github.com/ArcEm-emu/ArcEm): Acorn Archimedes emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [RPCEmu](https://www.marutan.net/rpcemu): Acorn Risc PC emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+
+
 ### Amstrad
 - [ACE-DL](http://www.roudoudou.com/ACE-DL/): Amstrad CPC emulator. ![Pure binary](./resources/images/icons/binary.png)
 - [Arnold (by Rofl0r)](https://github.com/rofl0r/arnold): Amstrad CPC emulator (Rofl0r's fork of Arnold). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Encoding=UTF-8
+Name=RPCEmu (Acorn Risc PC)
+Comment=Acorn Risc Emulator
+Comment[es]=Emulador de Acorn Risc
+Icon=rpcemu
+Exec=/opt/linuxemus/rpcemu/rpcemu-recompiler
+Path=/opt/linuxemus/rpcemu
+Terminal=false
