@@ -3,14 +3,18 @@
 <Menu>
     <Name>Applications</Name>
     <Menu>
-         <Name>Emulators</Name>
-         <Directory>emulators.directory</Directory>
-         <Menu>
-           <Name>Retro Tools</Name>
-           <Directory>retrotools.directory</Directory>
-           <Include>
-             <Filename>bbcbasic.desktop</Filename>
-           </Include>
-         </Menu>
-     </Menu>
+        <Name>Emulators</Name>
+        <Directory>emulators.directory</Directory>
+        <Menu>
+           <Name>Acorn</Name>
+           <Directory>acorn.directory</Directory>
+               <Menu>
+                   <Name>Retro Tools</Name>
+                   <Directory>retrotools.directory</Directory>
+                   <Include>
+                       <Filename>bbcbasic.desktop</Filename>
+                   </Include>
+               </Menu>
+        </Menu>
+    </Menu>
 </Menu>

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Encoding=UTF-8
+Name=B-Em (BBC Micro)
+Comment=BBC Micro Emulator
+Comment[es]=Emulador de BBC Micro
+Icon=b-em
+Exec=b-em
+Terminal=false

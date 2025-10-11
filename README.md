@@ -10,7 +10,8 @@ You can see the menus on English or Spanish depending of your locale configurati
 
 ## Emulators included
 ### Acorn
-- [ArcEm)](https://github.com/ArcEm-emu/ArcEm): Acorn Archimedes emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [ArcEm](https://github.com/ArcEm-emu/ArcEm): Acorn Archimedes emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [B-Em](https://b-em.bbcmicro.com/): BBC Micro emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [RPCEmu](https://www.marutan.net/rpcemu): Acorn Risc PC emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 
