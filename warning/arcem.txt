@@ -1,4 +1,12 @@
 ARCEm (Acorn Archimedes emulator) installed!
 ============================================
 
-Need rom file with Risc OS renamed as 'ROM' to work.
+ARCem only work in you have ROM file with Risc OS 3.11.
+
+If you get a file varios files like this:
+IC24.ROM  IC25.ROM  IC26.ROM  IC27.ROM
+
+You must combine in one with this command:
+cat IC*.ROM > ROM
+
+Copy ROM file in the same folder you have ARCem emulator.
