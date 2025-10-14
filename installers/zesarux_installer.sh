@@ -9,8 +9,8 @@ if ["$versionpack" == ""]; then
     versionpack="12.1"
 fi
 echo "ZESarUX $versionpack"
-$pwddir/../commonscripts/instalator.sh git build-essential libsdl1.2-dev libsdl2-dev libncurses-dev libncurses5-dev libaal-dev libcaca-dev wget
-#Desde codigo del raiz del proyecto
+$pwddir/../commonscripts/instalator.sh git build-essential git gcc make libncurses-dev libssl-dev xorg-dev libpulse-dev libsndfile1-dev libasound2-dev wget
+#Desde codigo del github del proyecto (metodo NO recomendado por el autor porque son versiones de prueba).
 #$pwddir/../commonscripts/gitinstaller.sh https://github.com/chernandezba/zesarux
 #Desde el código comprimido en releases
 wget -c https://github.com/chernandezba/zesarux/releases/download/ZEsarUX-$versionpack/ZEsarUX_src-$versionpack.tar.gz -O $software.tar.gz
