@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Encoding=UTF-8
+Name=Obsidian
+Comment=Markdown editor
+Comment[es]=Editor de bóveda de archivos markdown
+Icon=obsidian
+Exec=/opt/appimages/obsidian.AppImage
+Terminal=false
+Categories=Office;

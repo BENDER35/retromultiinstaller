@@ -2,6 +2,7 @@ x86_64 Autofirma Spanish electronic signature
 all DesktopCal Calendar generator
 x86|x86_64 DrawIO Diagrams editor
 all GhostXPS Convert OXPS files to PDF
+x86_64|aarch64 Obsidian Visual markdown editor
 all PDFMixTool Spit/merge/rotate/mix PDF files
 x86|x86_64 PencilProject Make Mockups
 menu Exit Return to Main Menu

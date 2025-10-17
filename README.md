@@ -245,6 +245,7 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 
 ## Office automation
 - [Autofirma](https://firmaelectronica.gob.es/ciudadanos/descargas): Spanish electronic signature. ![From package](./resources/images/icons/package.png)
+- [Obsidian](https://obsidian.md/): Visual markdown editor. ![Pure binary](./resources/images/icons/binary.png) ![Raspian 64 compatible](./resources/images/icons/raspbian64.png)
 - [DesktopCal Calendar generator](https://github.com/hvianna): DesktopCal Calendar generator for Firefox. ![From source](./resources/images/icons/source.png)
 - [Draw.io](https://app.diagrams.net/): Diagrams editor. ![Pure binary](./resources/images/icons/binary.png)
 - [GhostXPS](https://github.com/ArtifexSoftware/ghostpdl-downloads/releases): Convert OXPS files to PDF. ![Pure binary](./resources/images/icons/binary.png)
