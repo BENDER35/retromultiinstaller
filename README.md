@@ -283,8 +283,9 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 ## Network tools
 - [Angry IP Scanner](https://angryip.org): Discover devices and computer in your local network. ![From package](./resources/images/icons/package.png)
 - [AnyDesk](https://anydesk.com): Remote desktop. ![Pure binary](./resources/images/icons/binary.png)
-- [Brave browser](https://brave.com/): Alternative web browser focused in privacy and avoid adventisements. ![Pure binary](./resources/images/icons/binary.png)
 - [Ásbrú Connection Manager](https://www.asbru-cm.net): Remote terminal sessions organizer. ![From package](./resources/images/icons/package.png)
+- [Brave browser](https://brave.com/): Alternative web browser focused in privacy and avoid adventisements. ![Pure binary](./resources/images/icons/binary.png)
+- [LibreWolf](https://librewolf.net/): A custom version of Firefox, focused on privacy, security and freedom. ![From package](./resources/images/icons/package.png) ![Raspian 64 compatible](./resources/images/icons/raspbian64.png)
 - [Marble maps](https://marble.kde.org/): OpenStreetMap viewer. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Google Chrome](https://www.google.com/intl/es_es/chrome): Google Chrome web browser. ![From package](./resources/images/icons/package.png)
 - [Rust Desktop](https://github.com/rustdesk/rustdesk): FOSS Remote desktop. ![Pure binary](./resources/images/icons/binary.png)
