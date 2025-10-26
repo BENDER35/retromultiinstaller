@@ -277,6 +277,7 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 - [MultiBootUSB](https://github.com/mbusb/multibootusb): Install several systems in one pendrive. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Raspberry pi imager](https://www.raspberrypi.com/software/): Burn raspberry pi images in microSD in your GNU/Linux PC. ![From package](./resources/images/icons/package.png)
 - [Ventoy](https://github.com/ventoy): create bootable USB drive for ISO/WIM/IMG/VHD(x)/EFI files. ![From package](./resources/images/icons/package.png)
+- [Virtual Machine Manager](https://virt-manager.org/): Manager KVM/QEMU virtual machines. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Tesseract OCR](https://github.com/tesseract-ocr): OCR from console. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 

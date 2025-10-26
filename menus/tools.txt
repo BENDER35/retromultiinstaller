@@ -6,4 +6,5 @@ x86|x86_64 SQLYog SQLYog Community
 all SunFlower Double panel file explorer
 x86|x86_64 Ventoy Multisystem bootable USB drive
 all Teseract Teseract OCR + ImageMagik
+all VirtManager front-end for KVM/Qemu
 menu Exit Return to Main Menu
