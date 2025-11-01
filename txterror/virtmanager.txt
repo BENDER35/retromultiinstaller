@@ -1,0 +1,8 @@
+ERROR in Virtual Manager
+========================
+
+Virtualizacion NOT supported
+
+OR
+
+KVM not available.

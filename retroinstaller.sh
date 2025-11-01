@@ -33,7 +33,7 @@ while true; do
         echo ">>> Installing ${seleccion}..."
         cd tmp
         ../installers/${seleccion}_installer.sh
-        ../commonscripts/warninggen.sh ${seleccion}
+        ../commonscripts/infogen.sh ${seleccion} $?
         cd ..
     fi
 done
