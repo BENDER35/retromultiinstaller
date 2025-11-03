@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Terminal=false
+Exec=/opt/appimages/friction.AppImage
+Path=/opt/appimages
+Name=Friction graphics
+Comment=Motion graphics application, vector and raster animations.
+Comment[es]=Aplicación de animación, vectorizado y raster
+Icon=friction
+Categories=AudioVideo;
