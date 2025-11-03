@@ -232,6 +232,7 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 ## Multimedia
 - [Audacium](https://github.com/SartoxOnlyGNU/audacium): Audacity fork without telemetry. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Beeper support](https://malagaoriginal.blogspot.com/2019/06/volver-usar-tu-altavoz-interno-con-beep.html). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Edconv](https://github.com/edneyosf/Edconv): A user-friendly FFmpeg GUI. ![Appimage package binary](./resources/images/icons/appimage.png) ![Raspian 64 bit compatible](./resources/images/icons/raspbian64.png)
 - [FreeTube](https://github.com/FreeTubeApp/FreeTube): Great Youtube Viewer. ![Appimage package binary](./resources/images/icons/appimage.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [K3B](https://apps.kde.org/es/k3b): Burning CD/DVD/BR software. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [LosslessCut](https://mifi.no/losslesscut/): The Swiss Army Knife of Lossless Video/Audio Editing ![AppImage binary](./resources/images/icons/appimage.png)

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Terminal=false
+Exec=/opt/appimages/edconv.AppImage
+Path=/opt/appimages
+Name=Edconv
+Comment=A user-friendly FFmpeg GUI
+Comment[es]=Interfaz amigable para FFmpeg
+Icon=edconv
+Categories=AudioVideo;

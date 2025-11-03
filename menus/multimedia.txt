@@ -1,5 +1,6 @@
 all Audacium Audacity fork without telemetry
 all Beeper Activate internal speaker beep
+x86_64|aarch64 Edconv A user-friendly FFmpeg GUI
 x86_64|aarch64|armv7l FreeTube Great YouTube viewer
 all K3B K3B DVD/CD burner
 x86|x86_64 LosslessCut Cut and join videos
