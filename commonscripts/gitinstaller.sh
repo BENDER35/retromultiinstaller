@@ -14,10 +14,19 @@ if [ -n "$1" ]; then
     fi
     if [ -d "$destination" ]; then
         cd "$destination"
-        git pull
+        GIT_TERMINAL_PROMPT=0 git pull
+        if [ $? -ne 0 ]; then
+            echo "fatal: NO git in $origin" > /tmp/rmierror.txt
+            exit 1
+        fi
     else
-        git clone $options $origin $destination
+        GIT_TERMINAL_PROMPT=0 git clone $options $origin $destination
+        if [ $? -ne 0 ]; then
+            echo "fatal: NOT found $origin" > /tmp/rmierror.txt
+            exit 1
+        fi
     fi
 else
-    exit ERRCODE "ERROR: No parameters found."
+    echo "ERROR: No parameters found."
+    exit 1
 fi

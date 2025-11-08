@@ -32,7 +32,7 @@ while true; do
         clear
         echo ">>> Installing ${seleccion}..."
         cd tmp
-        ../installers/${seleccion}_installer.sh
+        ../installers/${seleccion}_installer.sh 2>/tmp/rmierror.txt
         ../commonscripts/infogen.sh ${seleccion} $?
         cd ..
     fi
