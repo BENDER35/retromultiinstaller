@@ -16,7 +16,7 @@ elif [ `uname -m` == "i686" ]; then
     ../commonscripts/createshortcuts.sh $toolindex
     echo "Instaling RVM for 32 bits.."
 else
-    echo "ERROR: RVM doen't support this architecture by the moment."
+    ../commonscripts/errorlast.sh "ERROR: RVM doen't support this architecture by the moment."
     exit
 fi
 wget $downloadurl -O $toolindex.zip

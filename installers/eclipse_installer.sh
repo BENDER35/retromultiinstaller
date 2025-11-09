@@ -6,7 +6,7 @@ if [ `uname -m` == "x86_64" ]; then
 elif [ `uname -m` == "aarch64" ]; then
     toolurl="https://ftp.acc.umu.se/mirror/eclipse.org/oomph/epp/2025-09/M1/eclipse-inst-jre-linux-aarch64.tar.gz"
 else
-    echo "ERROR: Eclipse doen't support this architecture by the moment."
+    $pwddir/../commonscripts/errorlast.sh "ERROR: Eclipse doen't support this architecture by the moment."
     exit
 fi
 $pwddir/../commonscripts/instalator.sh wget default-jre

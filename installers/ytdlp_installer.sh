@@ -8,8 +8,8 @@ elif [ `uname -m` == "aarch64" ]; then
 elif [ `uname -m` == "i686" ]; then
     downloadurl="https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_linux_armv7l"
 else
-    echo "ERROR: RVM doen't support this architecture by the moment."
-    exit
+    $pwddir/../commonscripts/errorlast.sh "ERROR: RVM doen't support this architecture by the moment."
+    exit 1
 fi
 wget -c $downloadurl -O $tool
 sudo mv -f $tool /usr/local/bin/

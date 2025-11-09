@@ -5,7 +5,7 @@ version="0.9.6.1"
 if [ `uname -m` == "x86_64" ]; then
     arch="x86_64"
 else
-    echo "ERROR: Friction graphics does NOT support this architecture by the moment."
+    $pwddir/../commonscripts/errorlast.sh "ERROR: Friction graphics does NOT support this architecture by the moment."
     exit 1
 fi
 $pwddir/../commonscripts/instalator.sh wget unzip

@@ -9,7 +9,7 @@ elif [ `uname -m` == "x86" ]; then
 elif [ `uname -m` == "aarch64" ]; then
     utilurl="https://sourceforge.net/projects/penguins-eggs/files/Packages/debs/old/penguins-eggs_10.1.1-18_arm64.deb"
 else
-    echo "ERROR: Eggs doen't support this architecture by the moment."
+    ../commonscripts/errorlast.sh "ERROR: Eggs doen't support this architecture by the moment."
     exit
 fi
 wget -c $utilurl -O $utilindex.deb

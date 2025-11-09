@@ -7,7 +7,7 @@ if [ `uname -m` == "x86_64" ]; then
 elif [ `uname -m` == "aarch64" ]; then
     arch="arm64"
 else
-    echo "ERROR: Apotris does NOT support this architecture by the moment."
+    $pwddir/../commonscripts/errorlast.sh "ERROR: Apotris does NOT support this architecture by the moment."
     exit 1
 fi
 $pwddir/../commonscripts/instalator.sh wget unzip

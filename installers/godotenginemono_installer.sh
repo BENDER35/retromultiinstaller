@@ -12,7 +12,7 @@ elif [ `uname -m` == "aarch64" ]; then
 elif [ `uname -m` == "armv7l" ]; then
     arch="arm32"
 else
-    echo "ERROR: Godot Engine Mono does NOT support this architecture by the moment."
+    $pwddir/../commonscripts/errorlast.sh "ERROR: Godot Engine Mono does NOT support this architecture by the moment."
     exit 1
 fi
 $pwddir/../commonscripts/instalator.sh wget unzip

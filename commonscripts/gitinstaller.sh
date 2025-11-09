@@ -22,7 +22,7 @@ if [ -n "$1" ]; then
     else
         GIT_TERMINAL_PROMPT=0 git clone $options $origin $destination
         if [ $? -ne 0 ]; then
-            echo "fatal: NOT found $origin" > /tmp/rmierror.txt
+            ../commonscripts/errorlast.sh "fatal: NOT found $origin"
             exit 1
         fi
     fi

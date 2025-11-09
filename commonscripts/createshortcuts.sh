@@ -37,10 +37,10 @@ if [ -n "$1" ]; then
         sudo update-desktop-database
         xdg-desktop-menu forceupdate --mode system
     else
-        echo "ERROR: No exec found."
+        ../commonscripts/errorlast.sh "ERROR: No exec found."
         exit 1
     fi
 else
-    echo "ERROR: No parameters found."
+    ../commonscripts/errorlast.sh "ERROR: No parameters found."
     exit 1
 fi

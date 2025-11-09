@@ -10,7 +10,8 @@ elif [[ `uname -m` =~ .*arm.* ]]; then
 elif [ `uname -m` == "aarch64" ]; then
     downloadurl="https://download.teamviewer.com/download/linux/teamviewer_armhf.deb"
 else
-    exit ERRCODE "ERROR: TeamViewer doen't support this architecture by the moment."
+    $pwddir/../commonscripts/errorlast.sh "ERROR: TeamViewer doen't support this architecture by the moment."
+    exit 1
 fi
 wget -c $downloadurl -O $toolindex.deb
 sudo dpkg -i $toolindex.deb

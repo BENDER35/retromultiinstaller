@@ -13,7 +13,7 @@ elif [ $arch == "aarch64" ]; then
 elif [ $arch == "armv7l" ]; then
     downloadurl="https://git.disroot.org/nevat/abbayedesmorts-godot/releases/download/1.1.0/abbayedesmorts-godot-1.1.0-linux-x86_32"
 else
-    echo "ERROR: $gamefullname doen't support this architecture by the moment."
+    ../commonscripts/errorlast.sh "ERROR: $gamefullname does NOT support this architecture by the moment."
     exit
 fi
 ../commonscripts/createshortcuts.sh $gamelabel

@@ -9,7 +9,7 @@ elif [ `uname -m` == "aarch64" ]; then
 elif [ `uname -m` == "armv7l" ]; then
     arch="armv7l"
 else
-    echo "ERROR: Freetube does NOT support this architecture by the moment."
+    $pwddir/../commonscripts/errorlast.sh "ERROR: Freetube does NOT support this architecture by the moment."
     exit 1
 fi
 $pwddir/../commonscripts/instalator.sh wget unzip

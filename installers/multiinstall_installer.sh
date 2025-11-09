@@ -16,7 +16,8 @@ ejecutables=$(dialog --checklist $backtitle $height $width $height $opciones 2>&
 numejecutables=$(echo $ejecutables | wc -w)
 clear
 if [ $numejecutables -eq 0 ]; then
-    exit ERRCODE "ERROR: No items selected."
+    ../commonscripts/errorlast.sh "ERROR: No items selected."
+    exit 1
 fi
 for ejecutable in $ejecutables; do
     instalador=$(echo $ejecutable | tr '[:upper:]' '[:lower:]')

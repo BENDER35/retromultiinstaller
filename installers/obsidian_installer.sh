@@ -7,7 +7,7 @@ if [ `uname -m` == "x86_64" ]; then
 elif [ `uname -m` == "aarch64" ]; then
     url="https://github.com/obsidianmd/obsidian-releases/releases/download/v${version}/Obsidian-${version}-arm64.AppImage"
 else
-    echo "ERROR: Obsidian does NOT support this architecture by the moment."
+    $pwddir/../commonscripts/errorlast.sh "ERROR: Obsidian does NOT support this architecture by the moment."
     exit 1
 fi
 $pwddir/../commonscripts/instalator.sh wget unzip

@@ -7,7 +7,7 @@ elif [ `uname -m` == "aarch64" ]; then
 elif [ `uname -m` == "armv7l" ]; then
     arch="amdhf"
 else
-    echo "ERROR: Vivaldi doen't support this architecture by the moment."
+    $pwddir/../commonscripts/errorlast.sh "ERROR: '$0' doen't support this architecture by the moment."
     exit
 fi
 ../commonscripts/instalator.sh wget
