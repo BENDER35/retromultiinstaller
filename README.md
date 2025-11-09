@@ -71,8 +71,8 @@ You can see the menus on English or Spanish depending of your locale configurati
 
 
 ### Consoles
-- [Ares](https://github.com/ares-emulator/ares): Atari, Nintendo, Sega, Sony, NEC, SNK, Microsoft, Coleco, Bandai & Benesse emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [BlastEm](https://www.retrodev.com/blastem/): Sega Genesis/Mega Drive, Master System & Game Gear emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Ares](https://github.com/ares-emulator/ares): Atari, Nintendo, Sega, Sony, NEC, SNK, Microsoft, Coleco, Bandai & Benesse emulator. ![From package](./resources/images/icons/package.png)
+- [BlastEm](https://www.retrodev.com/blastem/): Sega Genesis/Mega Drive, Master System & Game Gear emulator. ![From package](./resources/images/icons/package.png)
 - [DeSmuME](http://desmume.org/): Nintendo DS. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Dolphin](https://github.com/dolphin-emu/dolphin): WII & Game Cube emulator. ![From package](./resources/images/icons/package.png)
 - [DuckStation](https://github.com/stenzek/duckstation): Playstation. ![From package](./resources/images/icons/package.png)
