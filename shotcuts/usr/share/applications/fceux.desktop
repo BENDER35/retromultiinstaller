@@ -1,0 +1,24 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=FCE Ultra X
+GenericName=NES/Famicom emulator
+GenericName[es]=Emulador NES/Famicom
+NoDisplay=false
+Comment=Emulate NES ROMs
+Comment[es]=Emula NES ROMs
+Exec=/usr/games/fceux %f
+Icon=fceux
+Terminal=false
+MimeType=application/x-nes-rom
+Categories=Emulator;
+Encoding=UTF-8
+Actions=Fullscreen;DefaultConfig;
+[Desktop Action Fullscreen]
+Name=Open in Fullscreen
+Exec=fceux -f 1
+OnlyShowIn=Unity
+[Desktop Action DefaultConfig]
+Name=Start With the Default Configuration
+Exec=fceux --no-config 1
+OnlyShowIn=Unity

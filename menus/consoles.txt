@@ -3,6 +3,7 @@ x86_64 ARESemu Several consoles emulator
 x86_64 BlastEm SEGA consoles emulator
 x86_64 DuckStation Playstation emulator
 x86_64 Dolphin WII/GameCube emulator
+all FCEUX NES/Famicon/FDS/Dendy emulator
 all GearColeco Coleco emulator
 all Mednafen Multisystem emulator
 all Nestopia NES/Famicom emulator
