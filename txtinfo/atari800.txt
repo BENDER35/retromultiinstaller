@@ -1,0 +1,14 @@
+Atari800 emulator installed!
+============================
+
+Roms you need must copy to:
+
+- ATARIOSA.ROM
+- ATARIOSB.ROM
+- ATARIXL.ROM
+- ATARIBAS.ROM
+- 5200.ROM
+Define configuration in $HOME/.atari800.cfg
+
+More information about configuration: 
+/usr/share/doc/atari800/atari800.cfg

@@ -1,2 +1,3 @@
+all Atari800 Atari 8bit machines emulator
 all Hatari Atari ST emulator
 menu Exit Return to Emulators Menu
