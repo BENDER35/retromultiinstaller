@@ -10,8 +10,8 @@ if [ -n "$1" ]; then
     pathdesktop="../shotcuts/usr/share/applications/$1.desktop"
     pathmenu="../shotcuts/etc/xdg/menus/applications-merged/$1.menu"
     pathpixmap="../shotcuts/usr/share/pixmaps/$1.png"
-    pathbin=$(grep "Path=" $pathdesktop | cut -d= -f2)
-    execbin=$(grep "Exec=" $pathdesktop | cut -d= -f2 | cut -d" " -f1)
+    pathbin=$(grep -m 1 "Path=" $pathdesktop | cut -d= -f2)
+    execbin=$(grep -m 1 "Exec=" $pathdesktop | cut -d= -f2 | cut -d" " -f1)
     # add route if pathbin exists and execbin is just the filename
     if [[ -n "$pathbin" && "$execbin" != */* ]]; then
         execbin="$pathbin/$execbin"
