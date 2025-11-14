@@ -1,0 +1,5 @@
+VirtualBoyAdvance emulator installed!
+=====================================
+
+Type "VisualBoyAdvance" for help.
+
