@@ -134,6 +134,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [Abbaye des morts](https://git.disroot.org/nevat/abbayedesmorts-godot/releases): GPL remake made with Godot. ![Pure binary](./resources/images/icons/binary.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Abu Simbel Profanation DeLuxe](https://computeremuzone.com/ficha/598/): Abu Simbel profanation remake. ![Pure binary](./resources/images/icons/binary.png) ![From source](./resources/images/icons/source.png)
 - [Apotris](https://akouzoukos.com/apotris): Advanced Tetris remake. ![Pure binary](./resources/images/icons/binary.png) ![Raspian 64 compatible](./resources/images/icons/raspbian64.png)
+- [Critical Mass](https://github.com/mooflu/critter): Space shoot'em up similar to Galaxian. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Digger](http://digger.org): Digger remake. ![Pure binary](./resources/images/icons/binary.png) ![From source](./resources/images/icons/source.png) ![Raspian 64 compatible](./resources/images/icons/raspbian64.png)
 - [Pacman C](https://github.com/floooh/pacman.c): Pacman remake. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [pcManiacs](http://www.sromero.org/wiki/spectrum/proyectos/pcmaziacs): Maniacs clone. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)

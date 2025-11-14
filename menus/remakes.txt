@@ -1,6 +1,7 @@
 all AbbayMorts Abbaye des morts (GPL Godot version)
 x86|x86_64 AbuSimbel Abu Simbel Profanation DeLuxe Remake
 x86|x86_64|aarch64 Apotris Advanced Tetris Remake
+all CriticalMass Space shootemup (Galaxian style)
 x86|x86_64|aarch64 Digger Digger remake
 all PacmanC Pacman remake
 all pcMaziacs Remake PC from ZX Spectrum version

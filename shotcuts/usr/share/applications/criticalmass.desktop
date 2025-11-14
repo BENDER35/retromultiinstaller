@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=Criticalmass
+Comment=Play a shoot-em-up a la galaxian
+Comment[de]=Spiele ein Shoot ’em up wie Galaxian
+Comment[es]=Juegos de marcianitos estilo Galaxian
+Exec=critter +fullscreen 0
+Icon=critter
+StartupNotify=false
+Terminal=false
+Type=Application
+Categories=Game;ArcadeGame;
+Keywords=shooter;shmup;
