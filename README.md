@@ -173,6 +173,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 ### Engines with shareware/freeware/gnu data
 - [OpenTyrian](https://github.com/opentyrian/opentyrian): Open tyrian engine with game. ![From package](./resources/images/icons/package.png)
 - [Rise of the Triad](https://icculus.org/rott): Rise of the triad engine with shareware game. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Space Cadet pinball clone](https://github.com/k4zmu2a/SpaceCadetPinball): SC Pinball engine. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [The Legend of Zelda: Mystery of Solarus DX](https://www.solarus-games.org/en/games/the-legend-of-zelda-mystery-of-solarus-dx): Zelda games engine, includes one opensource game. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 

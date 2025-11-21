@@ -1,4 +1,5 @@
 all OpenTyrian Native Tyrian Engine
 all ROTT Rise of the Triad Engine
+all SpaceCadet Pinball clone
 all ZeldaSolarus The Legend of Zelda(Solarus)
 menu Exit Return to Games Menu
