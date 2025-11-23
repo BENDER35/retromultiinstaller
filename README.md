@@ -69,6 +69,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 
 ### Arcade
 - [Cannonball](https://github.com/djyt/cannonball): Out Run emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Daphne](https://github.com/DavidGriffith/daphne): First Ever Multiple Arcade Laserdisc Emulator. ![From source](./resources/images/icons/source.png)
 - [MAME](https://mame.net) ![From package](./resources/images/icons/package.png): Arcade machines emulator, legendary. ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 
