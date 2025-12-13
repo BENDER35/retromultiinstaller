@@ -2,7 +2,7 @@
 Version=1.0
 Type=Application
 Terminal=false
-Exec=wine /opt/winemus/cpcdiskxp/cpcdiskxp.exe
+Exec=wine /opt/winemus/cpcdiskxp/CPCDiskXP.exe
 Path=/opt/winemus/cpcdiskxp
 Name=CPCDiskXP
 Comment=Amstrad CPC image converter
