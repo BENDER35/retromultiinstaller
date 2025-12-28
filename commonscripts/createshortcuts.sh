@@ -14,7 +14,10 @@ if [ -n "$1" ]; then
     execbin=$(grep -m 1 "Exec=" $pathdesktop | cut -d= -f2 | cut -d" " -f1)
     # add route if pathbin exists and execbin is just the filename
     if [[ -n "$pathbin" && "$execbin" != */* ]]; then
-        execbin="$pathbin/$execbin"
+        excluidos="wine env"
+        if ! [[ " $excluidos " =~ " $execbin " ]]; then
+            execbin="$pathbin/$execbin"
+        fi
     fi
     if command -v "$execbin" >/dev/null 2>&1; then
         echo "Find command $execbin ..."
