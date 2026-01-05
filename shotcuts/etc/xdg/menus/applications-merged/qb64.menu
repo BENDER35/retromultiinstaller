@@ -9,7 +9,7 @@
            <Name>Retro Tools</Name>
            <Directory>retrotools.directory</Directory>
            <Include>
-             <Filename>qb64</Filename>
+             <Filename>qb64.desktop</Filename>
            </Include>
          </Menu>
      </Menu>

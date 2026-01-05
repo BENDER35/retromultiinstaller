@@ -1,10 +1,10 @@
 [Desktop Entry]
-Version=1.0
 Type=Application
-Terminal=false
+Encoding=UTF-8
+Name=CPCDiskXP
+Icon=cpcdiskxp
 Exec=wine /opt/winemus/cpcdiskxp/CPCDiskXP.exe
 Path=/opt/winemus/cpcdiskxp
-Name=CPCDiskXP
+Terminal=false
 Comment=Amstrad CPC image converter
 Comment[es]=Conversor de imagenes para Amstrad CPC
-Icon=cpcdiskxp

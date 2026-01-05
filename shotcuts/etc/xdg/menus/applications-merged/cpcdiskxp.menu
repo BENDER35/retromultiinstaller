@@ -12,7 +12,7 @@
                 <Name>Retro Tools</Name>
                 <Directory>retrotools.directory</Directory>
                 <Include>
-                    <Filename>unipixelviewer.desktop</Filename>
+                    <Filename>cpcdiskxp.desktop</Filename>
                 </Include>
             </Menu>
         </Menu>
