@@ -1,7 +1,7 @@
 #/bin/bash
 toolname="freetube"
 pwddir=$(pwd)
-version="0.23.12"
+version="0.23.13"
 if [ `uname -m` == "x86_64" ]; then
     arch="amd64"
 elif [ `uname -m` == "aarch64" ]; then
@@ -14,7 +14,6 @@ else
 fi
 $pwddir/../commonscripts/instalator.sh wget unzip
 source ../commonscripts/makeopenchangetodir.sh /opt/appimages
-#https://github.com/FreeTubeApp/FreeTube/releases/download/v0.23.9-beta/freetube-0.23.9-beta-amd64.AppImage
 wget https://github.com/FreeTubeApp/FreeTube/releases/download/v${version}-beta/freetube-${version}-beta-${arch}.AppImage -O $toolname.AppImage
 chmod +x $toolname.AppImage
 cd $pwddir
