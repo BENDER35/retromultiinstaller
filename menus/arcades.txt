@@ -1,4 +1,5 @@
 all Cannonball Out Run Arcade emulator
 x86_64 Daphne Multiple Arcade Laserdisc emulator (unix console)
+x86_64|aarch64 Es-De EmulationStation Desktop Edition
 all MAME Multi Arcade Machine emulator
 menu Exit Return to Emulators Menu

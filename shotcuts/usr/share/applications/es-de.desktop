@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Terminal=false
+Exec=/opt/appimages/es-de.AppImage
+Path=/opt/appimages
+Name=ES DE
+Comment=EmulationStation Desktop Edition
+Icon=es-de
