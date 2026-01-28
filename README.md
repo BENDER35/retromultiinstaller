@@ -201,7 +201,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [BMP2LDraw](https://www.dropbox.com/s/a82giwfiof15ld5/bmp2ldraw.zip?dl=1): Make labels from BMP files to LDraw pieces. ![Runs with wine](./resources/images/icons/wine.png)
 - [LDDesignPad](https://sourceforge.net/projects/lddp): LDraw text editor (Windows using wine).  ![Runs with wine](./resources/images/icons/wine.png)
 - [LD4Studio](http://www.ld4dstudio.nl): LDraw animation (Windows using wine).  ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [LDCad](http://www.melkert.net/LDCad): LDraw editor (native).  ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [LDCad](http://www.melkert.net/LDCad): LDraw editor (native). ![Pure binary](./resources/images/icons/binary.png)
 - [LDPartEditor](https://nilsschmidt1337.github.io/ldparteditor/). Ldraw pieces editor. ![From source](./resources/images/icons/source.png)
 - [Proa text generator](https://www.dropbox.com/s/rgtxppi4wh6ivcq/proa.html?dl=1): Make bow text for TENTE boats as LDraw pieces.  ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [STL2Dat CP](https://github.com/ondratu/stl2dat-cp): stl2dat cross platform converter. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)

@@ -1,11 +1,10 @@
 [Desktop Entry]
-Encoding=UTF-8
-Version=1.0
 Type=Application
-Terminal=false
-Exec=/opt/ldraw/software/ldcad/LDCad
-Path=/opt/ldraw/software/ldcad
-Name=LCad
+Encoding=UTF-8
+Name=LDCad
 Comment=LDraw editor
 Comment[es]=Editor LDraw de modelos LEGO/TENTE
 Icon=ldcad
+Exec=/opt/ldraw/software/ldcad/LDCad64
+Path=/opt/ldraw/software/ldcad
+Terminal=false
