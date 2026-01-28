@@ -6,7 +6,7 @@ x86|x86_64 BMP2LDraw Convert BMP labels to LDraw piece
 x86|x86_64 LDDesignPad LDraw text editor
 all LeoCAD Native LDraw editor
 all LD4DStudio Native LDraw editor
-all LDCad Native LDraw editor
+x86|x86_64 LDCad Native LDraw editor
 all LPartEditor LDraw piece editor
 all PovRayWiz2 PovRay Wizard 2
 all ProasGen Generates text in TENTE proa piece
