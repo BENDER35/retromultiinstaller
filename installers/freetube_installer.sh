@@ -1,7 +1,7 @@
 #/bin/bash
 toolname="freetube"
 pwddir=$(pwd)
-version="0.23.13"
+version="0.23.15"
 if [ `uname -m` == "x86_64" ]; then
     arch="amd64"
 elif [ `uname -m` == "aarch64" ]; then
