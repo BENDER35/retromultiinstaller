@@ -1,0 +1,10 @@
+all DeSmuME Nintendo DS emulator
+x86_64 Dolphin WII/GameCube emulator
+all FCEUX NES/Famicon/FDS/Dendy emulator
+all gngb GB/GBC emulator (for unix console)
+all Nestopia NES/Famicom emulator
+all mGBA Gameboy Advance emulator
+x86|x86_64 Mupen64plus Nintendo 64 emulator
+all VisualBoyAdvance GBA emulator (for unix console)
+x86|x86_64 ZSNES SNES emulator
+menu Exit Return to Emulators Menu

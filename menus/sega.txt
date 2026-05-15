@@ -1,0 +1,5 @@
+x86_64 BlastEm SEGA consoles emulator
+all Osmose SEGA Master System emulator
+x86_64|armv7l|aarch64 Redream Dreamcast emulator
+all ReiCast Dreamcast emulator
+menu Exit Return to Emulators Menu

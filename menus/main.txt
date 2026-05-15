@@ -1,6 +1,5 @@
 menu Emulation Install emulators
 menu Games Native games
-menu RetroTools Tools for retro computers
 menu Tente3D Software for Tente 3D
 menu Education Educational Software
 menu Develop Development Software

@@ -1,14 +1,8 @@
-menu Amstrad Amstrad CPC/PCW
-menu Acorn Acorn computers
-menu Apple Apple computers
-menu Atari Atari computers & consoles
-menu Commodore Commodore computers
-menu MSX MSX computers
-menu ZXSpectrum ZX Spectrum
-menu Rare8bits Other 8-bit computers
 menu Arcades Arcades emulation
+menu Computers Old computers emulation
 menu Consoles Consoles emulation
 menu Multisystem Several systems
-menu RetroCals Calculators emulation
 menu OS Just operating systems
+menu RetroTools Tools for retro computers
+menu RetroExp Experimental tools & emulators
 menu Exit Return to Main Menu

@@ -1,4 +1,6 @@
 x86_64 ARAnyM Atari running in any machine
 all Atari800 Atari 8bit machines emulator
 all Hatari Atari ST emulator
+all Stella Atari 2600 emulator
+all VirtualJaguar Atari Jaguar emulator
 menu Exit Return to Emulators Menu
