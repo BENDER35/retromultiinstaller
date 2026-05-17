@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Terminal=false
+Exec=/opt/linuxemus/fbneo/fbneo
+Path=/opt/linuxemus/fbneo
+Name=Final Burn Neo
+Icon=fbneo
+Categories=Emulator;

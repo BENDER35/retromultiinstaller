@@ -1,0 +1,15 @@
+FBNeo installed!
+================
+
+Usage:
+------
+
+cd /opt/linuxemus/fbneogeo
+./fbneo [-cd] [-joy] [-menu] [-novsync] [-integerscale] [-windowscale <num>] [-fullscreen] [-dat] [-autosave] [-nearest] [-linear] [-best] <romname>
+Note the -menu switch does not require a romname
+e.g.: ./fbneo mslug
+e.g.: ./fbneo -windowscale 1 asteroid
+e.g.: ./fbneo -menu -joy
+
+For NeoCD games:
+./fbneo neocdz -cd path/to/ccd/filename.cue (or .ccd)
