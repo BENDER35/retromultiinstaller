@@ -1,3 +1,4 @@
+x86_64 Azahar Azahar Nintendo 3DS emulator
 all DeSmuME Nintendo DS emulator
 x86_64 Dolphin WII/GameCube emulator
 all FCEUX NES/Famicon/FDS/Dendy emulator
