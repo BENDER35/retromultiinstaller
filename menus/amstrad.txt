@@ -1,5 +1,6 @@
 x86_64|aarch64 ACEdl ACE-DL CPC emulator
 all ArnoldRoflor Arnold Rofl0r
+x86_64 Cadence Candence CPC emulator
 all Caprice32CP Caprice32 Collin Pitral
 x86|x86_64 CPCECGTK CPCEC fork emulator for developers
 all CPCEmu New advanced CPCEmu 2.3.3
