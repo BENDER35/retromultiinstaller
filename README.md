@@ -91,11 +91,13 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [Osmose](https://segaretro.org/Osmose): Several consoles emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [PCSXR](https://github.com/iCatButler/pcsxr): Playstation. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [PCSX2](https://pcsx2.net/): Playstation II ![From package](./resources/images/icons/package.png)
-- [PPSSPP](https://github.com/hrydgard/ppsspp): PSP emulation.  ![Appimage package binary](./resources/images/icons/appimage.png) ![Raspian 64 compatible](./resources/images/icons/raspbian64.png)
+- [PPSSPP](https://github.com/hrydgard/ppsspp): PSP emulation. ![Appimage package binary](./resources/images/icons/appimage.png) ![Raspian 64 compatible](./resources/images/icons/raspbian64.png)
 - [Redream](https://redream.io/): DreamCast emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [ReiCast](https://github.com/reicast/reicast-emulator/blob/alpha/README.md): DreamCast emulator. ![From package](./resources/images/icons/package.png)
 - [Stella](https://stella-emu.github.io/): Atari 2600. ![From package](./resources/images/icons/package.png)
 - [Virtual Jaguar](https://icculus.org/virtualjaguar/): Atari Jaguar emulator ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Xemu](https://github.com/xemu-project/xemu): X-Box emulator. ![Appimage package binary](./resources/images/icons/appimage.png) ![Raspian 64 compatible](./resources/images/icons/raspbian64.png)
+- [xenia_edge](https://github.com/has207/xenia-edge): X-Box 360 emulator. ![Appimage package binary](./resources/images/icons/appimage.png)
 - [ZSNES](http://www.zsnes.com/): Supernintendo emulator ![From package](./resources/images/icons/package.png)
 
 

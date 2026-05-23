@@ -1,4 +1,5 @@
 menu Atari Atari consoles
+menu MSConsoles Microsoft consoles
 menu Nintendo Nintendo consoles
 menu SEGA SEGA consoles
 menu SONY SONY consoles
