@@ -2,7 +2,8 @@
 Name=Cadence
 Comment=Amstrad CPC emulator
 Comment[es]=Emulador Amstrad CPC
-Exec=/opt/appimages/cadence.AppImage
+Exec=/opt/linuxemus/cadence/cadence
+Path=/opt/linuxemus/cadence
 Icon=cadence
 Terminal=false
 Type=Application
