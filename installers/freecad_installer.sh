@@ -2,14 +2,10 @@
 pwddir=$(pwd)
 if [ `uname -m` == "x86_64" ]; then
     # Appimage
-    utilname="freecad"
+    toolname="freecad"
     version="1.0.0"
-    $pwddir/../commonscripts/instalator.sh wget
-    source ../commonscripts/makeopenchangetodir.sh /opt/appimages
-    wget -c https://github.com/FreeCAD/FreeCAD/releases/download/$version/FreeCAD_$version-conda-Linux-x86_64-py311.AppImage -O $utilname.AppImage
-    chmod +x $utilname.AppImage
-    cd $pwddir
-    $pwddir/../commonscripts/createshortcuts.sh $utilname
+    url="https://github.com/FreeCAD/FreeCAD/releases/download/$version/FreeCAD_$version-conda-Linux-x86_64-py311.AppImage"
+    $pwddir/../commonscripts/appimageinstaller.sh ${toolname} ${url}
 else
     # repositorio oficial
     $pwddir/../commonscripts/instalator.sh freecad
