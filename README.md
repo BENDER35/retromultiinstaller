@@ -30,7 +30,8 @@ You can see the menus on English or Spanish depending of your locale configurati
 
 
 ### Apple
-- [BasiliskII](https://basilisk.cebix.net/): Macintosh emulator (focused on OSX 7 or 8) ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [BasiliskII](https://basilisk.cebix.net/): Macintosh emulator (focused on OSX 7 or 8). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Einstein](https://github.com/pguyot/Einstein): NewtonOS emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [LinApple](https://github.com/linappleii/linapple): Apple II emulator ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 
