@@ -1,3 +1,4 @@
+all 1984 1984 Amstrad CPC emulator
 x86_64|aarch64 ACEdl ACE-DL CPC emulator
 all ArnoldRoflor Arnold Rofl0r
 x86_64 Cadence Candence CPC emulator
