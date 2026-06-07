@@ -254,6 +254,7 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 - [K3B](https://apps.kde.org/es/k3b): Burning CD/DVD/BR software. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [LosslessCut](https://mifi.no/losslesscut/): The Swiss Army Knife of Lossless Video/Audio Editing ![AppImage binary](./resources/images/icons/appimage.png)
 - [SpotiFlyer](https://github.com/Shabinder/SpotiFlyer): Download music.![Pure java](./resources/images/icons/java.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [ShotCut](https://sourceforge.net/projects/shotcut/files): Simple lossless Video/Audio Editor ![AppImage binary](./resources/images/icons/appimage.png)
 - [Upscayl](https://www.upscayl.org): Free and Open Source AI Image Upscaler. ![AppImage binary](./resources/images/icons/appimage.png)
 - [VidCutter](https://github.com/ozmartian/vidcutter/blob/master/vidcutter) ![AppImage binary](./resources/images/icons/appimage.png)
 - [VideoLAN with MIDI support](https://wiki.videolan.org/Midi/): The great tool for video (watch, publish, broadcast, convert...). ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
