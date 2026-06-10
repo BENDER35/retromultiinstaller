@@ -1,7 +1,9 @@
 #/bin/bash
-toolname="ppsspp"
 pwddir=$(pwd)
-version="1.20.4"
+toolname="ppsspp"
+user="hrydgard"
+repo="ppsspp"
+version=$(${pwddir}/../commonscripts/githubversion.sh ${user} ${repo})
 arch=`uname -m`
-url="https://github.com/hrydgard/ppsspp/releases/download/v${version}/PPSSPP-v${version}-anylinux-x86_64.AppImage"
-../commonscripts/appimageinstaller.sh ${toolname} ${url}
+url="https://github.com/${user}/${repo}/releases/download/v${version}/PPSSPP-v${version}-anylinux-x86_64.AppImage"
+${pwddir}/../commonscripts/appimageinstaller.sh ${toolname} ${url}

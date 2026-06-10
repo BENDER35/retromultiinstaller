@@ -3,8 +3,11 @@ pwddir=$(pwd)
 if [ `uname -m` == "x86_64" ]; then
     # Appimage
     toolname="freecad"
-    version="1.0.0"
-    url="https://github.com/FreeCAD/FreeCAD/releases/download/$version/FreeCAD_$version-conda-Linux-x86_64-py311.AppImage"
+    user="FreeCAD"
+    repo="FreeCAD"
+    latestversionurl="https://api.github.com/repos/FreeCAD/FreeCAD/releases/latest"
+    version=$(${pwddir}/../commonscripts/githubversion.sh ${user} ${repo})
+    url="https://github.com/${user}/${repo}/releases/download/$version/FreeCAD_$version-Linux-x86_64-py311.AppImage"
     $pwddir/../commonscripts/appimageinstaller.sh ${toolname} ${url}
 else
     # repositorio oficial
