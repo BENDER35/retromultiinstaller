@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=AMSpiriT
+Comment=Amstrad CPC emulator
+Comment[es]=Emulador Amstrad CPC
+Exec=/opt/appimages/amspirit.AppImage
+Icon=amspirit
+Terminal=false
+Type=Application
+Path=/opt/appimages
+Categories=Emulator;

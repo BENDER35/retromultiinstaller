@@ -18,8 +18,9 @@ You can see the menus on English or Spanish depending of your locale configurati
 ### Amstrad
 - [1984](https://github.com/salvogendut/1984): Amstrad CPC emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [ACE-DL](http://www.roudoudou.com/ACE-DL/): Amstrad CPC emulator. ![Pure binary](./resources/images/icons/binary.png)
+- [AMSpiriT](https://amspirit.fr/): Amstrad CPC & plus range emulator. ![AppImage binary](./resources/images/icons/appimage.png) ![Raspian 64 compatible](./resources/images/icons/raspbian64.png)
 - [Arnold (by Rofl0r)](https://github.com/rofl0r/arnold): Amstrad CPC emulator (Rofl0r's fork of Arnold). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [Cadence](https://abalore.com/proyectos/Cadence): Amstrad CPC emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Cadence](https://abalore.com/proyectos/Cadence): Amstrad CPC emulator. ![From source](./resources/images/icons/source.png)
 - [Caprice 32 (by Colin Pitrat)](https://github.com/ColinPitrat/caprice32): Amstrad CPC emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [CPCEC-GTK](https://bitbucket.org/norecess464/cpcec-gtk/src/master/): Amstrad CPC emulador, CPCEC fork focused in development. ![From package](./resources/images/icons/package.png)
 - [CPCEmu 2.0](https://cpc-emu.org): Amstrad CPC emulator, the classic for new systems. ![Pure binary](./resources/images/icons/binary.png) ![Raspian 32 compatible](./resources/images/icons/raspbian.png)
