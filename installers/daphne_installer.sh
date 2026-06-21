@@ -1,7 +1,6 @@
 #/bin/bash
 tool="daphne"
 pwddir=$(pwd)
-version="1.1.0"
 if [ `uname -m` == "x86_64" ]; then
     arch="x86_64"
 else

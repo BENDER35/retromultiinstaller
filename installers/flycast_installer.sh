@@ -1,7 +1,9 @@
 #/bin/bash
 toolname="flycast"
 pwddir=$(pwd)
-version="2.6"
+user="flyinghead"
+repo="flycast"
+version=$(${pwddir}/../commonscripts/githubversion.sh ${user} ${repo})
 arch=`uname -m`
-url="https://github.com/flyinghead/flycast/releases/download/v${version}/flycast-x86_64.AppImage"
-../commonscripts/appimageinstaller.sh ${toolname} ${url}
+url="https://github.com/${user}/${repo}/releases/download/v${version}/flycast-x86_64.AppImage"
+${pwddir}/../commonscripts/appimageinstaller.sh ${toolname} ${url}

@@ -2,7 +2,9 @@
 toolnameshot="godotengine"
 toolname="godotenginemono"
 pwddir=$(pwd)
-version="4.4"
+user="godotengine"
+repo="godot-builds"
+version=$(${pwddir}/../commonscripts/githubversion.sh ${user} ${repo})
 if [ `uname -m` == "x86_64" ]; then
     arch="x86_64"
 elif [ `uname -m` == "i686" ]; then
@@ -17,7 +19,7 @@ else
 fi
 $pwddir/../commonscripts/instalator.sh wget unzip
 source $pwddir/../commonscripts/makeopenchangetodir.sh /opt/linuxutils/$toolname
-wget -c https://github.com/godotengine/godot-builds/releases/download/$version-stable/Godot_v$version-stable_mono_linux.${arch}.zip -O $toolnameshort.zip
+wget -c https://github.com/${user}/${repo}/releases/download/${version}/Godot_v${version}_mono_linux.${arch}.zip -O $toolnameshort.zip
 unzip -xu $toolname.zip
 mv Godot* $toolname
 chmod +x $toolname
