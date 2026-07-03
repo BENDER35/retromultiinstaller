@@ -1,3 +1,4 @@
+x86_64 Copperline Commodore Amiga
 x86_64 Denise Commodore and Amiga emulator
 all FSUAE Commodore Amiga
 all VICE Commodore computers (not Amiga)

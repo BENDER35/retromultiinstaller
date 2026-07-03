@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Copperline
+Comment=Precise Commodore Amiga emulator
+Comment[es]=Emulador de Commodore Amiga (muy preciso)
+Exec=/opt/appimages/copperline.AppImage
+Icon=copperline
+Terminal=false
+Type=Application
+Path=/opt/appimages
+Categories=Emulator;

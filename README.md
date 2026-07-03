@@ -44,6 +44,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 
 
 ### Commodore
+- [Copperline](https://github.com/LinuxJedi/Copperline/releases): Precise Commodore Amiga emulator. ![AppImage binary](./resources/images/icons/appimage.png)
 - [Denise](https://sourceforge.net/projects/deniseemu/): Commodore 64 & Amiga emulator. ![From package](./resources/images/icons/package.png)
 - [FS UAE](https://fs-uae.net): Commodore Amiga emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [VICE](http://vice-emu.sourceforge.net/): Commodore computers emulator (not Amiga). ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
