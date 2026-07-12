@@ -1,6 +1,7 @@
 #/bin/bash
 toolname="freetube"
-version="0.24.1"
+version=$(curl -sL https://freetubeapp.io/#download | grep -oE 'v[0-9]+\.[0-9]+\.[0-9]+' | head -n 1 | tr -cd '0-9.')
+echo $version
 if [ `uname -m` == "x86_64" ]; then
     arch="amd64"
 elif [ `uname -m` == "aarch64" ]; then
