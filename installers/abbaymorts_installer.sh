@@ -1,7 +1,9 @@
 #/bin/bash
 gamelabel="abbaymorts"
 gamefullname="abbayedesmorts-godot"
-version="1.1.0"
+pwddir=$(pwd)
+$pwddir/../commonscripts/instalator.sh wget unzip curl gawk
+version=$(curl -s "https://git.disroot.org/nevat/abbayedesmorts-godot/releases/" | grep -oE 'Version [0-9]+\.[0-9]+\.[0-9]+' | head -n 1 | awk '{print $2}' | tr -d 'v')
 arch=`uname -m`
 ../commonscripts/instalator.sh wget unzip
 if [ $arch == "x86_64" ]; then
