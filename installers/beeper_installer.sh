@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 # Activate internal speaker (beep)
 ../commonscripts/instalator.sh beep
 sudo modprobe pcspkr

@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 $pwddir/../installers/wine_installer.sh
 $pwddir/../installers/mscorefonts_installer.sh

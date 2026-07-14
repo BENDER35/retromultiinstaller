@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 $pwddir/../commonscripts/instalator.sh wget libopengl-dev
 wget -c https://downloads.sourceforge.net/project/wings/wings/2.2.6.1/wings-2.2.6.1-linux.bzip2.run?dl=1 -O wings.bzip2.run

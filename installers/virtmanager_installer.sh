@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 #https://blog.cursosdedesarrollo.com/posts/post-021/
 pwddir=$(pwd)
 nvirt=$(egrep -c '(vmx|svm)' /proc/cpuinfo)

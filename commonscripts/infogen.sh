@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 # $1: label software
 # $2: errorcode
 errorfile="/tmp/rmierror.txt"

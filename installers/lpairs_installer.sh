@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 ../commonscripts/instalator.sh build-essential libsdl2-ttf-dev libsdl2-image-dev libsdl2-mixer-dev
 wget -c https://downloads.sourceforge.net/project/lgames/lpairs/lpairs2-2.1.tar.gz -O lpairs.tar.gz
 tar -xvf lpairs.tar.gz

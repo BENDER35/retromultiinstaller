@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 #CPCTelera: https://malagaoriginal.blogspot.com/2016/01/instalar-cpctelera-en-ubuntu.html
 ../commonscripts/instalator.sh git build-essential bison flex libboost1.71-dev libfreeimage-dev mono-runtime wget unzip wine
 ../commonscripts/gitinstaller.sh https://github.com/lronaldo/cpctelera

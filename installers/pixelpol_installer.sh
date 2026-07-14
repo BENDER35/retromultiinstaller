@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 $pwddir/../commonscripts/instalator.sh wget unrar default-jre
 wget -c https://csdb.dk/getinternalfile.php/206465/ppolizei.zip

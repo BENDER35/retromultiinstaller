@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 #Joyce/Anne: https://malagaoriginal.blogspot.com/2011/04/emulacion-amstrad-pcw-en-gnulinux.html
 pwddir=$(pwd)
 $pwddir/../commonscripts/instalator.sh build-essential libxml2-dev wget libsdl1.2-dev

@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 #https://blog.desdelinux.net/audacium-el-fork-de-audacity-sin-telemetria/
 toolname="audacium"
 toolurl="https://github.com/SartoxOnlyGNU/audacium"

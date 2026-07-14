@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 ../commonscripts/instalator.sh wget unrar default-jre
 lang=$(locale | grep LANGUAGE | cut -d= -f2 | cut -d_ -f1)

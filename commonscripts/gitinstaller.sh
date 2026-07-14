@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 if [ -n "$1" ]; then
     ../commonscripts/instalator.sh git
     origin="$1"

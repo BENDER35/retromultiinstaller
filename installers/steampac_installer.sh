@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 $pwddir/../commonscripts/instalator.sh wget python3
 source $pwddir/../commonscripts/makeopenchangetodir.sh /opt/linuxgames

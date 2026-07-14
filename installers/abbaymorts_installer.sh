@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 gamelabel="abbaymorts"
 gamefullname="abbayedesmorts-godot"
 pwddir=$(pwd)

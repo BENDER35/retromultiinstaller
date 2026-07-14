@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 # $1: toolname
 # $2: url
 pwddir=$(pwd)

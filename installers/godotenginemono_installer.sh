@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 toolnameshot="godotengine"
 toolname="godotenginemono"
 pwddir=$(pwd)

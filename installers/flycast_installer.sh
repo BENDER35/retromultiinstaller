@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 toolname="flycast"
 pwddir=$(pwd)
 user="flyinghead"

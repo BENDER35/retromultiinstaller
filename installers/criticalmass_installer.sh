@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 tool="criticalmass"
 $pwddir/../commonscripts/instalator.sh $tool

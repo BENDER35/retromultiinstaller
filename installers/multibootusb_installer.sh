@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 toolname="multibootusb"
 toolurl="https://github.com/mbusb/multibootusb"
 #../commonscripts/createshortcuts.sh $toolname

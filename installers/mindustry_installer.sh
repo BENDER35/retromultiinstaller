@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 $pwddir/../commonscripts/instalator.sh git default-jre
 source $pwddir/../commonscripts/makeopenchangetodir.sh /opt/javagames

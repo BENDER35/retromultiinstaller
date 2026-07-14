@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 arch_sistema=$(arch)
 filename="../menus/\*.txt"
 backtitle="Retro-multi-installer"

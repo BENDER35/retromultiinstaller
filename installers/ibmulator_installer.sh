@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 toolname="ibmulator"
 toolurl="https://github.com/barotto/IBMulator/releases/download/v0.12/ibmulator-0.12-linux.x86_64.tar.gz"

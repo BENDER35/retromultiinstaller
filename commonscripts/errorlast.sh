@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 if [ -n "$1" ]; then
     echo "$1" | tee -a /tmp/rmierror.txt
 else

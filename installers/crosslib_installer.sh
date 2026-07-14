@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 toolname="crosslib"
 toolurl="https://github.com/Fabrizio-Caruso/CROSS-LIB"

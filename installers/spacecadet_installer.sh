@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 tool="spacecadet"
 $pwddir/../commonscripts/instalator.sh build-essential libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev

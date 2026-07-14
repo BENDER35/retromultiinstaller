@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 if [ -f /usr/bin/okular ]; then
     okular ../README.md
 else

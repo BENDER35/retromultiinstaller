@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 toolname="netbeans"
 $pwddir/../commonscripts/instalator.sh wget default-jre curl gawk

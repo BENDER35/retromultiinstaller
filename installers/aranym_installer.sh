@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 toolname="aranym"
 version="1.1.0"
 url="https://github.com/aranym/aranym/releases/download/ARANYM_1_1_0/ARAnyM-${version}-x86_64.AppImage"

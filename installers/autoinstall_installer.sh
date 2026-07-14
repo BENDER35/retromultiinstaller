@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 toolname="retromultiinstaller"
 pathdest="/opt/linuxutils"

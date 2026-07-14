@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 toolname="ldparteditor"
 $pwddir/../commonscripts/instalator.sh git build-essential ant default-jre

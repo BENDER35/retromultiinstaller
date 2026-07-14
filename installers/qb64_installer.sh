@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 toolname="qb64"
 $pwddir/../commonscripts/instalator.sh git build-essential g++ libglu1-mesa-dev

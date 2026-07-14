@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 source $pwddir/../installers/ldrawpieces_installer.sh
 wget -c http://mlcad.lm-software.com/MLCad_V3.40.zip -O $LDRAWHOME/mlcad.zip

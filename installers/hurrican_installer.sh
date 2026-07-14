@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 GAME=hurrican
 $pwddir/../commonscripts/instalator.sh git wget build-essential cmake libsdl2-dev libsdl2-image-dev libsdl2-dev libsdl2-mixer-dev libepoxy-dev

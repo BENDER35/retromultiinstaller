@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 # $1: user
 # $2: repo
 pwddir=$(pwd)

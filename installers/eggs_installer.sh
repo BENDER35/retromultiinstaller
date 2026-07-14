@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 ../commonscripts/instalator.sh wget
 utilindex="eggs"
 #https://sourceforge.net/projects/penguins-eggs/files/Packages/debs/penguins-eggs_25.7.14-1_amd64.deb/download

@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 $pwddir/../commonscripts/instalator.sh git qt5-qmake build-essential
 source $pwddir/../commonscripts/makeopenchangetodir.sh /opt/linuxemus

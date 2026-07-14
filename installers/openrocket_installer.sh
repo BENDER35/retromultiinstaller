@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 $pwddir/../commonscripts/instalator.sh wget openjdk-8-jre
 lang=$(locale | grep LANGUAGE | cut -d= -f2 | cut -d_ -f1)

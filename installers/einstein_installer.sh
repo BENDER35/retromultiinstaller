@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 utilname="einstein"
 $pwddir/../commonscripts/instalator.sh git cmake clang clang-format autoconf libx11-dev libglu1-mesa-dev libasound2-dev libxft-dev bison flex pulseaudio libpulse-dev build-essential

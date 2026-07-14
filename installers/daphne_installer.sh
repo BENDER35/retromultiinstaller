@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 tool="daphne"
 pwddir=$(pwd)
 if [ `uname -m` == "x86_64" ]; then

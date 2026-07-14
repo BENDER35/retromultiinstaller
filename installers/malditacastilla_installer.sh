@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 sudo dpkg --add-architecture i386
 sudo apt-get update

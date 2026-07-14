@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 $pwddir/../commonscripts/instalator.sh wget unzip default-jre
 source $pwddir/../commonscripts/makeopenchangetodir.sh /opt/javaemus/javacpc

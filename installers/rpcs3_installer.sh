@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 toolname="rpcs3"
 pwddir=$(pwd)
 arch=`uname -m`

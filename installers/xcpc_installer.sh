@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 toolname="xcpc"
 toolurl="https://gitlab.com/ponceto/xcpc"

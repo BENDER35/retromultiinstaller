@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 toolname="b-em"
 toolurl='https://github.com/stardot/b-em.git'
 pwddir=$(pwd)

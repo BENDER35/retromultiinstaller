@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 tool="arcem"
 $pwddir/../commonscripts/instalator.sh git build-essential make libsdl2-dev wget

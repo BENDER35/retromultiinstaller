@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 #CPCEC Emulator
 pwddir=$(pwd)
 $pwddir/../commonscripts/instalator.sh build-essential libsdl1.2-dev libsdl2-dev gcc wget git

@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 #https://github.com/angryip/ipscan/
 ../commonscripts/instalator.sh wget default-jre
 pwddir=$(pwd)

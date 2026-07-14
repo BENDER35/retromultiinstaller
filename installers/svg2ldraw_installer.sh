@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 tmppath=$(pwd)
 rmipath="`echo "$tmppath" | rev | cut -d/ -f2- | rev`/"
 $rmipath/commonscripts/instalator.sh wget

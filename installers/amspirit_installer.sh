@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 toolname="amspirit"
 pwddir=$(pwd)
 user="AMSpiriT-Emulator"

@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 toolname="pdfmixtool"
 # Original repository disabled until supports actual LTS

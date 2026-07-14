@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 toolindex="retrovm"
 toolbin="RetroVirtualMachine"
 version=$(curl -s "https://www.retrovirtualmachine.org/changelog/" | grep -oE 'RetroVM v[0-9]+\.[0-9]+\.[0-9]+' | head -n 1 | awk '{print $2}' | tr -d 'v')

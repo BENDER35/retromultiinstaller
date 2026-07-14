@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 toolname="smbx"
 toolurl="https://github.com/Wohlstand/TheXTech"

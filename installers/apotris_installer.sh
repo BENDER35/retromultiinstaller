@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 toolname="apotris"
 pwddir=$(pwd)
 version="4.1.0"

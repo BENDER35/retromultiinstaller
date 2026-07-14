@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 toolname="basinc"
 $pwddir/../installers/wine_installer.sh

@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 gamename="headoverheels"
 echo ">>> Installing Head over hells remake..."

@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 ../commonscripts/instalator.sh wget wine winetricks
 pwddir=$(pwd)
 source $pwddir/../commonscripts/makeopenchangetodir.sh /opt/winemus/convimgcpc

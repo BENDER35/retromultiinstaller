@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 software="zesarux"
 #carpeta="zesarux" #codigo del raiz del proyecto

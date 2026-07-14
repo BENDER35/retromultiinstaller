@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 utilexe="studio.exe"
 version="2.25.11_3"

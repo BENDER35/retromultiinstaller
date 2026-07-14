@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 source $pwddir/../installers/ldrawpieces_installer.sh
 echo ">>> Installing LD4DStudio..."

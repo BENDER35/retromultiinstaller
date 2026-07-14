@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 echo ">>> Installing Rise of the Triad Open Engine..."
 $pwddir/../commonscripts/instalator.sh rott

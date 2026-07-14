@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 toolindex="acedl"
 setuppath="/opt/linuxemus/${toolindex}"

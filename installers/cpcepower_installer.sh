@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 toolname="cpcepower"
 toolurl="https://www.cpcwiki.eu/forum/emulators/cpcepower-v2101/?action=dlattach;attach=33522"

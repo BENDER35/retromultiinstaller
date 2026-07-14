@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 $pwddir/../commonscripts/instalator.shgit build-essential make libsfml-dev python3 libsfml-dev
 source $pwddir/../commonscripts/makeopenchangetodir.sh /opt/linuxgames

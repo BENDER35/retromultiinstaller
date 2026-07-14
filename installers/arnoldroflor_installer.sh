@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 $pwddir/.../commonscripts/instalator.sh git build-essential libgtk2.0-dev libsdl1.2-dev libx11-dev
 source $pwddir/.../commonscripts/makeopenchangetodir.sh /opt/linuxemus

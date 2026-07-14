@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 $pwddir/../commonscripts/instalator.sh python3 git make build-essential
 $pwddir/../commonscripts/gitinstaller.sh https://github.com/cebix/macemu

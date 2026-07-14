@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 game="licar"
 $pwddir/../commonscripts/instalator.sh git build-essential libsdl2-image-dev libsdl2-mixer-dev git make cmake

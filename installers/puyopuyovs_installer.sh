@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 software="puyopuyovs"
 pwddir=$(pwd)
 #source ../commonscripts/makeopenchangetodir.sh /opt/linuxgames

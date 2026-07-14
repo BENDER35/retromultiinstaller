@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 toolindex="freeplane"
 version=$(${pwddir}/../commonscripts/sourceforgeversion.sh ${toolindex})

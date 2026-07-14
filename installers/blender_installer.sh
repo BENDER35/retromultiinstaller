@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 echo ">>> Installing Blender..."
 $pwddir/../commonscripts/instalator.sh blender wget

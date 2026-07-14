@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 toolindex="teamviewer"
 ../commonscripts/instalator.sh wget
 if [ `uname -m` == "x86_64" ]; then

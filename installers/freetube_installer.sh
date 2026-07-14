@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 toolname="freetube"
 version=$(curl -sL https://freetubeapp.io/#download | grep -oE 'v[0-9]+\.[0-9]+\.[0-9]+' | head -n 1 | tr -cd '0-9.')
 echo $version

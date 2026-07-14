@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 tool="stuntcarremake"
 $pwddir/../commonscripts/instalator.sh git build-essential make libsdl2-dev libglm-dev libopenal-dev libsdl2-ttf-dev

@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 toolname="tanks"
 toolurl="https://github.com/krystiankaluzny/Tanks"

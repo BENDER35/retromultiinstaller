@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 if [ -n "$1" ]; then
     if [ -n "$2" ]; then
         sudo mkdir -p "$2"

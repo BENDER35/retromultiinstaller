@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 if [ `uname -m` == "x86_64" ]; then
     # Appimage

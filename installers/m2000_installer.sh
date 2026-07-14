@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 emulator="m2000"
 pwddir=$(pwd)
 $pwddir/../commonscripts/instalator.sh git git build-essential liballegro5-dev

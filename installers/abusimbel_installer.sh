@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 $pwddir/
 $pwddir/../commonscripts/instalator.sh wget unzip
 echo ">>> Installing Abu Simbel Profanation DeLuxe..."

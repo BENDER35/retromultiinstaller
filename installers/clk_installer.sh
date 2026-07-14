@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 toolindex="clk"
 toolurl="https://github.com/TomHarte/CLK"

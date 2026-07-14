@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 toolname="friction"
 pwddir=$(pwd)
 user="friction2d"

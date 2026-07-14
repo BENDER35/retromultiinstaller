@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 toolindex="rc700"
 toolpath="/opt/linuxemus/rc700"

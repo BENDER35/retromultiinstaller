@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 $pwddir/../commonscripts/instalator.sh git libqt4-dev zlib1g-dev build-essential
 source $pwddir/../installers/ldrawpieces_installer.sh

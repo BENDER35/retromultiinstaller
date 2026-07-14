@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 ../commonscripts/instalator.sh build-essential make git
 ../commonscripts/gitinstaller.sh https://github.com/mtfuji/tap2wav tapx1g2wav
 cd tapx1g2wav

@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 ../commonscripts/instalator.sh wget curl gawk
 version=$(curl -s "https://repo.vivaldi.com/archive/deb/dists/stable/main/binary-amd64/Packages" | awk '/^Version:/ {print $2; exit}' | cut -d'-' -f1)
 if [ `uname -m` == "x86_64" ]; then

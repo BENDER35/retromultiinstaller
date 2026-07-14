@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 toolname="trse"
 toolurl="https://github.com/leuat/TRSE/releases/download/nightly/trse_linux64.tar.gz"

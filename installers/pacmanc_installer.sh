@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 GAME="pacmanc"
 pwddir=$(pwd)
 $pwddir/../commonscripts/instalator.sh git wget build-essential mesa-common-dev libx11-dev libasound2-dev

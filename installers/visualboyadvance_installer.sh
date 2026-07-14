@@ -1,3 +1,3 @@
-#/bin/bash
+#!/bin/bash
 tool="visualboyadvance"
 ../commonscripts/instalator.sh $tool

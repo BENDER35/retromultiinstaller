@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 #VICE Commodore Emulator
 pwddir=$(pwd)
 project="vice-emu"

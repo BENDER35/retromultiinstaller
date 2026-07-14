@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 version="1-7-Beta-2"
 tool="ldcad"

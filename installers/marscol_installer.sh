@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 $pwddir/../commonscripts/instalator.sh wget openjdk-8-jre
 source ../commonscripts/makeopenchangetodir.sh /opt/linuxgames/MarsColonial

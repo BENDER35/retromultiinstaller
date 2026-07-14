@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 toolname="eclipse"
 if [ `uname -m` == "x86_64" ]; then

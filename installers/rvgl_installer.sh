@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 echo ">>> Installing RVGL Revolt remake..."
 pwddir=$(pwd)
 $pwddir/../commonscripts/instalator.sh python3

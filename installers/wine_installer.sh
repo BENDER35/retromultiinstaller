@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 if [[ `uname -m` =~ .*x86.* ]]; then
     ../commonscripts/instalator.sh wine wine-stable wine32 wine64
     sudo dpkg --add-architecture i386 && sudo apt-get -y update && sudo apt -y install wine32

@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 utilname="1984"
 $pwddir/../commonscripts/instalator.sh git build-essential libsdl3-dev autoconf automake pkg-config make

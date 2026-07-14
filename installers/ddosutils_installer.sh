@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 toolname="ddosutils"
 toolurl="https://github.com/pulkomandy/ddosutils"

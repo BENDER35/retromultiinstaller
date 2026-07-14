@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 $pwddir/../commonscripts/instalator.sh git
 source $pwddir/../commonscripts/makeopenchangetodir.sh /opt/linuxemus

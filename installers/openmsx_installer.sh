@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 #OpenMSX
 ../commonscripts/instalator.sh openmsx openmsx-catapult wget unzip 
 #@TO-DO openmsx-catapult

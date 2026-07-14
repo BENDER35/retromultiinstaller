@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 $pwddir/../commonscripts/instalator.sh wget unzip default-jre
 lang=$(locale | grep LANGUAGE | cut -d= -f2 | cut -d_ -f1)

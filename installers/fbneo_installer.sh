@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 toolname="fbneo"
 $pwddir/../commonscripts/instalator.sh build-essential git cmake  libsdl2-dev libsdl2-image-dev perl nasm

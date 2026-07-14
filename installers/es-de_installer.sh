@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 toolname="es-de"
 if [ `uname -m` == "x86_64" ]; then
     url="https://gitlab.com/es-de/emulationstation-de/-/package_files/246875981/download"

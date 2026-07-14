@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 $pwddir/../commonscripts/instalator.sh git
 $pwddir/../commonscripts/gitinstaller.sh https://github.com/bBoxType/FiraSans

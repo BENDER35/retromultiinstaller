@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 $pwddir/../commonscripts/instalator.sh libglu1-mesa-dev libglew-dev libvorbis-dev libsdl2-mixer-dev libsdl2-image-dev libogg-dev build-essential git freeglut3-dev
 source $pwddir/../commonscripts/makeopenchangetodir.sh /opt/linuxgames
