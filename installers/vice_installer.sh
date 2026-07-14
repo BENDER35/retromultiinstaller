@@ -1,7 +1,8 @@
 #/bin/bash
 #VICE Commodore Emulator
 pwddir=$(pwd)
-version="3.10"
+project="vice-emu"
+version=$(${pwddir}/../commonscripts/sourceforgeversion.sh ${project})
 versionwin="3.9"
 $pwddir/../commonscripts/supertouch.sh vice.log $HOME/.local/state/vice
 $pwddir/../commonscripts/instalator.sh xa65 p7zip build-essential byacc texi2html flex libreadline-dev libxaw7-dev texinfo libxaw7-dev libgtk2.0-cil-dev libgtkglext1-dev libpulse-dev wget dos2unix libcurl4-gnutls-dev libsdl2-dev libsdl2-image-dev
