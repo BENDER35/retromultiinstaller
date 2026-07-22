@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Encoding=UTF-8
+Name=Speed Dreams
+Icon=speeddreams
+Exec=/opt/appimages/speeddreams.AppImage
+Path=/opt/appimages
+Terminal=false
+Categories=Game;

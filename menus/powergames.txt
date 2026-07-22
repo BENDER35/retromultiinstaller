@@ -3,6 +3,7 @@ x86|x86_64 MalditaCastilla Maldita Castilla
 x86|x86_64 MIndustry Tower defense game
 all Minetest Minetest with Mineclone
 all RVGL Remote control cars game
+all SpeedDreams Great race cars game
 all StepMania Dance pads game
 all VDrift Great race cars game
 all UWOL Amazing platform game

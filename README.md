@@ -139,6 +139,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [MIndustry](https://mindustrygame.github.io/): Industry simulator. A sandbox tower defense game. ![Java 14 binary](./resources/images/icons/java.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Minetest](https://www.minetest.net/) with [Mineclone 2](https://malagaoriginal.blogspot.com/2019/03/minetest-con-mineclone-2-en-gnulinux-y.html) included: Open source Minecraft clone. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [RVGL Re-Volt](https://rvgl.re-volt.io/): Re-volt engine. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Speed Dreams](https://www.speed-dreams.net): Car race game. ![AppImage binary](./resources/images/icons/appimage.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Step Mania](https://www.stepmania.com/): Dance game. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [VDrift](http://vdrift.net/): Car race game. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [UWOL](https://www.mojontwins.com/juegos_mojonos/uwol-quest-for-money/): Platform game. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
