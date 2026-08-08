@@ -1,0 +1,4 @@
+RPCEmu (Acorn Risc PC emulator) installed!
+==========================================
+
+Need file with Risc OS to work in roms folder.

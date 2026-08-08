@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=PPSSPP
+Comment=PSP emulator
+Comment[es]=Emulador PSP
+Exec=/opt/appimages/ppsspp.AppImage
+Icon=ppsspp
+Terminal=false
+Type=Application
+Path=/opt/appimages
+Categories=Emulator;

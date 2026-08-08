@@ -1,0 +1,6 @@
+x86_64 DuckStation Playstation emulator
+all PCSXR Playstation emulator
+x86_64 PCSX2 Playstation 2 emulator
+x86_64|aarch64 PPSSPP PSP emulator
+x86_64 RPCS3 Playstation 3 emulator
+menu Exit Return to Emulators Menu

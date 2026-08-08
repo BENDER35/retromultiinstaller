@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 ../commonscripts/instalator.sh jq curl mpv fzf ytfzf
 ../installers/ytdlp_installer.sh
 ../commonscripts/createshortcuts.sh ytfzf

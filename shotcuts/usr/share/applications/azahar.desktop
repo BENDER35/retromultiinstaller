@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Azahar
+Comment=Nintendo 3DS emulator
+Comment[es]=Emulador Nintendo 3DS
+Exec=/opt/appimages/azahar.AppImage
+Icon=azahar
+Terminal=false
+Type=Application
+Path=/opt/appimages
+Categories=Emulator;

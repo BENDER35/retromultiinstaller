@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 ../commonscripts/instalator.sh git python3 python3-pip
 pip3 install jedi setuptools pyserial pylint astroid docutils mypy asttokens send2trash
 ../commonscripts/gitinstaller.sh https://github.com/thonny/thonny

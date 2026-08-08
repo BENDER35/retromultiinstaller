@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 echo ">>> Installing Minetest with Mineclone..."
 ../commonscripts/instalator.sh minetest git
 mkdir -p $HOME/.minetest/games

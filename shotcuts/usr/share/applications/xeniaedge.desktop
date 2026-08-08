@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Xenia Edge
+Comment=XBox 360 emulator
+Comment[es]=Emulador Xbox 360
+Exec=/opt/appimages/xeniaedge.AppImage
+Icon=xeniaedge
+Terminal=false
+Type=Application
+Path=/opt/appimages
+Categories=Emulator;

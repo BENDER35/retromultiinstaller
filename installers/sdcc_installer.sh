@@ -1,4 +1,3 @@
-#/bin/bash
-#FBZX Spectrum
+#!/bin/bash
 ../commonscripts/instalator.sh sdcc
-#../commonscripts/createshortcuts.sh sdcc
+../commonscripts/createshortcuts.sh sdcc

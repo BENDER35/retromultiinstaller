@@ -1,4 +1,4 @@
-all Celestia To travel between stars
+x86 Celestia To travel between stars
 all DrawIO 3D flow diagrams software
 all FreePlane Conceptual map
 x86|x86_64 GanttProject Gantt diagrams & project scheduling

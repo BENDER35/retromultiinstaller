@@ -1,7 +1,7 @@
-#/bin/bash
+#!/bin/bash
 toolname="freetube"
-pwddir=$(pwd)
-version="0.23.9"
+version=$(curl -sL https://freetubeapp.io/#download | grep -oE 'v[0-9]+\.[0-9]+\.[0-9]+' | head -n 1 | tr -cd '0-9.')
+echo $version
 if [ `uname -m` == "x86_64" ]; then
     arch="amd64"
 elif [ `uname -m` == "aarch64" ]; then
@@ -9,12 +9,8 @@ elif [ `uname -m` == "aarch64" ]; then
 elif [ `uname -m` == "armv7l" ]; then
     arch="armv7l"
 else
-    echo "ERROR: Freetube does NOT support this architecture by the moment."
+    ../commonscripts/errorlast.sh "ERROR: Freetube does NOT support this architecture by the moment."
     exit 1
 fi
-$pwddir/../commonscripts/instalator.sh wget unzip
-$pwddir/../commonscripts/createshortcuts.sh $toolname
-source ../commonscripts/makeopenchangetodir.sh /opt/appimages
-#https://github.com/FreeTubeApp/FreeTube/releases/download/v0.23.9-beta/freetube-0.23.9-beta-amd64.AppImage
-wget https://github.com/FreeTubeApp/FreeTube/releases/download/v${version}-beta/freetube-${version}-beta-${arch}.AppImage -O $toolname.AppImage
-chmod +x $toolname.AppImage
+url="https://github.com/FreeTubeApp/FreeTube/releases/download/v${version}-beta/freetube-${version}-beta-${arch}.AppImage"
+../commonscripts/appimageinstaller.sh ${toolname} ${url}

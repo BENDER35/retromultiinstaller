@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Terminal=false
+Exec=/opt/appimages/shotcut.AppImage
+Path=/opt/appimages
+Name=Shotcut
+Comment=Cut and join videos
+Comment[es]=Corta y une vídeos
+Icon=shotcut
+Categories=AudioVideo;AudioVideoEditing;

@@ -1,0 +1,22 @@
+Kinns' Dragon DOS Utils (Quick and dirty UNIX port)
+===================================================
+
+bas2txt
+
+Converts Dragon BASIC BAS files extracted using dcopy into plain text files.
+USAGE: ./bas2txt.exe input_file.bas output_file.txt
+
+dcopy
+
+Copies files out of a Dragon DOS VDK-format disk image onto your filesystem.
+USAGE: ./dcopy.exe input_file.vdk [wildcard] [output_directory]
+
+ddir
+
+Lists the files in a Dragon DOS VDK-format disk image.
+USAGE: ./ddir.exe input_file.vdk [wildcard]
+
+drm2txt
+
+Converts DosDream DRM format files extracted using dcopy into plain text files.
+USAGE: ./drm2txt.exe input_file.drm output_file.txt

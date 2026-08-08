@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 toolindex="haroopad"
 if [ `uname -m` == "x86_64" ]; then
     toolurl="https://bitbucket.org/rhiokim/haroopad-download/downloads/haroopad-v0.13.1-x64.deb"

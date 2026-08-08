@@ -1,8 +1,5 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
-$pwddir/../commonscripts/createshortcuts.sh ldviewtente
-$pwddir/../commonscripts/createshortcuts.sh ldviewlego
-$pwddir/../commonscripts/createshortcuts.sh ldviewexincastillos
 source $pwddir/../installers/ldrawpieces_installer.sh
 cp -rp $pwddir/../shotcuts$LDRAWHOME/software/linuxscripts/ldview*.sh $LDRAWHOME/software/linuxscripts
 $pwddir/../commonscripts/instalator.sh wget
@@ -21,3 +18,7 @@ sudo dpkg -i $LDRAWHOME/ldview.deb
 sudo apt install -fy
 rm $LDRAWHOME/ldview.deb
 mkdir -p $LDRAWHOME/software/linuxscripts
+cd $pwddir
+$pwddir/../commonscripts/createshortcuts.sh ldviewtente
+$pwddir/../commonscripts/createshortcuts.sh ldviewlego
+$pwddir/../commonscripts/createshortcuts.sh ldviewexincastillos

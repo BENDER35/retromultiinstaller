@@ -1,0 +1,3 @@
+x86_64|aarch64 Xemu Classic XBox emulator
+x86_64 xeniaedge Xbox 360 emulator
+menu Exit Return to Emulators Menu

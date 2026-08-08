@@ -1,7 +1,9 @@
-#/bin/bash
+#!/bin/bash
 toolname="godotengine"
 pwddir=$(pwd)
-version="4.4"
+user="godotengine"
+repo="godot-builds"
+version=$(${pwddir}/../commonscripts/githubversion.sh ${user} ${repo})
 if [ `uname -m` == "x86_64" ]; then
     arch="x86_64"
 elif [ `uname -m` == "i686" ]; then
@@ -11,14 +13,15 @@ elif [ `uname -m` == "aarch64" ]; then
 elif [ `uname -m` == "armv7l" ]; then
     arch="arm32"
 else
-    echo "ERROR: Godot Engine does NOT support this architecture by the moment."
+    $pwddir/../commonscripts/errorlast.sh "ERROR: Godot Engine does NOT support this architecture by the moment."
     exit 1
 fi
 $pwddir/../commonscripts/instalator.sh wget unzip
-$pwddir/../commonscripts/createshortcuts.sh $toolname
-source ../commonscripts/makeopenchangetodir.sh /opt/linuxutils/$toolname
-wget -c https://github.com/godotengine/godot-builds/releases/download/$version-stable/Godot_v$version-stable_linux.${arch}.zip -O $toolname.zip
+source $pwddir/../commonscripts/makeopenchangetodir.sh /opt/linuxutils/$toolname
+wget -c https://github.com/${user}/${repo}/releases/download/${version}/Godot_v${version}_linux.${arch}.zip -O $toolname.zip
 unzip -xu $toolname.zip
 mv Godot* $toolname
 chmod +x $toolname
 rm -f $toolname.zip
+cd $pwddir
+$pwddir/../commonscripts/createshortcuts.sh $toolname

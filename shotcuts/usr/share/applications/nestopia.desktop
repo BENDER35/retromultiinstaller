@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Nestopia
+Comment=NES/Famicom Emulator
+Comment[es]=Emulador de NES/Famicom
+Exec=nestopia
+Icon=nestopia
+Terminal=false
+Type=Application
+Categories=Emulator;

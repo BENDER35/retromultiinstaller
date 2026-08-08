@@ -1,5 +1,7 @@
-#/bin/bash
-../commonscripts/instalator.sh wget
-../commonscripts/createshortcuts.sh proasgen
-source ../commonscripts/makeopenchangetodir.sh /opt/ldraw/webapps/proasgen
+#!/bin/bash
+pwddir=$(pwd)
+$pwddir/../commonscripts/instalator.sh wget
+source $pwddir/../commonscripts/makeopenchangetodir.sh /opt/ldraw/webapps/proasgen
 wget https://www.dropbox.com/s/rgtxppi4wh6ivcq/proa.html?dl=1 -O proa.html
+cd $pwddir/
+$pwddir/../commonscripts/createshortcuts.sh proasgen

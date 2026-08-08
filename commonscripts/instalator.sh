@@ -1,9 +1,10 @@
-#/bin/bash
+#!/bin/bash
 comando="sudo apt -y install"
 if [[ "$#" -gt 0 ]]; then
     for param in "$@"; do
-        $comando $param
+        $comando $param 2>/dev/null
     done
 else
-    exit ERRCODE "ERROR: No parameters found."
+    echo "ERROR: No parameters found." > /tmp/rmierror.txt
+    exit 1
 fi

@@ -1,0 +1,2 @@
+all GearColeco Coleco emulator
+menu Exit Return to Emulators Menu

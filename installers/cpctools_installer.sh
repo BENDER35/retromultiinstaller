@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 # CPCTools: https://malagaoriginal.blogspot.com/2016/12/convierte-tu-raspberry-pi-en-un.html
 ../commonscripts/instalator.sh texinfo build-essential automake
 ../commonscripts/gitinstaller.sh https://github.com/ralferoo/cpctools

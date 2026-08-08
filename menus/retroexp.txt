@@ -1,0 +1,3 @@
+x86|x86_64 CLK Clock Signal (several 8-bit)
+all Einstein Apple NewtonOS
+all Exit Return to Emulators Menu

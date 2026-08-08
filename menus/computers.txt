@@ -1,0 +1,10 @@
+menu Amstrad Amstrad CPC/PCW
+menu Acorn Acorn computers
+menu Apple Apple computers
+menu Atari Atari computers & consoles
+menu Commodore Commodore computers
+menu MSX MSX computers
+menu ZXSpectrum ZX Spectrum
+menu Rare8bits Other 8-bit computers
+menu PCemus PC Compatibles emulation
+menu Exit Return to Main Menu

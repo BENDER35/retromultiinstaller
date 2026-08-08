@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 ../commonscripts/instalator.sh wget
 wget -c https://sunflower-fm.org/pub/sunflower-0.4.62-3.all.deb -O sunflower.deb
 sudo dpkg -i sunflower.deb

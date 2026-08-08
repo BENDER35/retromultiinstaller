@@ -1,8 +1,18 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
-$pwddir/../commonscripts/createshortcuts.sh ldcad
+version="1-7-Beta-2"
+tool="ldcad"
 source $pwddir/../installers/ldrawpieces_installer.sh
-wget -c http://www.melkert.net/action/download/LDCad-1-6d-Linux.tar.bz2 -O $LDRAWHOME/ldcad.tar.bz2
-tar -xjvf $LDRAWHOME/ldcad.tar.bz2 -C $LDRAWHOME/software
-mv $LDRAWHOME/software/LDCad-1-6d-Linux $LDRAWHOME/software/ldcad
-rm $LDRAWHOME/ldcad.tar.bz2
+cd $LDRAWHOME/software
+$pwddir/../commonscripts/gitinstaller.sh https://gitlab.com/cpcbegin/ldcadtente ${tool}
+wget -c http://www.melkert.net/action/download/LDCad-${version}-Linux.tar.bz2 -O ${tool}.tar.bz2
+tar -xjvf ${tool}.tar.bz2 -C $LDRAWHOME/software/${tool} --strip-components=1
+#tar -xzf archivo.tar.gz --transform 's/^uno/dos/' -C dos/
+#mv -f $LDRAWHOME/software/LDCad-${version}-Linux $LDRAWHOME/software/${tool}
+#rm -f $LDRAWHOME/${tool}.tar.bz2
+#configfiles="ldcadtente"
+#cd $LDRAWHOME/software/
+#wget https://gitlab.com/cpcbegin/ldcadtente/-/archive/main/ldcadtente-main.zip -O ${configfiles}.zip
+#unzip -xu ${configfiles}.zip
+cd $pwddir
+$pwddir/../commonscripts/createshortcuts.sh ${tool}

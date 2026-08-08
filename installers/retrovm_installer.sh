@@ -1,7 +1,7 @@
-#/bin/bash
+#!/bin/bash
 toolindex="retrovm"
 toolbin="RetroVirtualMachine"
-version="2.1.20"
+version=$(curl -s "https://www.retrovirtualmachine.org/changelog/" | grep -oE 'RetroVM v[0-9]+\.[0-9]+\.[0-9]+' | head -n 1 | awk '{print $2}' | tr -d 'v')
 ../commonscripts/instalator.sh wget unzip
 if [ `uname -m` == "x86_64" ]; then
     downloadurl="https://static.retrovm.org/release/$version/RetroVirtualMachine.$version.Linux.x64.zip"
@@ -16,7 +16,7 @@ elif [ `uname -m` == "i686" ]; then
     ../commonscripts/createshortcuts.sh $toolindex
     echo "Instaling RVM for 32 bits.."
 else
-    echo "ERROR: RVM doen't support this architecture by the moment."
+    ../commonscripts/errorlast.sh "ERROR: RVM doen't support this architecture by the moment."
     exit
 fi
 wget $downloadurl -O $toolindex.zip

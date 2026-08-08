@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 #PCem analisis: https://malagaoriginal.blogspot.com/2018/11/pcem-emulador-de-pcs-antiguos-para.html
 ../commonscripts/instalator.sh build-essential libsdl1.2-dev libopenal-dev libwxbase3.0-dev libwxgtk3.0-gtk3-dev automake glibc-source wget libwxgtk3.2-dev
 mkdir pcem

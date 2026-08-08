@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Terminal=false
+Exec=/opt/appimages/flycast.AppImage
+Path=/opt/appimages
+Name=Flycast
+Comment=Sega Dreamcast, Naomi, Naomi 2, and Atomiswave emulator
+Comment[es]=Emulador de Dreamcast, Naomi, Naomi 2 y Atomiswave
+Icon=flycast

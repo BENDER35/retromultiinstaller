@@ -1,8 +1,12 @@
-#/bin/bash
+#!/bin/bash
+pwddir=$(pwd)
+user="rustdesk"
+repo="rustdesk"
+version=$(${pwddir}/../commonscripts/githubversion.sh ${user} ${repo})
 toolindex="rustdesk"
-toolversion="1.1.9"
-downloadurl="https://github.com/rustdesk/rustdesk/releases/download"
-toolpath="/opt/linuxemus/redream"
+toolversion=$(${pwddir}/../commonscripts/githubversion.sh ${user} ${repo})
+downloadurl="https://github.com/${user}/${repo}/releases/download"
+toolpath="/opt/linuxemus/$toolindex"
 if [ `uname -m` == "x86_64" ]; then
     toolurl="$downloadurl/$toolversion/$toolindex-$toolversion.deb"
 elif [[ `uname -m` =~ .*arm.* ]]; then
@@ -10,10 +14,11 @@ elif [[ `uname -m` =~ .*arm.* ]]; then
 else
     end
 fi
-../commonscripts/instalator.sh wget
-../commonscripts/createshortcuts.sh $toolindex
+$pwddir/../commonscripts/instalator.sh wget
 source ../commonscripts/makeopenchangetodir.sh $toolpath
 wget -c $toolurl -O $toolindex.deb
 sudo dpkg -i $toolindex.deb
 sudo apt install -yf
 rm -f $toolindex.deb
+cd $pwddir
+$pwddir/../commonscripts/createshortcuts.sh $toolindex

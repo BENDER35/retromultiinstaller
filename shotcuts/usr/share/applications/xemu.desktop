@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Xemu
+Comment=XBox emulator
+Comment[es]=Emulador Xbox
+Exec=/opt/appimages/xemu.AppImage
+Icon=xemu
+Terminal=false
+Type=Application
+Path=/opt/appimages
+Categories=Emulator;

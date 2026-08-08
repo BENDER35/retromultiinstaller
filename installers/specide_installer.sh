@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 software="specide"
 $pwddir/../commonscripts/instalator.sh git build-essential libboost-all-dev libsfml-dev cmake zlib1g-dev xorg-dev libudev-dev libopenal-dev libvorbis-dev libflac-dev

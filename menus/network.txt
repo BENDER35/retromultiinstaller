@@ -2,8 +2,10 @@ x86_64 AngryIPScanner Search IPs in a subnet
 x86_64 AnyDesk Remote Viewer
 all Asbru Connection Manager
 x86|x86_64 Brave Web browser
+x86_64|aarch64 LibreWolf Firefox fork more secure & privacy
 all Marble Open Source Maps Tool
 all gChrome Google Chrome
+armv7l|aarch64 PiApps Raspberry Pi App Store
 x86_64|armv7l|aarch64 RustDesktop Remote Viewer FOSS
 all Opera Web Browser
 all TeamViewer Remote Viewer

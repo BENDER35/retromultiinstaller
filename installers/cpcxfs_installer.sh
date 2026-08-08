@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 ../commonscripts/instalator.sh unzip wget termcap* build-essential
 wget -c http://cpctech.cpc-live.com/download/cpcxfs.zip
 unzip -xu cpcxfs.zip

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=1984
+Comment=Amstrad CPC emulator
+Comment[es]=Emulador Amstrad CPC
+Exec=1984
+Icon=1984
+Terminal=false
+Type=Application
+Categories=Emulator;

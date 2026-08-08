@@ -1,11 +1,7 @@
-#/bin/bash
+#!/bin/bash
 #CPCEC Emulator
 pwddir=$(pwd)
 $pwddir/../commonscripts/instalator.sh build-essential libsdl1.2-dev libsdl2-dev gcc wget git
-$pwddir/../commonscripts/createshortcuts.sh cpcec
-$pwddir/../commonscripts/createshortcuts.sh zxsec
-$pwddir/../commonscripts/createshortcuts.sh csfec
-$pwddir/../commonscripts/createshortcuts.sh msxec
 source ../commonscripts/makeopenchangetodir.sh /opt/linuxemus
 $pwddir/../commonscripts/gitinstaller.sh https://github.com/cpcitor/cpcec
 cd cpcec
@@ -18,3 +14,8 @@ do
     chmod +x $i
 done
 #chmod +x !(*.*)
+cd $pwddir
+$pwddir/../commonscripts/createshortcuts.sh cpcec
+$pwddir/../commonscripts/createshortcuts.sh zxsec
+$pwddir/../commonscripts/createshortcuts.sh csfec
+$pwddir/../commonscripts/createshortcuts.sh msxec

@@ -1,6 +1,4 @@
 #!/bin/bash
-# add "desktop-file-utils" package instalation, is required to run "update-desktop-database"
-$pwddir/../commonscripts/instalator.sh desktop-file-utils
 if [ -n "$1" ]; then
     if [ -n "$2" ]; then
         sudo mkdir -p "$2"
@@ -39,6 +37,7 @@ if [ -n "$1" ]; then
                 sudo cp -f ../shotcuts/usr/share/pixmaps/$category.png /usr/share/pixmaps/
             fi
         done
+        $pwddir/../commonscripts/instalator.sh desktop-file-utils
         sudo update-desktop-database
         xdg-desktop-menu forceupdate --mode system
     else

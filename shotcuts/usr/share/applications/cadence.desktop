@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Cadence
+Comment=Amstrad CPC emulator
+Comment[es]=Emulador Amstrad CPC
+Exec=/opt/appimages/cadence.AppImage
+Icon=cadence
+Terminal=false
+Type=Application
+Path=/opt/appimages
+Categories=Emulator;

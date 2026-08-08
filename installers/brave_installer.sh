@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 ../commonscripts/instalator.sh apt-transport-https curl
 if [ -f /etc/apt/sources.list.d/brave-browser-release.list ]; then
     echo "Reposity already added"

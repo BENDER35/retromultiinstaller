@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=ARAnyM
+Comment=Virtual machine for running Atari ST//TT/Falcon OS
+Comment[es]=Máquina virtual para ejecutar sistemas de Atari ST//TT/Falcon
+Exec=/opt/appimages/aranym.AppImage
+Path=/opt/appimages
+Icon=aranym
+Terminal=false
+Type=Application
+StartupNotify=true
+Categories=Application;X-Debian-Applications-Emulators;

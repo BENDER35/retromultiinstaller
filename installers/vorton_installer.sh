@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 pwddir=$(pwd)
 $pwddir/../commonscripts/instalator.sh libsdl1.2-dev libsdl-mixer1.2-dev libsdl-image1.2-dev build-essential
 source $pwddir/../commonscripts/makeopenchangetodir.sh /opt/linuxgames

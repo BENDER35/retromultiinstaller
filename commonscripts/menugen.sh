@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 arch_sistema=$(arch)
 if [ "$1" == "" ]; then
     title="Main Menu"
