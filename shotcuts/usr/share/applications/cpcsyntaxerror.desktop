@@ -2,10 +2,9 @@
 Name=CPCSyntaxError
 Comment=Amstrad CPC emulator
 Comment[es]=Emulador Amstrad CPC
-Path=/opt/linuxemus/cpcsyntaxerror/build
 Exec=/opt/linuxemus/cpcsyntaxerror/build/cpcse
+Path=/opt/linuxemus/cpcsyntaxerror/build
 Icon=cpcsyntaxerror
 Terminal=false
 Type=Application
-Path=/opt/appimages
 Categories=Emulator;
