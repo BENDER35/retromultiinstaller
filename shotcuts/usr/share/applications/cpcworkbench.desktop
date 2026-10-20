@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=CPC Workbench
+Comment=Amstrad CPC emulator + workshop
+Comment[es]=Emulador Amstrad CPC con taller
+Exec=/opt/appimages/cpcworkbench.AppImage
+Icon=cpcworkbench
+Terminal=false
+Type=Application
+Path=/opt/appimages
+Categories=Emulator;

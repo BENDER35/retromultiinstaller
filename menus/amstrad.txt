@@ -8,6 +8,7 @@ x86|x86_64 CPCECGTK CPCEC fork emulator for developers
 all CPCEmu New advanced CPCEmu 2.3.3
 x86_64 CPCEPower CPCEPower emulator
 all CPCSyntaxError Amstrad CPC/CPC+ emulator
+x86_64 CPCWorkBench Amstrad CPC/CPC+ emulator+tools
 all JavaCPC Java CPC emulator
 all JoycePCW Joyce PCW/Anne emulator
 x86|x86_64 WinAPE WinAPE CPC emulator

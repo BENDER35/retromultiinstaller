@@ -26,6 +26,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [CPCEmu 2.0](https://cpc-emu.org): Amstrad CPC emulator, the classic for new systems. ![Pure binary](./resources/images/icons/binary.png) ![Raspian 32 compatible](./resources/images/icons/raspbian.png)
 - [CPCEPower](https://www.cpcwiki.eu/forum/emulators/cpcepower-v2101/msg197261): Amstrad CPC emulator. ![Pure binary](./resources/images/icons/binary.png) ![Raspian 32 compatible](./resources/images/icons/raspbian.png)
 - [CPCSyntaxError](https://github.com/WacKEDmaN/CPCSyntaxError): Amstrad CPC/CPC+ advanced emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [CPCWorkBench](https://cpcworkbench.gradew.net/): Amstrad CPC/CPC+ emulator + workshop. ![Pure binary](./resources/images/icons/binary.png)
 - [Java CPC emulator](http://cpc-live.com/data/): Amstrad CPC emulator based in java. ![Pure java](./resources/images/icons/java.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Joyce PCW/Anne emulator (by John Elliott)](http://www.seasip.info/Unix/Joyce): Amstrad PCW emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [WinAPE](http://www.winape.net/): Amstrad CPC emulator for Windows (runs with wine). Very advanced for programming. ![Runs with wine](./resources/images/icons/wine.png)
