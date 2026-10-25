@@ -37,6 +37,7 @@ if [ -n "$1" ]; then
                 sudo cp -f ../shotcuts/usr/share/pixmaps/$category.png /usr/share/pixmaps/
             fi
         done
+        $pwddir/../commonscripts/instalator.sh desktop-file-utils
         sudo update-desktop-database
         xdg-desktop-menu forceupdate --mode system
     else
