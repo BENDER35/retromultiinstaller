@@ -1,5 +1,5 @@
 #!/bin/bash
-$pwddir/
+pwddir=$(pwd)
 $pwddir/../commonscripts/instalator.sh wget unzip
 echo ">>> Installing Abu Simbel Profanation DeLuxe..."
 source $pwddir/../commonscripts/makeopenchangetodir.sh /opt/linuxgames
