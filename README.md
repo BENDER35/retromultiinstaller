@@ -74,6 +74,12 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [XRoar](https://www.6809.org.uk/xroar/): Tandy CoCo & Dragon computers emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 
 
+### Retro PC
+- [86Box](https://86box.net): IBM PC system emulator.  ![Appimage package binary](./resources/images/icons/appimage.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [IBMulator](https://github.com/barotto/IBMulator): IBM PC emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [PCEM](https://pcem-emulator.co.uk): Several classic PCs emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+
+
 ### Arcade
 - [Cannonball](https://github.com/djyt/cannonball): Out Run emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Daphne](https://github.com/DavidGriffith/daphne): First Ever Multiple Arcade Laserdisc Emulator. ![From source](./resources/images/icons/source.png)
@@ -113,8 +119,6 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [Clock Signal](https://github.com/TomHarte/CLK): Several 8 bits computers and consoles emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [CPCEC/ZXSEC](http://cngsoft.no-ip.org/cpcec.htm): Amstrad CPC & ZX Spectrum emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Higan](https://byuu.org/higan/): Several 8 bits computers and consoles emulator. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [IBMulator](https://github.com/barotto/IBMulator): IBM PC emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [PCEM](https://pcem-emulator.co.uk): Several classic PCs emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Retropie](https://retropie.org.uk/): Retrocomputing emulator system. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Retro Virtual Machine (by Juan Carlos González Amestoy)](https://www.retrovirtualmachine.org/): Amstrad CPC & ZX Spectrum emulator. ![From package](./resources/images/icons/package.png) ![Raspian 64 compatible](./resources/images/icons/raspbian64.png)
 - [ZEsarUX (by Ceśar Hernández Bañó)](https://github.com/chernandezba/zesarux): 8bit computers emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)

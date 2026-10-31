@@ -1,3 +1,4 @@
+x86_64 86Box IBM PC system emulator
 all IBMulator IBM PC emulator
 x86_64 PCEm Multiple PC emulator
 all Exit Return to Emulators Menu

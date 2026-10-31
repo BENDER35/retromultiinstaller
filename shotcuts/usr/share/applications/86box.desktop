@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Encoding=UTF-8
+Name=86Box (Old PCs)
+Name[es]=86Box (antiguos PCs)
+GenericName=86Box
+Comment=Full old-PC emulator
+Comment[es]=Emula completamente PCs antiguos
+Icon=86box
+Exec=/opt/appimages/86Box.AppImage
+Path=/opt/appimages
+Terminal=false
