@@ -325,6 +325,7 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 - [Thunderbird](https://www.thunderbird.net). E-mail client. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Vivaldi brower](https://www.vivaldi.com): Vivaldi web browser. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp). Download multimedia from several sources. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [Zoom](https://zoom.us): Enterprise comunication suite. ![Pure binary](./resources/images/icons/binary.png)
 
 
 ## Web Apps for general propouse
