@@ -29,6 +29,7 @@ You can see the menus on English or Spanish depending of your locale configurati
 - [CPCWorkBench](https://cpcworkbench.gradew.net/): Amstrad CPC/CPC+ emulator + workshop. ![Pure binary](./resources/images/icons/binary.png)
 - [Java CPC emulator](http://cpc-live.com/data/): Amstrad CPC emulator based in java. ![Pure java](./resources/images/icons/java.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Joyce PCW/Anne emulator (by John Elliott)](http://www.seasip.info/Unix/Joyce): Amstrad PCW emulator. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [TuxAPE](https://tuxape.amstariga.fr/telechargements.html): WinAPE Amstrad CPC emulator clone for GNU/Linux. ![From package](./resources/images/icons/package.png)
 - [WinAPE](http://www.winape.net/): Amstrad CPC emulator for Windows (runs with wine). Very advanced for programming. ![Runs with wine](./resources/images/icons/wine.png)
 - [xCPC emulator](https://www.xcpc-emulator.net/): Amstrad CPC emulator for Linux, BSD, Unix. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 

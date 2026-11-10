@@ -11,6 +11,7 @@ all CPCSyntaxError Amstrad CPC/CPC+ emulator
 x86_64 CPCWorkBench Amstrad CPC/CPC+ emulator+tools
 all JavaCPC Java CPC emulator
 all JoycePCW Joyce PCW/Anne emulator
+x86_64 TuxAPE WinAPE CPC emulator clone
 x86|x86_64 WinAPE WinAPE CPC emulator
 x86|x86_64 XCPC X-CPC emulator
 menu Exit Return to Emulators Menu
