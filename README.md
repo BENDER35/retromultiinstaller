@@ -352,7 +352,7 @@ You can add Exin Castillos support [in this web (on Spanish, requires login)](ht
 - [c64tapedecode](https://github.com/lunderhage/c64tapedecode): Commodore tape images converter.  ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Marble maps](https://marble.kde.org/): OpenStreetMap viewer. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [cbmconvert](https://www.zimmers.net/anonftp/pub/cbm/crossplatform/converters/unix/cbmconvert.html): Commodore 64 media manager. ![From package](./resources/images/icons/package.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
-- [CPCXFS](http://cpctech.cpc-live.com/download.html): Amstrad CPC DSK manager. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
+- [CPCXFS](https://www.octoate.de/download/cpcxfs/): Amstrad CPC DSK manager. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [Kinns' Dragon DOS Utils](https://github.com/pulkomandy/ddosutils): Utilities designed to handle Dragon DOS floppy disks ![From source](./resources/images/icons/source.png)
 - [mtfuji's tap2wav](https://github.com/mtfuji/tap2wav): Manage Sharp X1G tape images. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
 - [NOCart](http://www.cpcwiki.eu/index.php/Nocart): Convert Amstrad DSK images to CPR cartridge images. ![From source](./resources/images/icons/source.png) ![Raspian compatible](./resources/images/icons/raspbian.png)
