@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Encoding=UTF-8
+Name=Silux
+Comment=Hardware and system report
+Comment[es]=Informe completo de tu hardware y sistema
+Icon=linux
+Exec=/opt/appimages/silux.AppImage
+Path=/opt/appimages
+Terminal=false
+Categories=System
