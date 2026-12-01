@@ -14,7 +14,7 @@ if [ -n "$1" ]; then
     execbin=$(grep -m 1 "Exec=" $pathdesktop | cut -d= -f2 | cut -d" " -f1)
     # add route if pathbin exists and execbin is just the filename
     if [[ -n "$pathbin" && "$execbin" != */* ]]; then
-        excluidos="wine env"
+        excluidos="wine env sensible-browser"
         if ! [[ " $excluidos " =~ " $execbin " ]]; then
             execbin="$pathbin/$execbin"
         fi
